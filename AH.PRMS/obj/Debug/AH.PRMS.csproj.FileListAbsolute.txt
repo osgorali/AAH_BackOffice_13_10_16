@@ -1,0 +1,155 @@
+E:\AHERP\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+E:\AHERP\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\AHERP\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\AHERP\AH.PRMS\bin\Debug\AH.HR.dll
+E:\AHERP\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\AHERP\AH.PRMS\bin\Debug\AH.HR.pdb
+E:\AHERP\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\AHERP\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\AHERP\AH.PRMS\bin\Debug\DUtility.dll
+E:\AHERP\AH.PRMS\bin\Debug\DUtility.pdb
+E:\AHERP\AH.PRMS\bin\Debug\AH.ACCMS.dll
+E:\AHERP\AH.PRMS\bin\Debug\AH.ACCMS.pdb
+E:\AHERP\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP\AH.PRMS\bin\Debug\AH.Shared.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.PRMS.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.PRMS.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.ACCMS.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.HR.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.Shared.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\DUtility.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.ACCMS.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\AH.HR.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\bin\Debug\DUtility.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\obj\Debug\AH.PRMS.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.ACCMS.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.HR.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\DUtility.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.ACCMS.pdb
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.HR.pdb
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\DUtility.pdb
+E:\AHERP 27.02.14 New\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+E:\AHERP 27.02.14 New\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\AHERP 27.02.14 New\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\AHERP 27.02.14 New\AH.PRMS\bin\Debug\AH.Shared.pdb
+D:\DRS Sajedul\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+D:\DRS Sajedul\AH.PRMS\bin\Debug\AH.PRMS.dll
+D:\DRS Sajedul\AH.PRMS\bin\Debug\AH.PRMS.pdb
+D:\DRS Sajedul\AH.PRMS\bin\Debug\AH.OracleManager.dll
+D:\DRS Sajedul\AH.PRMS\obj\Debug\AH.PRMS.dll
+D:\DRS Sajedul\AH.PRMS\obj\Debug\AH.PRMS.pdb
+D:\DRS Sajedul\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\AH.OracleManager.dll
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\DUtility.dll
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP 06.03.14 New\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP 06.03.14 New\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\AHERP 06.03.14 New\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\DRS Sajedul\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\DRS Sajedul\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\DRS Sajedul\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\DRS Sajedul\AH.PRMS\bin\Debug\AH.OracleManager.dll
+E:\DRS Sajedul\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\DRS Sajedul\AH.PRMS\bin\Debug\DUtility.dll
+E:\DRS Sajedul\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\DRS Sajedul\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\DRS Sajedul\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\DRS Sajedul\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\DRS Sajedul\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\AH.OracleManager.dll
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\DUtility.dll
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP 08.10.16 New\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP 08.10.16 New\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+E:\AHERP 08.10.16 New\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\AHERP 08.10.16 New\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\BackOffice\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\BackOffice\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\BackOffice\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\BackOffice\AH.PRMS\bin\Debug\AH.OracleManager.dll
+E:\BackOffice\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\BackOffice\AH.PRMS\bin\Debug\DUtility.dll
+E:\BackOffice\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\BackOffice\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\BackOffice\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\BackOffice\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.OracleManager.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\DUtility.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\AGH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.pdb
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.pdb
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.OracleManager.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.Shared.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\DUtility.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.dll
+E:\AAH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.pdb
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.PRMS.pdb
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.OracleManager.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AH.Shared.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\DUtility.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.dll
+D:\AAH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.pdb
+D:\AAH_BackOffice_10_10_16\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.PRMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.OracleManager.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.ORGMS.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.Shared.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\DUtility.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.OracleManager.pdb
+D:\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.ORGMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.dll
+D:\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.csprojResolveAssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.PRMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.PRMS.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.ORGMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.Shared.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\DUtility.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\Oracle.DataAccess.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AtiqsControlLibrary.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.OracleManager.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.ORGMS.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\bin\Debug\AH.ORGMS.dll.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.csproj.CoreCompileInputs.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.csproj.Up2Date
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\Debug\AH.PRMS.pdb

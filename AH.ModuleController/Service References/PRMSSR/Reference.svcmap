@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="a473ceaf-a987-4890-a65a-596e54e4ec80" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:85/PRMSSR/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="28d3cfd9-2bd0-40e2-a151-579cae906002" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?disco" />
+    <MetadataFile FileName="PRMSWS.wsdl" MetadataType="Wsdl" ID="13f0d6fa-4fce-4842-a4af-80682edf22d7" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?wsdl" />
+    <MetadataFile FileName="Service5.xsd" MetadataType="Schema" ID="fdb82268-2d90-4112-be3f-3b8735914c70" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service51.xsd" MetadataType="Schema" ID="0999834c-5b61-4399-b9d0-4e41cd49c4f5" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Service52.xsd" MetadataType="Schema" ID="f1205680-a66c-428a-97e7-4608ed123f70" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Service53.xsd" MetadataType="Schema" ID="60c26b03-6b01-41c7-a6e5-7bdac2bb7da7" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="Service54.xsd" MetadataType="Schema" ID="c7100802-ca28-41d2-a559-7fafe533ae0e" SourceId="1" SourceUrl="http://192.168.54.60:85/PRMSSR/Service.svc?xsd=xsd3" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

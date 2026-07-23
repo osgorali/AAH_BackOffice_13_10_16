@@ -1,0 +1,973 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="WUNI" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://192.168.54.60:188/UNISR/Service.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://192.168.54.60:188/UNISR/Service.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://192.168.54.60:188/UNISR/Service.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/AH.UNI.Model" />
+      <xsd:import schemaLocation="http://192.168.54.60:188/UNISR/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.INVMS.MODEL" />
+      <xsd:import schemaLocation="http://192.168.54.60:188/UNISR/Service.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+      <xsd:import schemaLocation="http://192.168.54.60:188/UNISR/Service.svc?xsd=xsd5" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IWUNI_GetConsRptSuBSTOREWISENew_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetConsRptSuBSTOREWISENew" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetConsRptSuBSTOREWISENew_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetConsRptSuBSTOREWISENewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSubStoreStockUNI_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubStoreStockUNI" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSubStoreStockUNI_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubStoreStockUNIResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_get_InputMessage">
+    <wsdl:part name="parameters" element="tns:get" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_get_OutputMessage">
+    <wsdl:part name="parameters" element="tns:getResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_set_InputMessage">
+    <wsdl:part name="parameters" element="tns:set" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_set_OutputMessage">
+    <wsdl:part name="parameters" element="tns:setResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetDeptUnitDic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeptUnitDic" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetDeptUnitDic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeptUnitDicResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetDepartmentsetupDic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDepartmentsetupDic" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetDepartmentsetupDic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDepartmentsetupDicResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetDeptGroupDicByType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeptGroupDicByType" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetDeptGroupDicByType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDeptGroupDicByTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWhAssDeptUnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWhAssDeptUnit" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWhAssDeptUnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWhAssDeptUnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWhtypewise_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWhtypewise" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWhtypewise_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWhtypewiseResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveTransferRequisition_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveTransferRequisition" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveTransferRequisition_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveTransferRequisitionResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetIssueDetDeptUnitWise_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetIssueDetDeptUnitWise" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetIssueDetDeptUnitWise_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetIssueDetDeptUnitWiseResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveItemIssue_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveItemIssue" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveItemIssue_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveItemIssueResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWhDeptAssign_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWhDeptAssign" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWhDeptAssign_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWhDeptAssignResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetEmpMaster_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEmpMaster" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetEmpMaster_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEmpMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetCostCenterByIssueType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCostCenterByIssueType" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetCostCenterByIssueType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCostCenterByIssueTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetAccmsCostcenterTreeview_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcenterTreeview" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetAccmsCostcenterTreeview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcenterTreeviewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetAssetTrackerSerialNo_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssetTrackerSerialNo" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetAssetTrackerSerialNo_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssetTrackerSerialNoResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemDetailsBatch_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemDetailsBatch" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemDetailsBatch_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemDetailsBatchResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetAccmsCostcategoryTree_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcategoryTree" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetAccmsCostcategoryTree_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcategoryTreeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreTypeofGroup_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeofGroup" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreTypeofGroup_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeofGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetIssueType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetIssueType" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetIssueType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetIssueTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetOPDIssueTrans_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetOPDIssueTrans" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetOPDIssueTrans_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetOPDIssueTransResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveItemIssueDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveItemIssueDept" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveItemIssueDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveItemIssueDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemStockBatchForCons_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemStockBatchForCons" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemStockBatchForCons_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemStockBatchForConsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreType" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRID_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRID" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRDetails" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemDetBatchTransfer_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemDetBatchTransfer" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemDetBatchTransfer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemDetBatchTransferResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveTransferReceive_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveTransferReceive" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_SaveTransferReceive_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveTransferReceiveResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRDetSearchStorewise_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRDetSearchStorewise" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRDetSearchStorewise_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRDetSearchStorewiseResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreTypeTransferReqGMTQ_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeTransferReqGMTQ" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreTypeTransferReqGMTQ_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeTransferReqGMTQResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetPriorityType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPriorityType" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetPriorityType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPriorityTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSubStoreForTransfer_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubStoreForTransfer" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSubStoreForTransfer_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubStoreForTransferResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetLoadStoreByType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetLoadStoreByType" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetLoadStoreByType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetLoadStoreByTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWarehouseTypewise_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetWarehouseTypewise" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetWarehouseTypewise_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetWarehouseTypewiseResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreTypeGMAM_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeGMAM" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStoreTypeGMAM_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeGMAMResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetIssueDetails_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetIssueDetails" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetIssueDetails_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetIssueDetailsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemStockBatchSubstore_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemStockBatchSubstore" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetItemStockBatchSubstore_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetItemStockBatchSubstoreResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRreport_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRreport" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRreport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRreportResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSalesReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSalesReport" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSalesReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSalesReportResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTransferIssueReport_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTransferIssueReport" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTransferIssueReport_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTransferIssueReportResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetConsumerEmpInfoUNI_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetConsumerEmpInfoUNI" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetConsumerEmpInfoUNI_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetConsumerEmpInfoUNIResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetGroupByMajorGrp_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetGroupByMajorGrp" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetGroupByMajorGrp_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetGroupByMajorGrpResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetMajorGrpByStrtype_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMajorGrpByStrtype" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetMajorGrpByStrtype_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMajorGrpByStrtypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSubStoreStock_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubStoreStock" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetSubStoreStock_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubStoreStockResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStockDetSubStoreWise_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStockDetSubStoreWise" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStockDetSubStoreWise_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStockDetSubStoreWiseResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetConsumRptSuBSTOREWISE_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetConsumRptSuBSTOREWISE" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetConsumRptSuBSTOREWISE_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetConsumRptSuBSTOREWISEResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRDATE_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRDATE" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRDATE_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRDATEResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStockBatchForConsOLD_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStockBatchForConsOLD" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetStockBatchForConsOLD_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStockBatchForConsOLDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRInTreeUNI_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRInTreeUNI" />
+  </wsdl:message>
+  <wsdl:message name="IWUNI_GetTRInTreeUNI_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTRInTreeUNIResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IWUNI">
+    <wsdl:operation name="GetConsRptSuBSTOREWISENew">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetConsRptSuBSTOREWISENew" message="tns:IWUNI_GetConsRptSuBSTOREWISENew_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetConsRptSuBSTOREWISENewResponse" message="tns:IWUNI_GetConsRptSuBSTOREWISENew_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubStoreStockUNI">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetSubStoreStockUNI" message="tns:IWUNI_GetSubStoreStockUNI_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetSubStoreStockUNIResponse" message="tns:IWUNI_GetSubStoreStockUNI_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="get">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/get" message="tns:IWUNI_get_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/getResponse" message="tns:IWUNI_get_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="set">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/set" message="tns:IWUNI_set_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/setResponse" message="tns:IWUNI_set_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDeptUnitDic">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetDeptUnitDic" message="tns:IWUNI_GetDeptUnitDic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetDeptUnitDicResponse" message="tns:IWUNI_GetDeptUnitDic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDepartmentsetupDic">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetDepartmentsetupDic" message="tns:IWUNI_GetDepartmentsetupDic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetDepartmentsetupDicResponse" message="tns:IWUNI_GetDepartmentsetupDic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDeptGroupDicByType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetDeptGroupDicByType" message="tns:IWUNI_GetDeptGroupDicByType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetDeptGroupDicByTypeResponse" message="tns:IWUNI_GetDeptGroupDicByType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWhAssDeptUnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetWhAssDeptUnit" message="tns:IWUNI_GetWhAssDeptUnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetWhAssDeptUnitResponse" message="tns:IWUNI_GetWhAssDeptUnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWhtypewise">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetWhtypewise" message="tns:IWUNI_GetWhtypewise_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetWhtypewiseResponse" message="tns:IWUNI_GetWhtypewise_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveTransferRequisition">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/SaveTransferRequisition" message="tns:IWUNI_SaveTransferRequisition_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/SaveTransferRequisitionResponse" message="tns:IWUNI_SaveTransferRequisition_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetIssueDetDeptUnitWise">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetIssueDetDeptUnitWise" message="tns:IWUNI_GetIssueDetDeptUnitWise_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetIssueDetDeptUnitWiseResponse" message="tns:IWUNI_GetIssueDetDeptUnitWise_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveItemIssue">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/SaveItemIssue" message="tns:IWUNI_SaveItemIssue_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/SaveItemIssueResponse" message="tns:IWUNI_SaveItemIssue_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWhDeptAssign">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetWhDeptAssign" message="tns:IWUNI_GetWhDeptAssign_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetWhDeptAssignResponse" message="tns:IWUNI_GetWhDeptAssign_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEmpMaster">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetEmpMaster" message="tns:IWUNI_GetEmpMaster_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetEmpMasterResponse" message="tns:IWUNI_GetEmpMaster_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCostCenterByIssueType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetCostCenterByIssueType" message="tns:IWUNI_GetCostCenterByIssueType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetCostCenterByIssueTypeResponse" message="tns:IWUNI_GetCostCenterByIssueType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcenterTreeview">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetAccmsCostcenterTreeview" message="tns:IWUNI_GetAccmsCostcenterTreeview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetAccmsCostcenterTreeviewResponse" message="tns:IWUNI_GetAccmsCostcenterTreeview_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAssetTrackerSerialNo">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetAssetTrackerSerialNo" message="tns:IWUNI_GetAssetTrackerSerialNo_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetAssetTrackerSerialNoResponse" message="tns:IWUNI_GetAssetTrackerSerialNo_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetItemDetailsBatch">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetItemDetailsBatch" message="tns:IWUNI_GetItemDetailsBatch_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetItemDetailsBatchResponse" message="tns:IWUNI_GetItemDetailsBatch_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcategoryTree">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetAccmsCostcategoryTree" message="tns:IWUNI_GetAccmsCostcategoryTree_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetAccmsCostcategoryTreeResponse" message="tns:IWUNI_GetAccmsCostcategoryTree_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreTypeofGroup">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeofGroup" message="tns:IWUNI_GetStoreTypeofGroup_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeofGroupResponse" message="tns:IWUNI_GetStoreTypeofGroup_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetIssueType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetIssueType" message="tns:IWUNI_GetIssueType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetIssueTypeResponse" message="tns:IWUNI_GetIssueType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetOPDIssueTrans">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetOPDIssueTrans" message="tns:IWUNI_GetOPDIssueTrans_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetOPDIssueTransResponse" message="tns:IWUNI_GetOPDIssueTrans_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveItemIssueDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/SaveItemIssueDept" message="tns:IWUNI_SaveItemIssueDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/SaveItemIssueDeptResponse" message="tns:IWUNI_SaveItemIssueDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetItemStockBatchForCons">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetItemStockBatchForCons" message="tns:IWUNI_GetItemStockBatchForCons_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetItemStockBatchForConsResponse" message="tns:IWUNI_GetItemStockBatchForCons_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetStoreType" message="tns:IWUNI_GetStoreType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeResponse" message="tns:IWUNI_GetStoreType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTRID">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTRID" message="tns:IWUNI_GetTRID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTRIDResponse" message="tns:IWUNI_GetTRID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTRDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTRDetails" message="tns:IWUNI_GetTRDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTRDetailsResponse" message="tns:IWUNI_GetTRDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetItemDetBatchTransfer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetItemDetBatchTransfer" message="tns:IWUNI_GetItemDetBatchTransfer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetItemDetBatchTransferResponse" message="tns:IWUNI_GetItemDetBatchTransfer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveTransferReceive">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/SaveTransferReceive" message="tns:IWUNI_SaveTransferReceive_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/SaveTransferReceiveResponse" message="tns:IWUNI_SaveTransferReceive_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTRDetSearchStorewise">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTRDetSearchStorewise" message="tns:IWUNI_GetTRDetSearchStorewise_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTRDetSearchStorewiseResponse" message="tns:IWUNI_GetTRDetSearchStorewise_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreTypeTransferReqGMTQ">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeTransferReqGMTQ" message="tns:IWUNI_GetStoreTypeTransferReqGMTQ_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeTransferReqGMTQResponse" message="tns:IWUNI_GetStoreTypeTransferReqGMTQ_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPriorityType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetPriorityType" message="tns:IWUNI_GetPriorityType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetPriorityTypeResponse" message="tns:IWUNI_GetPriorityType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubStoreForTransfer">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetSubStoreForTransfer" message="tns:IWUNI_GetSubStoreForTransfer_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetSubStoreForTransferResponse" message="tns:IWUNI_GetSubStoreForTransfer_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetLoadStoreByType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetLoadStoreByType" message="tns:IWUNI_GetLoadStoreByType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetLoadStoreByTypeResponse" message="tns:IWUNI_GetLoadStoreByType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetWarehouseTypewise">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetWarehouseTypewise" message="tns:IWUNI_GetWarehouseTypewise_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetWarehouseTypewiseResponse" message="tns:IWUNI_GetWarehouseTypewise_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreTypeGMAM">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeGMAM" message="tns:IWUNI_GetStoreTypeGMAM_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetStoreTypeGMAMResponse" message="tns:IWUNI_GetStoreTypeGMAM_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetIssueDetails">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetIssueDetails" message="tns:IWUNI_GetIssueDetails_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetIssueDetailsResponse" message="tns:IWUNI_GetIssueDetails_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetItemStockBatchSubstore">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetItemStockBatchSubstore" message="tns:IWUNI_GetItemStockBatchSubstore_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetItemStockBatchSubstoreResponse" message="tns:IWUNI_GetItemStockBatchSubstore_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTRreport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTRreport" message="tns:IWUNI_GetTRreport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTRreportResponse" message="tns:IWUNI_GetTRreport_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSalesReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetSalesReport" message="tns:IWUNI_GetSalesReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetSalesReportResponse" message="tns:IWUNI_GetSalesReport_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTransferIssueReport">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTransferIssueReport" message="tns:IWUNI_GetTransferIssueReport_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTransferIssueReportResponse" message="tns:IWUNI_GetTransferIssueReport_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetConsumerEmpInfoUNI">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetConsumerEmpInfoUNI" message="tns:IWUNI_GetConsumerEmpInfoUNI_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetConsumerEmpInfoUNIResponse" message="tns:IWUNI_GetConsumerEmpInfoUNI_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByMajorGrp">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetGroupByMajorGrp" message="tns:IWUNI_GetGroupByMajorGrp_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetGroupByMajorGrpResponse" message="tns:IWUNI_GetGroupByMajorGrp_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMajorGrpByStrtype">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetMajorGrpByStrtype" message="tns:IWUNI_GetMajorGrpByStrtype_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetMajorGrpByStrtypeResponse" message="tns:IWUNI_GetMajorGrpByStrtype_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubStoreStock">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetSubStoreStock" message="tns:IWUNI_GetSubStoreStock_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetSubStoreStockResponse" message="tns:IWUNI_GetSubStoreStock_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStockDetSubStoreWise">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetStockDetSubStoreWise" message="tns:IWUNI_GetStockDetSubStoreWise_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetStockDetSubStoreWiseResponse" message="tns:IWUNI_GetStockDetSubStoreWise_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetConsumRptSuBSTOREWISE">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetConsumRptSuBSTOREWISE" message="tns:IWUNI_GetConsumRptSuBSTOREWISE_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetConsumRptSuBSTOREWISEResponse" message="tns:IWUNI_GetConsumRptSuBSTOREWISE_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTRDATE">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTRDATE" message="tns:IWUNI_GetTRDATE_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTRDATEResponse" message="tns:IWUNI_GetTRDATE_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStockBatchForConsOLD">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetStockBatchForConsOLD" message="tns:IWUNI_GetStockBatchForConsOLD_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetStockBatchForConsOLDResponse" message="tns:IWUNI_GetStockBatchForConsOLD_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTRInTreeUNI">
+      <wsdl:input wsaw:Action="http://tempuri.org/IWUNI/GetTRInTreeUNI" message="tns:IWUNI_GetTRInTreeUNI_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IWUNI/GetTRInTreeUNIResponse" message="tns:IWUNI_GetTRInTreeUNI_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IWUNI" type="tns:IWUNI">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="GetConsRptSuBSTOREWISENew">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetConsRptSuBSTOREWISENew" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubStoreStockUNI">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetSubStoreStockUNI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="get">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/get" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="set">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/set" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDeptUnitDic">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetDeptUnitDic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDepartmentsetupDic">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetDepartmentsetupDic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDeptGroupDicByType">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetDeptGroupDicByType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWhAssDeptUnit">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetWhAssDeptUnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWhtypewise">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetWhtypewise" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTransferRequisition">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/SaveTransferRequisition" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIssueDetDeptUnitWise">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetIssueDetDeptUnitWise" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveItemIssue">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/SaveItemIssue" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWhDeptAssign">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetWhDeptAssign" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmpMaster">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetEmpMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCostCenterByIssueType">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetCostCenterByIssueType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcenterTreeview">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetAccmsCostcenterTreeview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAssetTrackerSerialNo">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetAssetTrackerSerialNo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetItemDetailsBatch">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetItemDetailsBatch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcategoryTree">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetAccmsCostcategoryTree" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreTypeofGroup">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetStoreTypeofGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIssueType">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetIssueType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetOPDIssueTrans">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetOPDIssueTrans" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveItemIssueDept">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/SaveItemIssueDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetItemStockBatchForCons">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetItemStockBatchForCons" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreType">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetStoreType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTRID">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTRID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTRDetails">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTRDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetItemDetBatchTransfer">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetItemDetBatchTransfer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTransferReceive">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/SaveTransferReceive" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTRDetSearchStorewise">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTRDetSearchStorewise" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreTypeTransferReqGMTQ">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetStoreTypeTransferReqGMTQ" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPriorityType">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetPriorityType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubStoreForTransfer">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetSubStoreForTransfer" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetLoadStoreByType">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetLoadStoreByType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetWarehouseTypewise">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetWarehouseTypewise" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreTypeGMAM">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetStoreTypeGMAM" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetIssueDetails">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetIssueDetails" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetItemStockBatchSubstore">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetItemStockBatchSubstore" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTRreport">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTRreport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSalesReport">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetSalesReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTransferIssueReport">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTransferIssueReport" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetConsumerEmpInfoUNI">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetConsumerEmpInfoUNI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByMajorGrp">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetGroupByMajorGrp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMajorGrpByStrtype">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetMajorGrpByStrtype" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubStoreStock">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetSubStoreStock" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStockDetSubStoreWise">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetStockDetSubStoreWise" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetConsumRptSuBSTOREWISE">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetConsumRptSuBSTOREWISE" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTRDATE">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTRDATE" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStockBatchForConsOLD">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetStockBatchForConsOLD" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTRInTreeUNI">
+      <soap:operation soapAction="http://tempuri.org/IWUNI/GetTRInTreeUNI" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WUNI">
+    <wsdl:port name="BasicHttpBinding_IWUNI" binding="tns:BasicHttpBinding_IWUNI">
+      <soap:address location="http://192.168.54.60:188/UNISR/Service.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

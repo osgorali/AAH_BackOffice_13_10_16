@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="54833a12-4955-40e2-be12-2516299db903" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:94/INVMSSR/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service7.xsd" MetadataType="Schema" ID="daeb14d8-0d6a-42a2-806c-680b72fd9936" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="INVMSWS.wsdl" MetadataType="Wsdl" ID="bd1b9cbe-8d68-4922-9b8c-2132b623a2bb" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?wsdl" />
+    <MetadataFile FileName="Service71.xsd" MetadataType="Schema" ID="b71d7451-3466-4e66-9118-72065af25e93" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="Service72.xsd" MetadataType="Schema" ID="c291b3a5-e327-44db-bf96-934a9e23c441" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd6" />
+    <MetadataFile FileName="Service73.xsd" MetadataType="Schema" ID="de3995b1-db4a-4c79-b1ff-deefef5a0a95" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Service74.xsd" MetadataType="Schema" ID="5c7317fe-bc4c-46b5-99a3-f77406d0325a" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service75.xsd" MetadataType="Schema" ID="3b50a476-fc8a-4c2e-be58-2bb5c65620b3" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="4f420318-891d-4db6-908d-d969fb7b2cdd" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?disco" />
+    <MetadataFile FileName="Service76.xsd" MetadataType="Schema" ID="5d1b1b43-55bf-4457-8539-e0b30bb307c7" SourceId="1" SourceUrl="http://192.168.54.60:94/INVMSSR/Service.svc?xsd=xsd3" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

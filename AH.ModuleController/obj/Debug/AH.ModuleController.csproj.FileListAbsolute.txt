@@ -1,0 +1,1310 @@
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.frmLogIn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.frmMainModuleController.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.Properties.Resources.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAccessLevel.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmACMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAssignUser.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateAccessControl.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateObject.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateSecurityQuestion.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUser.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUserGroup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmFormatPassword.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGetUserModule.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGrpObjMap.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmPasswordReset.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmUserObject.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSReportManager.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSSerach.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.Viewer.frmReportViewer.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.GenerateResource.Cache
+E:\BackOffice\AH.ModuleController\bin\Debug\Asgar Ali Hospital ERP.exe.config
+E:\BackOffice\AH.ModuleController\bin\Debug\Asgar Ali Hospital ERP.exe.manifest
+E:\BackOffice\AH.ModuleController\bin\Debug\Asgar Ali Hospital ERP.application
+E:\BackOffice\AH.ModuleController\bin\Debug\Asgar Ali Hospital ERP.exe
+E:\BackOffice\AH.ModuleController\bin\Debug\Asgar Ali Hospital ERP.pdb
+E:\BackOffice\AH.ModuleController\obj\Debug\Asgar Ali Hospital ERP.TrustInfo.xml
+E:\BackOffice\AH.ModuleController\obj\Debug\Asgar Ali Hospital ERP.exe.manifest
+E:\BackOffice\AH.ModuleController\obj\Debug\Asgar Ali Hospital ERP.application
+E:\BackOffice\AH.ModuleController\obj\Debug\Asgar Ali Hospital ERP.exe
+E:\BackOffice\AH.ModuleController\obj\Debug\Asgar Ali Hospital ERP.pdb
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmACCMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfigEdit.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAdjustment.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBankReconcilation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBranchConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCategoryTreeview.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCollectionStatementsSummary.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategory.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategoryTransaction.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCenter.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFiscalYear.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFixedAssestsConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmGroupConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmInventoryCosting.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedger.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgerList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgeropn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPurposeSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHead.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadGroup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSearch.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedger.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedgerTree.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierRefNoSerach.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierVoucher.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmTreeView.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucher.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherArchive.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherDetails.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportaccounts.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportBankReconcilation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportFixedAssets.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportLedger.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportManager.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportvoucher.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCashflow.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCostCategory.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportHospitalColl.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.Viewer.frmReportViewer.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmApproved.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmCollectionSendToAccounts.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDemandRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDetailsList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDietCategory.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEditableApprovedQty.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEmpMealRegister.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnbDemandRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFNBMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnBReceived.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodCategory.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodInventoriesVoucher.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodItem.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMaster.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMenuSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmfoodMenutype.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodService.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmIssueCancel.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemStockList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialIssueRm.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialReceiptRm.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealIssued.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealSetupConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMenuItemSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmPurchaseReqApproved.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionListRm.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionRm.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmRmOpening.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSerarch.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSetmenu.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitors.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitorsDetails.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklyChart.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklySetmenu.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.frmFNBreport.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptMealRegister.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptRawMaterial.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.Viewer.frmReportViewer.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmAssetTracker.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmBrandSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCompanySetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmConsumptionUnit.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCostCenter.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDayEnd.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisitionList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsumption.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptConsumpUnitCon.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptUnitWiseReqAdvanceSearch.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDRVerifyList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmGroupSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmInvMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueReturn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemDetailsByBatch.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemIssue.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMaster.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMasterUpdate.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemRates.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMajorGroup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMaterialReceive.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModelSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModifyItemIssue.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOpeningEntrySCM.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherConsumptionStoreAdj.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherReceiveStoreAdjust.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPacketType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPOModify.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPORecord.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseOrder.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseReturn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreLocation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreUserSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSubstoreStock.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSupplier.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTermsandCondition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingGroupwiseStock.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingPrPoMr.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReceive.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReqNumList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferRequisitionSCM.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReturnSCM.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTreeView.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitConversion.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitDetails.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmVerifyRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWhDeptAssign.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.ParameterForms.frmInvMSReportManager.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.Viewer.frmReportViewer.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmCollectionSendToAccounts.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumerPurpose.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionForm.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionPurpose.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDayClose.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugCompany.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDeptConsump.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDose.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugGroupSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugIssue.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugMaster.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugPacketType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugRouteSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugUnit.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmGRNSearchForReturn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmIssueReturn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmItemRates.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMaterialReceive.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugDose.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugIssue.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMRRTest.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmOpeningEntry.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyLocation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyUsers.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPHRMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPOTypes.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseOrder.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisitionList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseReturn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSubstoreDrugs.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSupplier.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTermsConditions.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTrackingPrPoMr.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReceive.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReqNumList.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisition.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisitionPharmacy.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReturn.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.ParameterForms.frmPHRMSReportManager.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmReportViewer.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmTest.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedFacilites.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmNurseStationSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmPRMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmWardSetup.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmATMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportacms.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportstockinformation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.Viewer.frmReportViewer.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ADMS.Forms.frmADMSMain.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmArchieveLog.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmItemReceipt.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmProductServiceInformation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceDetails.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceProviderInformation.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseConfig.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseIssue.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseType.resources
+E:\BackOffice\AH.ModuleController\obj\Debug\AH.ModuleController.csprojResolveAssemblyReference.cache
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmLogIn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmMainModuleController.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.Properties.Resources.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmACCMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfigEdit.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAdjustment.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBankReconcilation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBranchConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCategoryTreeview.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCollectionStatementsSummary.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategory.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategoryTransaction.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCenter.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFiscalYear.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFixedAssestsConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmGroupConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmInventoryCosting.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedger.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgerList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgeropn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPurposeSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHead.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadGroup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSearch.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedger.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedgerTree.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierRefNoSerach.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierVoucher.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmTreeView.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucher.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherArchive.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherDetails.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportaccounts.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportBankReconcilation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportFixedAssets.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportLedger.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportManager.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportvoucher.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCashflow.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCostCategory.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportHospitalColl.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.Viewer.frmReportViewer.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAccessLevel.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmACMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAssignUser.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateAccessControl.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateObject.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateSecurityQuestion.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUser.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUserGroup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmFormatPassword.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGetUserModule.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGrpObjMap.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmPasswordReset.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmUserObject.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSReportManager.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSSerach.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.Viewer.frmReportViewer.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ADMS.Forms.frmADMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmArchieveLog.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmATMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmItemReceipt.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmProductServiceInformation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceDetails.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceProviderInformation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseIssue.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportacms.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportstockinformation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.Viewer.frmReportViewer.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmApproved.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmCollectionSendToAccounts.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDemandRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDetailsList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDietCategory.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEditableApprovedQty.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEmpMealRegister.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnbDemandRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFNBMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnBReceived.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodCategory.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodInventoriesVoucher.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodItem.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMaster.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMenuSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmfoodMenutype.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodService.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmIssueCancel.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemStockList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialIssueRm.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialReceiptRm.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealIssued.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealSetupConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMenuItemSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmPurchaseReqApproved.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionListRm.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionRm.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmRmOpening.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSerarch.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSetmenu.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitors.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitorsDetails.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklyChart.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklySetmenu.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.frmFNBreport.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptMealRegister.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptRawMaterial.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.Viewer.frmReportViewer.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmAssetTracker.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmBrandSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCompanySetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmConsumptionUnit.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCostCenter.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDayEnd.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisitionList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsumption.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptConsumpUnitCon.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptUnitWiseReqAdvanceSearch.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDRVerifyList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmGroupSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmInvMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueReturn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemDetailsByBatch.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemIssue.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMaster.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMasterUpdate.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemRates.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMajorGroup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMaterialReceive.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModelSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModifyItemIssue.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOpeningEntrySCM.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherConsumptionStoreAdj.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherReceiveStoreAdjust.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPacketType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPOModify.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPORecord.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseOrder.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseReturn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreLocation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreUserSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSubstoreStock.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSupplier.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTermsandCondition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingGroupwiseStock.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingPrPoMr.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReceive.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReqNumList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferRequisitionSCM.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReturnSCM.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTreeView.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitConversion.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitDetails.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmVerifyRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseConfig.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWhDeptAssign.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.ParameterForms.frmInvMSReportManager.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.Viewer.frmReportViewer.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmCollectionSendToAccounts.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumerPurpose.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionForm.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionPurpose.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDayClose.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugCompany.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDeptConsump.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDose.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugGroupSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugIssue.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugMaster.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugPacketType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugRouteSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugUnit.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmGRNSearchForReturn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmIssueReturn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmItemRates.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMaterialReceive.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugDose.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugIssue.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMRRTest.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmOpeningEntry.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyLocation.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyUsers.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPHRMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPOTypes.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseOrder.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisitionList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseReturn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSubstoreDrugs.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSupplier.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTermsConditions.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTrackingPrPoMr.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReceive.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReqNumList.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisition.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisitionPharmacy.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReturn.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.ParameterForms.frmPHRMSReportManager.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmReportViewer.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmTest.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedFacilites.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmNurseStationSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmPRMSMain.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomType.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmWardSetup.resources
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.GenerateResource.Cache
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.config
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.manifest
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.application
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.pdb
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csprojResolveAssemblyReference.cache
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.TrustInfo.xml
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe.manifest
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.application
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe
+E:\AGH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.pdb
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csprojResolveAssemblyReference.cache
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmLogIn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmMainModuleController.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.Properties.Resources.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmACCMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfigEdit.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAdjustment.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBankReconcilation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBranchConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCategoryTreeview.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCollectionStatementsSummary.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategory.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategoryTransaction.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCenter.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFiscalYear.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFixedAssestsConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmGroupConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmInventoryCosting.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedger.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgerList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgeropn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPurposeSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHead.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadGroup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSearch.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedger.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedgerTree.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierRefNoSerach.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierVoucher.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmTreeView.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucher.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherArchive.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherDetails.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportaccounts.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportBankReconcilation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportFixedAssets.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportLedger.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportManager.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportvoucher.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCashflow.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCostCategory.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportHospitalColl.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.Viewer.frmReportViewer.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAccessLevel.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmACMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAssignUser.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateAccessControl.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateObject.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateSecurityQuestion.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUser.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUserGroup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmFormatPassword.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGetUserModule.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGrpObjMap.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmPasswordReset.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmUserObject.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSReportManager.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSSerach.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.Viewer.frmReportViewer.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ADMS.Forms.frmADMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmArchieveLog.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmATMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmItemReceipt.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmProductServiceInformation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceDetails.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceProviderInformation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseIssue.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmAdmittedPatientInfo.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmDietSubType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmPatientDietAssign.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmPatientListDietAssign.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmPatientListDietAssignDetails.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmTotalOrderList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmWeeklyDietSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmApproved.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmCollectionSendToAccounts.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDemandRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDetailsList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDietCategory.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEditableApprovedQty.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEmpMealRegister.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnbDemandRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFNBMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnBReceived.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodCategory.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodInventoriesVoucher.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodItem.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMaster.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMenuSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmfoodMenutype.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodService.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmIssueCancel.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemStockList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialIssueRm.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialReceiptRm.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealIssued.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealSetupConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMenuItemSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmPurchaseReqApproved.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionListRm.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionRm.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmRmOpening.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSerarch.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSetmenu.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitors.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitorsDetails.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklyChart.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklySetmenu.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.frmFNBreport.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptMealRegister.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptRawMaterial.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.Viewer.frmReportViewer.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmAssetTracker.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmBrandSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCompanySetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmConsumptionUnit.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCostCenter.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDayEnd.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisitionList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsumption.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptConsumpUnitCon.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptUnitWiseReqAdvanceSearch.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDRVerifyList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmGroupSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmInvMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueReturn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemDetailsByBatch.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemIssue.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMaster.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMasterUpdate.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemRates.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMajorGroup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMaterialReceive.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModelSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModifyItemIssue.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOpeningEntrySCM.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherConsumptionStoreAdj.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherReceiveStoreAdjust.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPacketType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPOModify.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPORecord.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseOrder.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseReturn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreLocation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreUserSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSubstoreStock.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSupplier.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTermsandCondition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingGroupwiseStock.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingPrPoMr.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReceive.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReqNumList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferRequisitionSCM.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReturnSCM.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTreeView.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitConversion.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitDetails.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmVerifyRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseConfig.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWhDeptAssign.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.ParameterForms.frmInvMSReportManager.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.Viewer.frmReportViewer.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmCollectionSendToAccounts.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumerPurpose.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionForm.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionPurpose.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDayClose.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugCompany.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDeptConsump.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDose.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugGroupSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugIssue.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugMaster.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugPacketType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugRouteSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugUnit.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmGRNSearchForReturn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmIssueReturn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmItemRates.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMaterialReceive.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugDose.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugIssue.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMRRTest.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmOpeningEntry.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyLocation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyUsers.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPHRMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPOTypes.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseOrder.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisitionList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseReturn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSubstoreDrugs.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSupplier.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTermsConditions.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTrackingPrPoMr.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReceive.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReqNumList.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisition.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisitionPharmacy.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReturn.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.ParameterForms.frmPHRMSReportManager.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmReportViewer.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmTest.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedFacilites.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmNurseStationSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmPRMSMain.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomType.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmWardSetup.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.GenerateResource.Cache
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.pdb
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.config
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.manifest
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.application
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.pdb
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportacms.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportstockinformation.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.Viewer.frmReportViewer.resources
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.TrustInfo.xml
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe.manifest
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.application
+E:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\OthersEXE.pdb
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.pdb
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmLogIn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmMainModuleController.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.Properties.Resources.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmACCMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAdjustment.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBankReconcilation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBranchConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCategoryTreeview.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCollectionStatementsSummary.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategory.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategoryTransaction.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCenter.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFiscalYear.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFixedAssestsConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmGroupConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmInventoryCosting.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedger.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgerList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgeropn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPurposeSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHead.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadGroup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSearch.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierRefNoSerach.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierVoucher.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmTreeView.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucher.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherArchive.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherDetails.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportaccounts.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportBankReconcilation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportFixedAssets.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportLedger.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportManager.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportvoucher.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCashflow.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCostCategory.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportHospitalColl.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAccessLevel.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmACMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAssignUser.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateAccessControl.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateObject.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateSecurityQuestion.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUser.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUserGroup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmFormatPassword.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGetUserModule.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGrpObjMap.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmPasswordReset.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmUserObject.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSReportManager.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSSerach.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ADMS.Forms.frmADMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmArchieveLog.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmATMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmItemReceipt.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmProductServiceInformation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceDetails.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmServiceProviderInformation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseIssue.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Forms.frmWarehouseType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportacms.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.ParameterForms.frmATMSReportstockinformation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ATMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmAdmittedPatientInfo.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmDietSubType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmPatientDietAssign.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmPatientListDietAssign.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmPatientListDietAssignDetails.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmTotalOrderList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DIET.Forms.frmWeeklyDietSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmApproved.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmCollectionSendToAccounts.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDemandRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDetailsList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmDietCategory.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEditableApprovedQty.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmEmpMealRegister.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnbDemandRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFNBMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnBReceived.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodCategory.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodInventoriesVoucher.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodItem.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMaster.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMenuSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmfoodMenutype.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodService.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmIssueCancel.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemStockList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialIssueRm.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMaterialReceiptRm.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealIssued.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMealSetupConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmMenuItemSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmPurchaseReqApproved.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionListRm.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionRm.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmRmOpening.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSerarch.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmSetmenu.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitors.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmVisitorsDetails.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklyChart.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmWeeklySetmenu.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.frmFNBreport.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptMealRegister.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptRawMaterial.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmAssetTracker.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmBrandSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCompanySetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmConsumptionUnit.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmCostCenter.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDayEnd.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDemandRequisitionList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDepartmentalConsumption.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptConsumpUnitCon.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptUnitWiseReqAdvanceSearch.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDRVerifyList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmGroupSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmInvMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueReturn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmIssueType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemDetailsByBatch.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemIssue.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMaster.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemMasterUpdate.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmItemRates.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMajorGroup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmMaterialReceive.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModelSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmModifyItemIssue.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOpeningEntrySCM.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherConsumptionStoreAdj.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmOtherReceiveStoreAdjust.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPacketType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPOModify.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPORecord.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseOrder.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseRequisitionList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseReturn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreLocation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmStoreUserSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSubstoreStock.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSupplier.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTermsandCondition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingGroupwiseStock.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTrackingPrPoMr.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReceive.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReqNumList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferRequisitionSCM.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTransferReturnSCM.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmTreeView.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitConversion.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmUnitDetails.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmVerifyRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWarehouseType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmWhDeptAssign.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.ParameterForms.frmInvMSReportManager.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmCollectionSendToAccounts.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumerPurpose.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionForm.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmConsumptionPurpose.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDayClose.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugCompany.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDeptConsump.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugDose.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugGroupSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugIssue.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugMaster.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugPacketType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugRouteSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmDrugUnit.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmGRNSearchForReturn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmIssueReturn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmItemRates.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMaterialReceive.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugDose.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmModifyDrugIssue.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmMRRTest.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmOpeningEntry.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyLocation.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPharmacyUsers.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPHRMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPOTypes.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseOrder.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseRequisitionList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmPurchaseReturn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSubstoreDrugs.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmSupplier.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTermsConditions.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTrackingPrPoMr.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReceive.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReqNumList.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisition.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferRequisitionPharmacy.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Forms.frmTransferReturn.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.ParameterForms.frmPHRMSReportManager.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PHRMS.Reports.Viewer.frmTest.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedFacilites.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmNurseStationSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmPRMSMain.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomType.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmWardSetup.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.GenerateResource.Cache
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfig.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfigEdit.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedger.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedgerTree.resources
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.config
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.manifest
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.application
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.pdb
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.TrustInfo.xml
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe.manifest
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.application
+D:\AAH_BackOffice_10_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csprojResolveAssemblyReference.cache
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmLogIn.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmMainModuleController.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.Properties.Resources.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.frmAccessoriesMedicine.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmACCMSMain.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfig.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfigEdit.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAdjustment.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBankReconcilation.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBranchConfig.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCategoryTreeview.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmChequeAllotment.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCheckGenerator.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCollectionStatementsSummary.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategory.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategoryTransaction.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCenter.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFiscalYear.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFixedAssestsConfig.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmGroupConfig.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmInventoryCosting.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedger.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgerList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgeropn.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPostVoucherCancel.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCheckPrint.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmProcessJournal.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmProcessjournalCreate.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPurposeSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHead.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadGroup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSearch.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedger.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedgerTree.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierRefNoSerach.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierVoucher.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmTreeView.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucher.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherArchive.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherDetails.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportaccounts.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportBankReconcilation.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportFixedAssets.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportLedger.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportMain.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportvoucher.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCashflow.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCostCategory.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportHospitalColl.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAccessLevel.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmACMSMain.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAssignUser.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateAccessControl.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateObject.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateSecurityQuestion.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUser.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUserGroup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmDecryptPassword.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmFormatPassword.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGetUserModule.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGrpObjMap.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmPasswordReset.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmUserObject.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSSerach.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmAgeingSearch_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmApprovedBillEntry.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillingMain.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillProcessApproved.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillReceipt.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillReceiptList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillTracking.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillTrackingList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmConfig.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmDashBoard.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmDashBoard_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmInvoiceList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmManualBillLatest_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmManualEnt_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPaymentNo.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPoReceipt.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPoReceiptforBill.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPoReceiptforBillList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSerach.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmSupplierDueList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSupplierList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSupplierType.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSupplierUpdate.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmTaxVatMapping.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frm_bill_checked_by_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Reports.ParameterForms.frmBillReport.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DMS.Reports.ParameterForms.frmDMSCollectionReport.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DMS.Reports.ParameterForms.frmDMSReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnbCurrentPatient.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodCategory.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMaster.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptMealRegister.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.fmrDutyRoasterNew.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmDailyAttendance.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmDisplayRosterDuty.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmEmployeeLeaveRegister.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmEmployeeLeaveRequisition.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmLeaveApproved.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmLeaveCancelCause.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmLeaveRequestListOfHead.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmMonthlyAttendance.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmRosterDutySetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmShiftSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmShiftTimingSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmThanaSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmAppointmentLetter.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmAttendanceReport.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmEmployeeOthersReport.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmEmployeeReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmHRReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmLeaveReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmOrganizationSetupReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmPayrollReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.ParameterForms.frmInvMSReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.IPD.Forms.frmOthersMedicineEntry.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.IPD.Reports.ParameterForms.frmIPDReportManagerForOtherModule.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.IPD.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.OPD.Reports.ParameterForms.frmReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.OPD.Reports.ParameterForms.frmReportOPDCollection.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.OPD.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedFacilites.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedType.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmNurseStationSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmPRMSMain.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomType.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmWardSetup.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmAlotmentTimeSetUp.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmConsumptionOfEmp.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDepartmentalConsList.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDepartmentalConsListUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDepartmentalConsumptionUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDeptConsumpUnitCon.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDeptConsumpUnitConUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptConsumpUnitCon_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmParientSearch_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseReturn_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmReplacementSCMUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSubStoreIssue_Latest.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmSubstoreStockUNI.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmTransferReceiveUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmTransferReqNumListUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmTransferRequisitionSCMUNIF.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmUniformEmpConfig.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmUNIMain.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Reports.ParameterForms.frmUNIReportManager.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Reports.Viewer.frmReportViewer.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.GenerateResource.Cache
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.config
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.manifest
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.application
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.pdb
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\Oracle.ManagedDataAccess.dll
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.TrustInfo.xml
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe.manifest
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.application
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.pdb
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmNoteAdd.resources
+D:\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csprojResolveAssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmLogIn.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.frmMainModuleController.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.Properties.Resources.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.frmAccessoriesMedicine.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmACCMSMain.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfig.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAccountsConfigEdit.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmAdjustment.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBankReconcilation.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmBranchConfig.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCategoryTreeview.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmChequeAllotment.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCheckGenerator.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCollectionStatementsSummary.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategory.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCategoryTransaction.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCostCenter.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFiscalYear.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmFixedAssestsConfig.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmGroupConfig.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmInventoryCosting.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedger.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgerList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmLedgeropn.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmNoteAdd.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPostVoucherCancel.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmCheckPrint.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmProcessJournal.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmProcessjournalCreate.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmPurposeSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHead.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadGroup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmRevenueHeadSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSearch.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedger.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSubLedgerTree.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierRefNoSerach.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmSupplierVoucher.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmTreeView.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucher.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherArchive.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Forms.frmVoucherDetails.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportaccounts.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportBankReconcilation.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportFixedAssets.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportLedger.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportMain.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSReportvoucher.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCashflow.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportCostCategory.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.ParameterForms.frmACCMSRReportHospitalColl.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACCMS.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAccessLevel.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmACMSMain.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmAssignUser.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateAccessControl.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateObject.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateSecurityQuestion.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUser.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmCreateUserGroup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmDecryptPassword.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmFormatPassword.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGetUserModule.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmGrpObjMap.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmPasswordReset.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmUserObject.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.ParameterForms.frmACMSSerach.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmAgeingSearch_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmApprovedBillEntry.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillingMain.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillProcessApproved.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillReceipt.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillReceiptList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillTracking.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmBillTrackingList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmConfig.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmDashBoard.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmDashBoard_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmInvoiceList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmManualBillLatest_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmManualEnt_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPaymentNo.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPoReceipt.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPoReceiptforBill.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmPoReceiptforBillList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSerach.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.ACMS.Forms.frmSupplierDueList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSupplierList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSupplierType.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmSupplierUpdate.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frmTaxVatMapping.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Forms.frm_bill_checked_by_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Reports.ParameterForms.frmBillReport.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.BILLING.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DMS.Reports.ParameterForms.frmDMSCollectionReport.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DMS.Reports.ParameterForms.frmDMSReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.DMS.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFnbCurrentPatient.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodCategory.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Forms.frmFoodMaster.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.ParameterForms.frmRptMealRegister.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.FNB.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.fmrDutyRoasterNew.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmDailyAttendance.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmDisplayRosterDuty.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmEmployeeLeaveRegister.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmEmployeeLeaveRequisition.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmLeaveApproved.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmLeaveCancelCause.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmLeaveRequestListOfHead.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmMonthlyAttendance.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmRosterDutySetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmShiftSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmShiftTimingSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Forms.frmThanaSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmAppointmentLetter.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmAttendanceReport.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmEmployeeOthersReport.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmEmployeeReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmHRReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmLeaveReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmOrganizationSetupReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.ParameterForms.frmPayrollReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.HR.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.ParameterForms.frmInvMSReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.InvMS.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.IPD.Forms.frmOthersMedicineEntry.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.IPD.Reports.ParameterForms.frmIPDReportManagerForOtherModule.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.IPD.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.OPD.Reports.ParameterForms.frmReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.OPD.Reports.ParameterForms.frmReportOPDCollection.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.OPD.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedFacilites.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmBedType.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmNurseStationSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmPRMSMain.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmRoomType.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.PRMS.Forms.frmWardSetup.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmAlotmentTimeSetUp.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmConsumptionOfEmp.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDepartmentalConsList.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDepartmentalConsListUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDepartmentalConsumptionUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDeptConsumpUnitCon.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmDeptConsumpUnitConUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmDeptConsumpUnitCon_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmParientSearch_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmPurchaseReturn_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmReplacementSCMUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.INVMS.Forms.frmSubStoreIssue_Latest.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmSubstoreStockUNI.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmTransferReceiveUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmTransferReqNumListUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmTransferRequisitionSCMUNIF.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmUniformEmpConfig.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Forms.frmUNIMain.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Reports.ParameterForms.frmUNIReportManager.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.UI.UNI.Reports.Viewer.frmReportViewer.resources
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.GenerateResource.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.ModuleController.csproj.CoreCompileInputs.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe.manifest
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.application
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.exe
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\AAH_BACKOFFICE.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.CrystalReports.Design.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.CrystalReports.Engine.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportSource.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.Shared.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.Windows.Forms.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.Web.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\bin\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.TrustInfo.xml
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.exe.manifest
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AAH_BACKOFFICE.application
+D:\New folder\AAH_BackOffice_13_10_16\AH.ModuleController\obj\Debug\AH.Modul.B502209C.Up2Date

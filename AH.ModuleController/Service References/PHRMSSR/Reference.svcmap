@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="ebfbe172-de3b-429b-88d1-ba1a4e11912d" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:5034/PHRMS/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service.xsd" MetadataType="Schema" ID="043cd7c8-5cae-486f-9ade-6c55f5fce3b1" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service1.xsd" MetadataType="Schema" ID="12a84578-0acc-42ea-b0ca-f50c6f91f338" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="Service2.xsd" MetadataType="Schema" ID="61834fc6-fb93-4464-bb4f-65ee5117ad4b" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="PHRMSWS1.wsdl" MetadataType="Wsdl" ID="2dee9346-c83f-4968-bfb6-1240e1069894" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?wsdl" />
+    <MetadataFile FileName="Service3.xsd" MetadataType="Schema" ID="82969d00-d726-49df-b5db-9517661ca498" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd7" />
+    <MetadataFile FileName="Service.disco" MetadataType="Disco" ID="0f67508f-ae00-40e8-ac20-8872fbf3fc82" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?disco" />
+    <MetadataFile FileName="Service4.xsd" MetadataType="Schema" ID="e4ff2d7a-368c-434f-9566-cd5353074923" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Service5.xsd" MetadataType="Schema" ID="4f0503c0-4ea8-40f0-a593-82285061e6fc" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="Service6.xsd" MetadataType="Schema" ID="f1d265f1-d9cc-47bd-bd6a-eb65eb3c7712" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd8" />
+    <MetadataFile FileName="Service7.xsd" MetadataType="Schema" ID="db579593-6ef5-4bb6-8a9f-4dfc81a035b1" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd3" />
+    <MetadataFile FileName="Service8.xsd" MetadataType="Schema" ID="d7eda495-f15e-48a9-b125-f744ec92e893" SourceId="1" SourceUrl="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd6" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

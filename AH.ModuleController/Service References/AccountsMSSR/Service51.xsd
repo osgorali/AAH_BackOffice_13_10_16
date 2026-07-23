@@ -1,0 +1,3686 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://192.168.54.60:100/ACCMSSR/Service.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:100/ACCMSSR/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:100/ACCMSSR/Service.svc?xsd=xsd4" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:element name="UpdateRevHdGr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="urvgr" nillable="true" type="q1:RevenueHeadGroup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateRevHdGrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateRevHdGrResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveRevenueHead">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="rvihd" nillable="true" type="q2:RevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveRevenueHeadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveRevenueHeadResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateRevHead">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="urvshd" nillable="true" type="q3:RevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateRevHeadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateRevHeadResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevHdGrps">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevHdGrpsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="GetRevHdGrpsResult" nillable="true" type="q4:ArrayOfRevenueHeadGroup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyRevHdGr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="groupid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyRevHdGrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VerifyRevHdGrResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueHead">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueHeadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="GetRevenueHeadResult" nillable="true" type="q5:ArrayOfRevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueHeads">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="headgr" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueHeadsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="GetRevenueHeadsResult" nillable="true" type="q6:ArrayOfRevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyRevHead">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="headid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyRevHeadResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VerifyRevHeadResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveHeadAssign">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="hdas" nillable="true" type="q7:DepartmentRevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveHeadAssignResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveHeadAssignResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateHdAss">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="uhdas" nillable="true" type="q8:DepartmentRevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateHdAssResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateHdAssResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHeadAssign">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetHeadAssignResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetHeadAssignResult" nillable="true" type="q9:ArrayOfDepartmentRevenueHead" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueGroup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueGroupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetRevenueGroupResult" nillable="true" type="q10:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerCodeAllocation">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerCodeAllocationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetLedgerCodeAllocationResult" nillable="true" type="q11:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostCenterTransaction">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostCenterTransactionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCostCenterTransactionResult" nillable="true" type="q12:ArrayOfCostCenterTransation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayCostcenterTransaction">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayCostcenterTransactionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="DisplayCostcenterTransactionResult" nillable="true" type="q13:ArrayOfCostCenterTransation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveCostCentertransaction">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCategoryCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCostCenterCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Amount" type="xs:double" />
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="oct" nillable="true" type="q14:CostCenterTransation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveCostCentertransactionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveCostCentertransactionResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateCostCenterTran">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCategoryCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCostCenterCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Amount" type="xs:double" />
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="oct" nillable="true" type="q15:CostCenterTransation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateCostCenterTranResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateCostCenterTranResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostCategoryReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Branchid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostCategoryReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCostCategoryReportResult" nillable="true" type="q16:ArrayOfCostCategoryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCashflowReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Branchid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCashflowReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCashflowReportResult" nillable="true" type="q17:ArrayOfCashflowRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveTree">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strparent" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strgroup" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strgroup1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveTreeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveTreeResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostcategoryTreeview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostcategoryTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCostcategoryTreeviewResult" nillable="true" type="q18:ArrayOfCostCategoryTreeview" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostcenterTreeview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostcenterTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCostcenterTreeviewResult" nillable="true" type="q19:ArrayOfCostCategoryTreeview" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionHospital">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" type="xs:int" />
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionHospitalResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCollectionHospitalResult" nillable="true" type="q20:ArrayOfCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupTreeviewSelection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strSelection" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupTreeviewSelectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetGroupTreeviewSelectionResult" nillable="true" type="q21:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetArchieve">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intWhere1" type="xs:int" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PostStatus" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetArchieveResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetArchieveResult" nillable="true" type="q22:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankReconcilation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Contol" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankReconcilationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBankReconcilationResult" nillable="true" type="q23:ArrayOfBankReconcilation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetParticulars">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Contol" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetParticularsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetParticularsResult" nillable="true" type="q24:ArrayOfBankReconcilation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNameBank">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNameBankResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetLedgerNameBankResult" nillable="true" type="q25:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveBankReconcilationSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBrLcode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strLcode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblDr" type="xs:double" />
+        <xs:element minOccurs="0" name="dblCr" type="xs:double" />
+        <xs:element minOccurs="0" name="dblChildAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strtoby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strChequeNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strchequeDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBankDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBkChargePer" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBkAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="sstrPostStatus" nillable="true" type="xs:string" />
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="Br" nillable="true" type="q26:BankReconcilation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveBankReconcilationSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveBankReconcilationSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankReconcilationRpt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankReconcilationRptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBankReconcilationRptResult" nillable="true" type="q27:ArrayOfBankReconcilationRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocation">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLocationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLocationResult" nillable="true" type="q28:ArrayOfFixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Getsupplier">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetsupplierResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetsupplierResult" nillable="true" type="q29:ArrayOfFixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAdjustment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="FaAdj" nillable="true" type="q30:FixedAssetsAdjustment" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAdjustmentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveAdjustmentResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateAdjustment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="FaAdj" nillable="true" type="q31:FixedAssetsAdjustment" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateAdjustmentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateAdjustmentResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteAdjustment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="FaAdj" nillable="true" type="q32:FixedAssetsAdjustment" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteAdjustmentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteAdjustmentResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsAdjustment">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsAdjustmentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetFixedAssetsAdjustmentResult" nillable="true" type="q33:ArrayOfFixedAssetsAdjustment" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsRo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strWhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsRoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetFixedAssetsRoResult" nillable="true" type="q34:ArrayOfFixedAssetsRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFxdDepreciationLedger">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFxdDepreciationLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetFxdDepreciationLedgerResult" nillable="true" type="q35:ArrayOfFixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSupplierLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Ledgergroup" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSupplierLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q36="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetSupplierLedgerResult" nillable="true" type="q36:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetManufacturerName">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetManufacturerNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q37="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetManufacturerNameResult" nillable="true" type="q37:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsDetailsRo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsDetailsRoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q38="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetFixedAssetsDetailsRoResult" nillable="true" type="q38:ArrayOfFixedAssetsDetailsRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveWrittenDownValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strWhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveWrittenDownValueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveWrittenDownValueResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTraiBalanceReportsLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTraiBalanceReportsLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q39="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetTraiBalanceReportsLedgerResult" nillable="true" type="q39:ArrayOfTrailBalanceRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCashOpening">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCashOpeningResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q40="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCashOpeningResult" nillable="true" type="q40:ArrayOfCashflowRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateScript">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgercode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="grcode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateScriptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateScriptResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFiscalYear">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q41="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="fy" nillable="true" type="q41:FinancialYear" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFiscalYearResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFiscalYearResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFiscalYear">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q42="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="fy" nillable="true" type="q42:FinancialYear" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFiscalYearResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFiscalYearResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFiscalYear">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFiscalYearResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q43="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetFiscalYearResult" nillable="true" type="q43:ArrayOfFinancialYear" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetActiveFiscalYear">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetActiveFiscalYearResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q44="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetActiveFiscalYearResult" nillable="true" type="q44:ArrayOfFinancialYear" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteLedgerTreeview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerName" nillable="true" type="xs:string" />
+        <xs:element xmlns:q45="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="fy" nillable="true" type="q45:Ledgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteLedgerTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteLedgerTreeviewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteGroupTreeview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGrName" nillable="true" type="xs:string" />
+        <xs:element xmlns:q46="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="fy" nillable="true" type="q46:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteGroupTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteGroupTreeviewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationGrid">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationGridResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q47="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerInformationGridResult" nillable="true" type="q47:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionSummary">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionSummaryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q48="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="GetCollectionSummaryResult" nillable="true" type="q48:ArrayOfOPDPayment" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankReconPost">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankReconPostResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q49="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBankReconPostResult" nillable="true" type="q49:ArrayOfBankReconcilation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertIntegretedBr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MofuleRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblTotalAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="voucheras" type="xs:int" />
+        <xs:element minOccurs="0" name="strdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="LedgerName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ReverseLEdger" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Narration" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intModule" type="xs:int" />
+        <xs:element xmlns:q50="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="fy" nillable="true" type="q50:BankReconcilation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertIntegretedBrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertIntegretedBrResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgnstRefNoFromLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAgnstRefNoFromLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q51="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetAgnstRefNoFromLedgerResult" nillable="true" type="q51:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNameJVDr">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNameJVDrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q52="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerNameJVDrResult" nillable="true" type="q52:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNameJVCr">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNameJVCrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q53="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerNameJVCrResult" nillable="true" type="q53:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAmountFRefNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAmountFRefNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q54="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetAmountFRefNoResult" nillable="true" type="q54:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucherSetupSupp">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strissueNo" nillable="true" type="xs:string" />
+        <xs:element xmlns:q55="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q55:VoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucherSetupSuppResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveVoucherSetupSuppResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucheChildrSetupSupp">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element xmlns:q56="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q56:VoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucheChildrSetupSuppResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveVoucheChildrSetupSuppResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetvoucherPaymentStatus">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetvoucherPaymentStatusResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q57="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetvoucherPaymentStatusResult" nillable="true" type="q57:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIPDTestFeeByMRNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MR_No" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIPDTestFeeByMRNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q58="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetIPDTestFeeByMRNoResult" nillable="true" type="q58:ArrayOfCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveDumpSuppRefNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="paymentstring" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveDumpSuppRefNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveDumpSuppRefNoResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSuppJvfromDump">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strledgerName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSuppJvfromDumpResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q59="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetSuppJvfromDumpResult" nillable="true" type="q59:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNamefromRef">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerNamefromRefResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q60="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerNamefromRefResult" nillable="true" type="q60:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetUserWiseCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="branchid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetUserWiseCollectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q61="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetUserWiseCollectionResult" nillable="true" type="q61:ArrayOfCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReportNew_1036">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReportNew_1036Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q62="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerDetailsReportNew_1036Result" nillable="true" type="q62:ArrayOfGRP_1036" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReportNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReportNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q63="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerDetailsReportNewResult" nillable="true" type="q63:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetOPDIPDDiagnosticService">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetOPDIPDDiagnosticServiceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q64="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetOPDIPDDiagnosticServiceResult" nillable="true" type="q64:ArrayOfCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveInventoryCosting">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PTdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveInventoryCostingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveInventoryCostingResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetInventoryCosting">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="status" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetInventoryCostingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q65="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetInventoryCostingResult" nillable="true" type="q65:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucherIntegretedCosting">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="modulerefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblNetAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="intvtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strLedger" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strReveseLedegr" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strNarration" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intModule" type="xs:int" />
+        <xs:element xmlns:q66="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q66:VoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucherIntegretedCostingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveVoucherIntegretedCostingResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptGroupDicByTypeHRM">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptGroupDicByTypeHRMResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q67="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDeptGroupDicByTypeHRMResult" nillable="true" type="q67:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q68="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDeptSetupResult" nillable="true" type="q68:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveGroupSetupNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGRName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strUnder" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strNature" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCashFlow" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="lngSlNo" type="xs:long" />
+        <xs:element xmlns:q69="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="grp" nillable="true" type="q69:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveGroupSetupNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveGroupSetupNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateLedgerSetupNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q70="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q70:Ledgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateLedgerSetupNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateLedgerSetupNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateGroupSetupNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q71="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="grp" nillable="true" type="q71:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateGroupSetupNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateGroupSetupNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveLedgerSetupNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strGrpUnder" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="status" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Currencysymbol" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intCostCenter" type="xs:int" />
+        <xs:element minOccurs="0" name="groupCodeAllocation" nillable="true" type="xs:string" />
+        <xs:element xmlns:q72="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objldr" nillable="true" type="q72:Ledgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveLedgerSetupNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveLedgerSetupNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupConfigNew">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupConfigNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q73="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetGroupConfigNewResult" nillable="true" type="q73:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetgroupSubLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetgroupSubLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q74="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetgroupSubLedgerResult" nillable="true" type="q74:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerTreeviewSubLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vstrRoot" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerTreeviewSubLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q75="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerTreeviewSubLedgerResult" nillable="true" type="q75:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSubledgerGroup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGrCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intstatus" type="xs:int" />
+        <xs:element xmlns:q76="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="grp" nillable="true" type="q76:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSubledgerGroupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateSubledgerGroupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSubledgerTreeview">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSubledgerTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q77="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetSubledgerTreeviewResult" nillable="true" type="q77:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueHeadDept">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRevenueHeadDeptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q78="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetRevenueHeadDeptResult" nillable="true" type="q78:ArrayOfCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetComprehensiveIncome">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CF_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CT_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PF_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PT_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="primarytype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetComprehensiveIncomeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q79="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetComprehensiveIncomeResult" nillable="true" type="q79:ArrayOfProfitlossRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetReciptPaymentNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetReciptPaymentNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q80="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetReciptPaymentNewResult" nillable="true" type="q80:ArrayOfReceiptPaymentRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetbangnaNameafterPpayment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetbangnaNameafterPpaymentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q81="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetbangnaNameafterPpaymentResult" nillable="true" type="q81:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBanglaAfterPayment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRemarks" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strWhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBanglaAfterPaymentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateBanglaAfterPaymentResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIPDMedicine">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIPDMedicineResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q82="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetIPDMedicineResult" nillable="true" type="q82:ArrayOfMedicine" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetOPDMedicine">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetOPDMedicineResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q83="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetOPDMedicineResult" nillable="true" type="q83:ArrayOfMedicine" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAccesories">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAccesoriesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q84="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetAccesoriesResult" nillable="true" type="q84:ArrayOfMedicine" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMSUIPDAccesories">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMSUIPDAccesoriesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q85="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetMSUIPDAccesoriesResult" nillable="true" type="q85:ArrayOfMedicine" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccessoriesMedicineConsumption">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strvDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblOpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblBillabl" type="xs:double" />
+        <xs:element minOccurs="0" name="dblMsuBillable" type="xs:double" />
+        <xs:element minOccurs="0" name="strentryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strcomID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strlocID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strMachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccessoriesMedicineConsumptionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveAccessoriesMedicineConsumptionResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="checkConsuomption">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="checkConsuomptionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="checkConsuomptionResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentVoucherfromUniq">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentVoucherfromUniqResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q86="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetPaymentVoucherfromUniqResult" nillable="true" type="q86:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDebitvoucherNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDebitvoucherNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q87="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetDebitvoucherNoResult" nillable="true" type="q87:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveChequePrint">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q88="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="rvgr" nillable="true" type="q88:ChequePrint" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveChequePrintResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveChequePrintResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequePrint">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="C_Amount" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="C_CheqNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="C_Bank_Name" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="C_Payment_Type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequePrintResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q89="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetChequePrintResult" nillable="true" type="q89:ArrayOfChequePrint" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankDropDown">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankDropDownResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q90="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetBankDropDownResult" nillable="true" type="q90:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBank">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBankResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q91="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBankResult" nillable="true" type="q91:ArrayOfBank" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GenerateChequeSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q92="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="bk" nillable="true" type="q92:Bank" />
+        <xs:element minOccurs="0" name="fromCheq" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="toCheq" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PreFix" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="LocationID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="MachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GenerateChequeSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GenerateChequeSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequeInformation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequeInformationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q93="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetChequeInformationResult" nillable="true" type="q93:ArrayOfChequePrint" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveChequeAllotment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="LCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Lname" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ChqNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Amount" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Chqdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ValidDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Payment_Type" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="LocationID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="MachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveChequeAllotmentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveChequeAllotmentResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationGridByGroupCode">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationGridByGroupCodeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q94="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerInformationGridByGroupCodeResult" nillable="true" type="q94:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationGridByGroupCodeLL">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationGridByGroupCodeLLResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q95="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerInformationGridByGroupCodeLLResult" nillable="true" type="q95:ArrayOfLCheque" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequePrintReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" type="xs:int" />
+        <xs:element minOccurs="0" name="cp_ChequeNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequePrintReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q96="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetChequePrintReportResult" nillable="true" type="q96:ArrayOfChequePrint" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequeRegisterPrintReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" type="xs:int" />
+        <xs:element minOccurs="0" name="cp_ChequeNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetChequeRegisterPrintReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q97="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetChequeRegisterPrintReportResult" nillable="true" type="q97:ArrayOfChequeRegisterDetailsPrint" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentBankAdvice">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" type="xs:int" />
+        <xs:element minOccurs="0" name="cp_ChequeNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentBankAdviceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q98="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetPaymentBankAdviceResult" nillable="true" type="q98:ArrayOfChequeBankAdvice" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Delete_Cheque">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Cheque" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Delete_ChequeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Delete_ChequeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveChequeNote">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="chequeNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Note" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="LocationID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="MachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveChequeNoteResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveChequeNoteResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillCancelMasters">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="user_id" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillCancelMastersResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateBillCancelMastersResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillApprovedMasters">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="user_id" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillApprovedMastersResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateBillApprovedMastersResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillApprovedMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element xmlns:q99="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q99:Billling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillApprovedMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateBillApprovedMasterResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillApproved">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPoNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSupplierID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBillAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strRemarks" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strHisberKath" nillable="true" type="xs:string" />
+        <xs:element xmlns:q100="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q100:Billling" />
+        <xs:element minOccurs="0" name="dblTaxPer" type="xs:double" />
+        <xs:element minOccurs="0" name="dblTaxAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblVatPer" type="xs:double" />
+        <xs:element minOccurs="0" name="dblVatAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmount" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBillApprovedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateBillApprovedResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiListChecked">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="payment_no" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiListCheckedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q101="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBiiListCheckedResult" nillable="true" type="q101:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetManualBillInformation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="entry_by" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetManualBillInformationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q102="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetManualBillInformationResult" nillable="true" type="q102:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="get_phar_vendor_id">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="get_phar_vendor_idResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q103="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="get_phar_vendor_idResult" nillable="true" type="q103:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetOthersBiiList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetOthersBiiListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q104="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetOthersBiiListResult" nillable="true" type="q104:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="get_vendor_id">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="get_vendor_idResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q105="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="get_vendor_idResult" nillable="true" type="q105:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDocName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDocNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q106="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetDocNameResult" nillable="true" type="q106:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBanlancesheetReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBanlancesheetReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetBanlancesheetReportResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSuppWisePayment">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSuppWisePaymentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q107="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetSuppWisePaymentResult" nillable="true" type="q107:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSCMConsumptionCost">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSCMConsumptionCostResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetSCMConsumptionCostResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveSCMConsForAllNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strvDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblOPDBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIPDBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblEMRBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblGiftBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblOPDBillableIssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIPDBillableIssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblEMRBillableIssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblGiftBillableIssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblOPDMsuBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIPDMsuBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblEmrMsuBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblGiftMsuBillableIssue" type="xs:double" />
+        <xs:element minOccurs="0" name="dblOPDMsuBilblssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIPDMsuBilblssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblEMRMsuBilblssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblGiftMsuBilblssueReturn" type="xs:double" />
+        <xs:element minOccurs="0" name="dblOpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dbEmrConsCost" type="xs:double" />
+        <xs:element minOccurs="0" name="dbDeptConsCost" type="xs:double" />
+        <xs:element minOccurs="0" name="strentryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strcomID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strlocID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strMachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveSCMConsForAllNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveSCMConsForAllNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGRN_Status_New">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGRN_Status_NewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetGRN_Status_NewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="get_supplier_new">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="get_supplier_newResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="get_supplier_newResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList_New">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList_NewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetBiiList_NewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList_Supplier_New">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="suppName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList_Supplier_NewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetBiiList_Supplier_NewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList_SuppStatus_New">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="suppName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="status" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList_SuppStatus_NewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetBiiList_SuppStatus_NewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccesorMedcnForConsAll">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strvDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblOpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblBillabl" type="xs:double" />
+        <xs:element minOccurs="0" name="dblMsuBillable" type="xs:double" />
+        <xs:element minOccurs="0" name="dbGiftShop" type="xs:double" />
+        <xs:element minOccurs="0" name="dbDeptConsCost" type="xs:double" />
+        <xs:element minOccurs="0" name="dbEmrConsCost" type="xs:double" />
+        <xs:element minOccurs="0" name="strentryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strcomID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strlocID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strMachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccesorMedcnForConsAllResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveAccesorMedcnForConsAllResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmarMedicine">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmarMedicineResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetEmarMedicineResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccesorMedcnDeptConsAll_">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strvDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblOpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblBillabl" type="xs:double" />
+        <xs:element minOccurs="0" name="dblMsuBillable" type="xs:double" />
+        <xs:element minOccurs="0" name="dbGiftShop" type="xs:double" />
+        <xs:element minOccurs="0" name="dbDeptConsCost" type="xs:double" />
+        <xs:element minOccurs="0" name="strentryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strcomID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strlocID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strMachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccesorMedcnDeptConsAll_Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveAccesorMedcnDeptConsAll_Result" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptConsumpMedicine">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptConsumpMedicineResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetDeptConsumpMedicineResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccessorMedcnConsAll">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strvDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblOpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblIpdMedicine" type="xs:double" />
+        <xs:element minOccurs="0" name="dblBillabl" type="xs:double" />
+        <xs:element minOccurs="0" name="dblMsuBillable" type="xs:double" />
+        <xs:element minOccurs="0" name="dbGiftShop" type="xs:double" />
+        <xs:element minOccurs="0" name="strentryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strcomID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strlocID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strMachineID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveAccessorMedcnConsAllResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveAccessorMedcnConsAllResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGiftShopCost">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGiftShopCostResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q108="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetGiftShopCostResult" nillable="true" type="q108:ArrayOfGiftShopCost" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Delete_Rev_Journal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="refno" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Delete_Rev_JournalResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Delete_Rev_JournalResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Save_Rev_Journal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="userid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="cid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="locid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="macid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Save_Rev_JournalResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Save_Rev_JournalResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Process_Journal_voucher">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Process_Journal_voucherResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_Process_Journal_voucherResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Update_Rev_Header_Setup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="userid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="str" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Update_Rev_Header_SetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Update_Rev_Header_SetupResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_LEDGER_FOR_SETUP">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_LEDGER_FOR_SETUPResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_LEDGER_FOR_SETUPResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_HIS_HEAD_SETUP">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_HIS_HEAD_SETUPResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_HIS_HEAD_SETUPResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiListForGrn">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiListForGrnResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q109="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBiiListForGrnResult" nillable="true" type="q109:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPoDetailsforBill">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPoDetailsforBillResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q110="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetPoDetailsforBillResult" nillable="true" type="q110:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertPoReceipt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strPONo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSuppliercode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stReceiveddate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBillAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="intType" type="xs:int" />
+        <xs:element minOccurs="0" name="strRemarks" nillable="true" type="xs:string" />
+        <xs:element xmlns:q111="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q111:Billling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertPoReceiptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertPoReceiptResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBillReceiptList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBillReceiptListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q112="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBillReceiptListResult" nillable="true" type="q112:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillReceipt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strBillNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stReceivaeddate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="suppid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strGrn" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblgrnAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblCertifyAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strRemarks" nillable="true" type="xs:string" />
+        <xs:element xmlns:q113="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q113:Billling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillReceiptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertBillReceiptResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSupplierStatus">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strBillNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPoNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intstatus" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSupplierStatusResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateSupplierStatusResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStrotetYpe">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStrotetYpeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q114="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetStrotetYpeResult" nillable="true" type="q114:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAllPoFromStroreType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAllPoFromStroreTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q115="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetAllPoFromStroreTypeResult" nillable="true" type="q115:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiiListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q116="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBiiListResult" nillable="true" type="q116:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strStoreType" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPaymentDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q117="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetPaymentDetailsResult" nillable="true" type="q117:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillTracking">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPoNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSupplierID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBillAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strRemarks" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strFwtoAc" nillable="true" type="xs:string" />
+        <xs:element xmlns:q118="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objbill" nillable="true" type="q118:Billling" />
+        <xs:element minOccurs="0" name="intStatus" type="xs:int" />
+        <xs:element minOccurs="0" name="dblCertiftAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strReceiptKey" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillTrackingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertBillTrackingResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateApproved">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strUniqueKey" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPoNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intstatus" type="xs:short" />
+        <xs:element minOccurs="0" name="strReceivedDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strReturnDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dbltaxPer" type="xs:double" />
+        <xs:element minOccurs="0" name="dbltaxAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblvatPer" type="xs:double" />
+        <xs:element minOccurs="0" name="dblVatAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strReturnRemarks" nillable="true" type="xs:string" />
+        <xs:element xmlns:q119="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q119:Billling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateApprovedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateApprovedResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPoNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSupplierID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intinclusive" type="xs:int" />
+        <xs:element minOccurs="0" name="intExclusive" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertBillConfigResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBillConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="poNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pSupplierCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBillConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q120="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBillConfigResult" nillable="true" type="q120:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBillInformation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBillInformationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q121="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBillInformationResult" nillable="true" type="q121:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InserSupplierType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q122="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="obgContype" nillable="true" type="q122:ContractorType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InserSupplierTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InserSupplierTypeResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSupplierType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q123="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="obgContype" nillable="true" type="q123:ContractorType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSupplierTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateSupplierTypeResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiilingContractorType">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiilingContractorTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q124="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetBiilingContractorTypeResult" nillable="true" type="q124:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiilingSupplier">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="inttype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBiilingSupplierResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q125="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBiilingSupplierResult" nillable="true" type="q125:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayContractorType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="module" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayContractorTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q126="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="DisplayContractorTypeResult" nillable="true" type="q126:ArrayOfContractorType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InserContMapping">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q127="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="obgContype" nillable="true" type="q127:ContractorType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InserContMappingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InserContMappingResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSupplirBangla">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSuuplierBangla" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSupplierType" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSupplirBanglaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateSupplirBanglaResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillApprovedMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q128="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q128:Billling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillApprovedMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertBillApprovedMasterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillApproved">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strgmrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strPoNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strSupplierID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBillDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBillAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="strRemarks" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strHisberKath" nillable="true" type="xs:string" />
+        <xs:element xmlns:q129="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objBill" nillable="true" type="q129:Billling" />
+        <xs:element minOccurs="0" name="dblTaxPer" type="xs:double" />
+        <xs:element minOccurs="0" name="dblTaxAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblVatPer" type="xs:double" />
+        <xs:element minOccurs="0" name="dblVatAmount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmount" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertBillApprovedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertBillApprovedResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSupplierDueList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSupplierDueListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q130="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetSupplierDueListResult" nillable="true" type="q130:ArrayOfBillling" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateVoucherPost">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="stRefNO" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strEntryBy" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strStatus" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Mode" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateVoucherPostResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateVoucherPostResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupCrossTab">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pGrCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupCrossTabResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q131="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetGroupCrossTabResult" nillable="true" type="q131:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetProfitLossDailyBasis">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetProfitLossDailyBasisResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q132="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetProfitLossDailyBasisResult" nillable="true" type="q132:ArrayOfProfitlossRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SavePurposeSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q133="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="prs" nillable="true" type="q133:Purpose" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SavePurposeSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SavePurposeSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatePurpose">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q134="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="uprs" nillable="true" type="q134:Purpose" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatePurposeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdatePurposeResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPurpose">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPurposeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q135="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetPurposeResult" nillable="true" type="q135:ArrayOfPurpose" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyPurpose">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="purposeid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyPurposeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VerifyPurposeResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="wherecondition" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q136="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCollectionDetailsResult" nillable="true" type="q136:ArrayOfCollectionSummaryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetsSummary">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="wherecondition" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetsSummaryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q137="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetsSummaryResult" nillable="true" type="q137:ArrayOfCollectionSummaryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveBranchSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q138="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="Branch" nillable="true" type="q138:Branch" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveBranchSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveBranchSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBranch">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBranchResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q139="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBranchResult" nillable="true" type="q139:ArrayOfBranch" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroups">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q140="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetGroupsResult" nillable="true" type="q140:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveGroupSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q141="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="grp" nillable="true" type="q141:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveGroupSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveGroupSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupsConfiguration">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupsConfigurationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q142="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetGroupsConfigurationResult" nillable="true" type="q142:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupTreeview">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetGroupTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q143="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetGroupTreeviewResult" nillable="true" type="q143:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLegerTreeview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGroups" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLegerTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q144="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLegerTreeviewResult" nillable="true" type="q144:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerUnder">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerUnderResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q145="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetLedgerUnderResult" nillable="true" type="q145:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveLedgerSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q146="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="Ledger" nillable="true" type="q146:Ledgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveLedgerSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveLedgerSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDebitTotal">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDebitTotalResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q147="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetDebitTotalResult" nillable="true" type="q147:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCreditTotal">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCreditTotalResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q148="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCreditTotalResult" nillable="true" type="q148:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersNameDr">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersNameDrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q149="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgersNameDrResult" nillable="true" type="q149:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersNameCr">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersNameCrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q150="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgersNameCrResult" nillable="true" type="q150:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckBankLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckBankLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q151="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="CheckBankLedgerResult" nillable="true" type="q151:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAllLedgers">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAllLedgersResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q152="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetAllLedgersResult" nillable="true" type="q152:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVoucherNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="lngVoucherType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVoucherNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q153="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetVoucherNoResult" nillable="true" type="q153:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucherSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element xmlns:q154="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objVoucher" nillable="true" type="q154:VoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucherSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveVoucherSetupResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucheChildrSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element xmlns:q155="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objVoucher" nillable="true" type="q155:VoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveVoucheChildrSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveVoucheChildrSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVoucherTransactionDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="lngVoucherType" type="xs:int" />
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Poststatus" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVoucherTransactionDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q156="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetVoucherTransactionDetailsResult" nillable="true" type="q156:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBranchSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q157="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="Branch" nillable="true" type="q157:Branch" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateBranchSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateBranchSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteBranch">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q158="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="Branch" nillable="true" type="q158:Branch" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteBranchResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteBranchResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateGroupSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q159="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="groups" nillable="true" type="q159:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateGroupSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateGroupSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteGroupSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q160="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="groups" nillable="true" type="q160:GroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteGroupSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteGroupSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersDetails">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q161="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgersDetailsResult" nillable="true" type="q161:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteLedger">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="lngSlNo" type="xs:long" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteLedgerResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDisplayLedgers">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="lngSlNo" type="xs:long" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDisplayLedgersResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q162="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetDisplayLedgersResult" nillable="true" type="q162:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateLedgerSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q163="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="ldr" nillable="true" type="q163:Ledgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateLedgerSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateLedgerSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedegrCode">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedegrCodeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q164="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedegrCodeResult" nillable="true" type="q164:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLederName">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLederNameResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q165="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLederNameResult" nillable="true" type="q165:ArrayOfLedgers" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteVoucher">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strVoucherNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vintVoucherType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteVoucherResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteVoucherResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveFixedAssetsSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q166="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="fassets" nillable="true" type="q166:FixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveFixedAssetsSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveFixedAssetsSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsLedger">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFixedAssetsLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q167="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetFixedAssetsLedgerResult" nillable="true" type="q167:ArrayOfFixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetdisplayvoucherDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetdisplayvoucherDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q168="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetdisplayvoucherDetailsResult" nillable="true" type="q168:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerReports">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerReportsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q169="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerReportsResult" nillable="true" type="q169:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBranchConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBranchConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q170="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetBranchConfigResult" nillable="true" type="q170:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTraiBalanceReports">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="f_date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="t_date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strCall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTraiBalanceReportsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q171="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetTraiBalanceReportsResult" nillable="true" type="q171:ArrayOfTrailBalanceRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayTrailBalance">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strDiffName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblDiffAmount" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayTrailBalanceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q172="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="DisplayTrailBalanceResult" nillable="true" type="q172:ArrayOfTrailBalanceRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIndividualVoucherNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intvouchertype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIndividualVoucherNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q173="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetIndividualVoucherNoResult" nillable="true" type="q173:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIndividualVoucherReports">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intVType" type="xs:int" />
+        <xs:element minOccurs="0" name="strControlsName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strVoucherNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PostStatus" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIndividualVoucherReportsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q174="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetIndividualVoucherReportsResult" nillable="true" type="q174:ArrayOfVoucherRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerInformationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q175="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetLedgerInformationResult" nillable="true" type="q175:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReport_1036">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReport_1036Response">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q176="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerDetailsReport_1036Result" nillable="true" type="q176:ArrayOfGRP_1036" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strControl" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="inttype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerDetailsReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q177="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerDetailsReportResult" nillable="true" type="q177:ArrayOfLedgerRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVoucherSearch">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strVoucherNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intvtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVoucherSearchResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q178="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetVoucherSearchResult" nillable="true" type="q178:ArrayOfVoucherTransaction" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertLedgerOpening">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q179="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q179:LedgerOpening" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertLedgerOpeningResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertLedgerOpeningResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateLedgerOpening">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q180="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q180:LedgerOpening" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateLedgerOpeningResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateLedgerOpeningResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerOpn">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgerOpnResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q181="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetLedgerOpnResult" nillable="true" type="q181:ArrayOfLedgerOpening" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersNameDrNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetLedgersNameDrNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q182="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetLedgersNameDrNewResult" nillable="true" type="q182:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBraNewConfig">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBraNewConfigResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q183="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetBraNewConfigResult" nillable="true" type="q183:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayBalanceSheet">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strbranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strFDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDiff" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intPrimaryType" type="xs:int" />
+        <xs:element minOccurs="0" name="dblAmount" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayBalanceSheetResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q184="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="DisplayBalanceSheetResult" nillable="true" type="q184:ArrayOfBalanceSheetRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBalanceSheetReports">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="f_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="t_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBarnchId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBalanceSheetReportsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q185="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetBalanceSheetReportsResult" nillable="true" type="q185:ArrayOfBalanceSheetRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIncomeExpensesReports">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="primarytype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetIncomeExpensesReportsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q186="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetIncomeExpensesReportsResult" nillable="true" type="q186:ArrayOfInccomeExpensesRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetProfitLossReports">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Control" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strBranchId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="F_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="T_Date" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="primarytype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetProfitLossReportsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q187="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetProfitLossReportsResult" nillable="true" type="q187:ArrayOfProfitlossRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFixedAssetsLedger">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFixedAssetsLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q188="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="LoadFixedAssetsLedgerResult" nillable="true" type="q188:ArrayOfFixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFixedAssetsSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q189="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q189:FixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFixedAssetsSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFixedAssetsSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteFixedAssetsSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q190="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="objTran" nillable="true" type="q190:FixedAssets" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteFixedAssetsSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteFixedAssetsSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTreeview">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTreeviewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q191="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetTreeviewResult" nillable="true" type="q191:ArrayOfTreeviewRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetgroupDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGroupName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetgroupDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q192="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetgroupDetailsResult" nillable="true" type="q192:ArrayOfGroupsConfig" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveCategorySetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q193="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="cat" nillable="true" type="q193:CostCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveCategorySetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveCategorySetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateCategorySetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q194="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="cat" nillable="true" type="q194:CostCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateCategorySetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateCategorySetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteCategorySetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strCatCode" nillable="true" type="xs:string" />
+        <xs:element xmlns:q195="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="cat" nillable="true" type="q195:CostCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteCategorySetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeleteCategorySetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCostCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q196="http://schemas.datacontract.org/2004/07/AH.ACCMS.MODEL" minOccurs="0" name="GetCostCategoryResult" nillable="true" type="q196:ArrayOfCostCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q197="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="LoadCategoryResult" nillable="true" type="q197:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveRevenueHeadGr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q198="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="rvgr" nillable="true" type="q198:RevenueHeadGroup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveRevenueHeadGrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveRevenueHeadGrResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

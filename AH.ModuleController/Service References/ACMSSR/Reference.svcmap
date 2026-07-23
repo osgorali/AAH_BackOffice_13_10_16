@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="a1e0ab7a-fbc1-4c20-bd62-6b57b5da4625" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:90/ACMS/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service6.xsd" MetadataType="Schema" ID="d55c28b8-715b-4f79-847f-1e5d39813465" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="Service61.xsd" MetadataType="Schema" ID="9d9053c3-9ed8-40b8-a759-fa239342dce9" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="c7b0e8c8-38e2-4553-a88f-d055fd8ac9c2" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?disco" />
+    <MetadataFile FileName="Service62.xsd" MetadataType="Schema" ID="280a7cec-9799-4ff5-b7cc-e5c6ecf7931e" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service63.xsd" MetadataType="Schema" ID="b5f5551c-8719-4ebc-895b-7aff571bec46" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Service64.xsd" MetadataType="Schema" ID="12480754-fb36-44a8-820b-ae85bf5c80c4" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Service65.xsd" MetadataType="Schema" ID="c9bc9502-de61-47ea-9373-fbad9b28bd2d" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?xsd=xsd3" />
+    <MetadataFile FileName="ACMSWS.wsdl" MetadataType="Wsdl" ID="0b73984e-e92b-4bfd-ab2d-4e77d66c66d5" SourceId="1" SourceUrl="http://192.168.54.60:90/ACMS/Service.svc?wsdl" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

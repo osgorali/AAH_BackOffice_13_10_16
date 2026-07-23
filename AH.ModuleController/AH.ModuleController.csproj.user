@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <ReferencePath>C:\Program Files (x86)\SAP BusinessObjects\Crystal Reports for .NET Framework 4.0\Common\SAP BusinessObjects Enterprise XI 4.0\win32_x86\dotnet\</ReferencePath>
+    <PublishUrlHistory>D:\ClientSetupBackOffice\|D:\ClientSetup\|D:\Publish\|D:\PublishNew\|E:\Req. Softwares\AH ERP Exe\publish\</PublishUrlHistory>
+    <InstallUrlHistory>\\HIS-MAIN\ClientSetupBackOffice\|\\ah-erp-app\ClientSetupBackOffice\|\\ah-erp-app\ClientSetup\|\\ah-erp-app\publish\|\\IT-ATIK\Req. Softwares\AH ERP Exe\</InstallUrlHistory>
+    <SupportUrlHistory />
+    <UpdateUrlHistory>\\HIS-MAIN\ClientSetupBackOffice\|\\ah-erp-app\ClientSetupBackOffice\|\\ah-erp-app\ClientSetup\|\\it-atik\Publish\|\\it-atik\Req. Softwares\AH ERP Exe\publish\</UpdateUrlHistory>
+    <BootstrapperUrlHistory />
+    <ErrorReportUrlHistory />
+    <FallbackCulture>en-US</FallbackCulture>
+    <VerifyUploadedFiles>false</VerifyUploadedFiles>
+    <ProjectView>ShowAllFiles</ProjectView>
+  </PropertyGroup>
+  <PropertyGroup>
+    <EnableSecurityDebugging>false</EnableSecurityDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|AnyCPU'">
+    <EnableUnmanagedDebugging>true</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <EnableUnmanagedDebugging>true</EnableUnmanagedDebugging>
+  </PropertyGroup>
+</Project>

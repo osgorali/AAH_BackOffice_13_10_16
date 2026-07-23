@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://schemas.datacontract.org/2004/07/AH.PatReg.MODEL" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/AH.PatReg.MODEL" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://192.168.54.60:82/OPDSR/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+  <xs:complexType name="EMPforPatReg">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" base="q1:Person">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Age" type="xs:double" />
+          <xs:element minOccurs="0" name="AttnCardNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankAccNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Class" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConfirmFlag" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConsolidateScaleFlag" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConsolidatedAmount" type="xs:double" />
+          <xs:element minOccurs="0" name="CurrentJobStatus" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DOC" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DOJ" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DOJAsHead" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DOR" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="Department" nillable="true" type="q1:Department" />
+          <xs:element minOccurs="0" name="DepartmentUnit" nillable="true" type="q1:DepartmentUnit" />
+          <xs:element minOccurs="0" name="DependID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DependName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DependNameBeng" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DependSerial" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DependentPhotoPath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DependentStatus" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeptHead" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeptHeadName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeptId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeptTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Designation" nillable="true" type="q1:Designation" />
+          <xs:element minOccurs="0" name="EmpClass" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmpId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmpNameBeng" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmployeeType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FirstName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FoodSubsidy" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FormatDept" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FringeBenefitGrp" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GratuityMember" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HeadString" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="InsuranceNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IntercomNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IsSentToDropList" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="JobType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LastName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MiddleName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Nationality" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NickName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Passport" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PatImage" nillable="true" type="xs:base64Binary" />
+          <xs:element minOccurs="0" name="PersonalEmail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PfAccNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PfMember" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhotoPath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RecruitmentType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Reff1" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Reff2" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RelationID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReportingPerson" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReportingPersonName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RosterString" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SalFlag" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SalFlagChangeDt" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="SalGradeID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SalScaleID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SignaturePath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TIN" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="EMPforPatReg" nillable="true" type="tns:EMPforPatReg" />
+</xs:schema>

@@ -1,0 +1,15 @@
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AH.ACCMS.dll.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AH.ACCMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AH.ACCMS.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AH.Common.Model.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AH.OracleManager.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AH.Shared.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\DUtility.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\Newtonsoft.Json.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\Oracle.DataAccess.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\x86\Debug\AtiqsControlLibrary.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\x86\Debug\AH.ACCMS.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\x86\Debug\AH.ACCMS.csproj.CoreCompileInputs.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\x86\Debug\AH.ACCMS.csproj.Up2Date
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\x86\Debug\AH.ACCMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\x86\Debug\AH.ACCMS.pdb

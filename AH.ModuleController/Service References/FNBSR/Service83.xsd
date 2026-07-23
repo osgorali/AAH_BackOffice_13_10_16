@@ -1,0 +1,3528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd4" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+  <xs:import schemaLocation="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd7" namespace="http://schemas.datacontract.org/2004/07/AH.ORGMS.MODEL" />
+  <xs:element name="DisplayVoucher">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayVoucherResult" nillable="true" type="q1:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q2:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateInventoryResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetClosingQty">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetClosingQtyResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetClosingQtyResult" nillable="true" type="q3:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetfnbInventoryDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PfDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intSuppress" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetfnbInventoryDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetfnbInventoryDetailsResult" nillable="true" type="q4:ArrayOfInventoryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDietSubType">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDietSubTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q5="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDietSubTypeResult" nillable="true" type="q5:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveDietSubType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="dst" nillable="true" type="q6:DietSubType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveDietSubTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveDietSubTypeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaySubType">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaySubTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplaySubTypeResult" nillable="true" type="q7:ArrayOfDietSubType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDietSubType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="dst" nillable="true" type="q8:DietSubType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDietSubTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateDietSubTypeResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSubType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSubTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetSubTypeResult" nillable="true" type="q9:ArrayOfWeeklyDietSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptGroupDicByType">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptGroupDicByTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q10="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDeptGroupDicByTypeResult" nillable="true" type="q10:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDepartmentsetupDic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="deptgr" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDepartmentsetupDicResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q11="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDepartmentsetupDicResult" nillable="true" type="q11:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptUnitDic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="deptgrp" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="deptid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDeptUnitDicResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q12="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDeptUnitDicResult" nillable="true" type="q12:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthWiseMealRegister">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGrpID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDepID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthWiseMealRegisterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthWiseMealRegisterResult" nillable="true" type="q13:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertWeeklyDietMenu">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Wds" nillable="true" type="q14:WeeklyDietSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertWeeklyDietMenuResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertWeeklyDietMenuResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatetWeeklyDietMenu">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Wds" nillable="true" type="q15:WeeklyDietSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatetWeeklyDietMenuResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdatetWeeklyDietMenuResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklyDietSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklyDietSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetWeeklyDietSetupResult" nillable="true" type="q16:ArrayOfWeeklyDietSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthWiseMealRegisterAll">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGrpID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDepID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthWiseMealRegisterAllResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthWiseMealRegisterAllResult" nillable="true" type="q17:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetfnbInventoryDamage">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PfDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intSuppress" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetfnbInventoryDamageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetfnbInventoryDamageResult" nillable="true" type="q18:ArrayOfInventoryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckEmpID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mealID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckEmpIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="CheckEmpIDResult" nillable="true" type="q19:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthWiseMealSalesReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGrpID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDepID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthWiseMealSalesReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthWiseMealSalesReportResult" nillable="true" type="q20:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodbillStaff">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strGrpID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDepID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="cardno" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodbillStaffResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodbillStaffResult" nillable="true" type="q21:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertRmMRR">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="rm" nillable="true" type="q22:RawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertRmMRRResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertRmMRRResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWarehouse">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWarehouseResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q23="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetWarehouseResult" nillable="true" type="q23:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRmClosing">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pcall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRmClosingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetRmClosingResult" nillable="true" type="q24:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertRmIssue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="rm" nillable="true" type="q25:RawMaterial" />
+        <xs:element minOccurs="0" name="intType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertRmIssueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertRmIssueResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherRm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="pYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherRmResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherRmResult" nillable="true" type="q26:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetConsumtionUnitInv">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where2" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetConsumtionUnitInvResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetConsumtionUnitInvResult" nillable="true" type="q27:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStoreLedgerRM">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStoreLedgerRMResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetStoreLedgerRMResult" nillable="true" type="q28:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRmStoreLedgerItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRmStoreLedgerItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetRmStoreLedgerItemResult" nillable="true" type="q29:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherDR">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="Year" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherDRResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherDRResult" nillable="true" type="q30:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayDR">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayDRResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayDRResult" nillable="true" type="q31:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateRmDemand">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="rm" nillable="true" type="q32:RawMaterial" />
+        <xs:element minOccurs="0" name="intType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateRmDemandResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateRmDemandResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateApproved">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="vstrRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Approvedby" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateApprovedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateApprovedResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDemandRequisitionApp">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="postStatus" type="xs:int" />
+        <xs:element minOccurs="0" name="pYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDemandRequisitionAppResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetDemandRequisitionAppResult" nillable="true" type="q33:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SelectAll">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="callName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ptdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pvtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SelectAllResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="SelectAllResult" nillable="true" type="q34:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockInformation">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockInformationResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetStockInformationResult" nillable="true" type="q35:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateinvms">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pr_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="status" type="xs:int" />
+        <xs:element minOccurs="0" name="formName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="entryby" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateinvmsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="updateinvmsResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVerifiedbyfrominvms">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="status" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVerifiedbyfrominvmsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q36="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetVerifiedbyfrominvmsResult" nillable="true" type="q36:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateEditableApprovedItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="prod_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pr_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="store_type" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="entryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dbltotal" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateEditableApprovedItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="updateEditableApprovedItemResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveOpening">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="opnDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="refNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="itemcode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Packid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="unitsid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="matcompid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="typeid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="grpdetailsid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="brandid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="modelid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblpoqnty" type="xs:double" />
+        <xs:element minOccurs="0" name="prrate" type="xs:double" />
+        <xs:element minOccurs="0" name="netamount" type="xs:double" />
+        <xs:element minOccurs="0" name="warehousid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="msjotgroup" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="entryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="compid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="locid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="macid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveOpeningResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveOpeningResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemClosingFnb">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemClosingFnbResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetItemClosingFnbResult" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmpMasterHrm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmpMasterHrmResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q37="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetEmpMasterHrmResult" nillable="true" type="q37:CommonProperty" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPONumbersInv">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPONumbersInvResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q38="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPONumbersInvResult" nillable="true" type="q38:ArrayOfPurchaseOrderInv" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPODetailsInv">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="poid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPODetailsInvResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q39="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPODetailsInvResult" nillable="true" type="q39:ArrayOfPurchaseOrderInv" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDemandReqBeforeApproved">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDemandReqBeforeApprovedResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q40="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetDemandReqBeforeApprovedResult" nillable="true" type="q40:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateEditableDemand">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="prod_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pr_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="store_type" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="entryby" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dbltotal" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateEditableDemandResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="updateEditableDemandResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWarehouseSubgroup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intUserMode" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWarehouseSubgroupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q41="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetWarehouseSubgroupResult" nillable="true" type="q41:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPrDetailsDeptUnitWise">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="storetypeid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPrDetailsDeptUnitWiseResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q42="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPrDetailsDeptUnitWiseResult" nillable="true" type="q42:ArrayOfPurchaseRequisitionFnb" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemsByNameForPR">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="storeid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="searchname" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="searchtype" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemsByNameForPRResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q43="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemsByNameForPRResult" nillable="true" type="q43:ArrayOfItemMasterFnb" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemsPrice">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="storeid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="searchname" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="searchtype" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemsPriceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q44="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemsPriceResult" nillable="true" type="q44:ArrayOfItemMasterFnb" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetClosing">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetClosingResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetClosingResult" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMaterialReceipt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="callname" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMaterialReceiptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q45="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMaterialReceiptResult" nillable="true" type="q45:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherRmNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherRmNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q46="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherRmNewResult" nillable="true" type="q46:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPRreport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="prid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPRreportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q47="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPRreportResult" nillable="true" type="q47:ArrayOfFNBPRReportRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemsForGRN">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pcallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ptdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemsForGRNResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q48="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemsForGRNResult" nillable="true" type="q48:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealRegisterDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pcallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pfdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ptdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="vtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealRegisterDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q49="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMealRegisterDetailsResult" nillable="true" type="q49:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertDemandOthersNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q50="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="rm" nillable="true" type="q50:RawMaterial" />
+        <xs:element minOccurs="0" name="intType" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertDemandOthersNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertDemandOthersNewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAutoPunch">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Machineid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAutoPunchResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetAutoPunchResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealSumm">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealSummResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q51="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMealSummResult" nillable="true" type="q51:ArrayOfMealSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertPatientMeal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q52="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q52:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertPatientMealResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertPatientMealResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemPatient">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemPatientResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q53="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodItemPatientResult" nillable="true" type="q53:ArrayOfFoodItemRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherpatient">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherpatientResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q54="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherpatientResult" nillable="true" type="q54:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q55="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPatientReportResult" nillable="true" type="q55:ArrayOfInventoryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMachine">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMachineResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q56="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMachineResult" nillable="true" type="q56:ArrayOfMachine" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateVisitorsOrderTran">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q57="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Vs" nillable="true" type="q57:Visitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateVisitorsOrderTranResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateVisitorsOrderTranResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatePunchStatus">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="mealDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="empId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatePunchStatusResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdatePunchStatusResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientMealDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pfDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientMealDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q58="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPatientMealDetailsResult" nillable="true" type="q58:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatePunchStatusAll">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="mealDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Wmachine" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdatePunchStatusAllResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdatePunchStatusAllResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PatientMealCancel">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PmrrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="padmissionid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PatientMealCancelResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PatientMealCancelResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateOTRegNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strWhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateOTRegNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateOTRegNoResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemZero">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemZeroResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q59="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemZeroResult" nillable="true" type="q59:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemRateFromMrr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="itemCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemRateFromMrrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q60="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemRateFromMrrResult" nillable="true" type="q60:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateZeroItemRate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="itemCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblRate" type="xs:double" />
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateZeroItemRateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateZeroItemRateResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetManualMealRegister">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetManualMealRegisterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q61="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetManualMealRegisterResult" nillable="true" type="q61:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSubsisdyZeroValue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetSubsisdyZeroValueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q62="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetSubsisdyZeroValueResult" nillable="true" type="q62:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSubsidyZerovalue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strTransNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblsubsidy" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmount" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateSubsidyZerovalueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateSubsidyZerovalueResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodbillStaffIndividaul">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strcall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="cardno" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodbillStaffIndividaulResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q63="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodbillStaffIndividaulResult" nillable="true" type="q63:ArrayOfMonthwiseMealRegisterRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockInformationNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockInformationNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q64="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetStockInformationNewResult" nillable="true" type="q64:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetConsumtionUnitInvNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where2" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetConsumtionUnitInvNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q65="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetConsumtionUnitInvNewResult" nillable="true" type="q65:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckPatSentToBill">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="regno" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckPatSentToBillResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CheckPatSentToBillResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRawMaterialOpening">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="call" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strmajorgrp" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRawMaterialOpeningResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q66="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetRawMaterialOpeningResult" nillable="true" type="q66:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q67="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodItemNewResult" nillable="true" type="q67:ArrayOfFoodItemRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateItemReceivedNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strFoodID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strToUnit" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateItemReceivedNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateItemReceivedNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q68="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q68:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertInventoryNewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryMainstrore">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q69="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q69:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryMainstroreResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertInventoryMainstroreResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherMainStore">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherMainStoreResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q70="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayVoucherMainStoreResult" nillable="true" type="q70:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherMainStore">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherMainStoreResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q71="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherMainStoreResult" nillable="true" type="q71:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q72="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q72:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateInventoryNewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryTransfer">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q73="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q73:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryTransferResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertInventoryTransferResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryTransfer">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q74="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q74:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryTransferResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateInventoryTransferResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemfromTranfer">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemfromTranferResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q75="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodItemfromTranferResult" nillable="true" type="q75:ArrayOfFoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertPatientMealFromCafeteria">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q76="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q76:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertPatientMealFromCafeteriaResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertPatientMealFromCafeteriaResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetClosingQtyNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strTounit" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetClosingQtyNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q77="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetClosingQtyNewResult" nillable="true" type="q77:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strYear" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strUnit" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q78="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherNewResult" nillable="true" type="q78:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetfnbInventoryDetailsNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PfDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intSuppress" type="xs:int" />
+        <xs:element minOccurs="0" name="strTotransfer" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetfnbInventoryDetailsNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q79="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetfnbInventoryDetailsNewResult" nillable="true" type="q79:ArrayOfInventoryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q80="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayVoucherNewResult" nillable="true" type="q80:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryUnitTransfer">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q81="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q81:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryUnitTransferResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertInventoryUnitTransferResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherUnitNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherUnitNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q82="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherUnitNewResult" nillable="true" type="q82:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherUnitNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayVoucherUnitNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q83="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayVoucherUnitNewResult" nillable="true" type="q83:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryUnitTransfer">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q84="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q84:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateInventoryUnitTransferResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateInventoryUnitTransferResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientMealDetailsNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pfDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pTdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="intvtype" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientMealDetailsNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q85="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPatientMealDetailsNewResult" nillable="true" type="q85:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PatientMealCancelNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PmrrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="padmissionid" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="PatientMealCancelNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PatientMealCancelNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryPatientOrder">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q86="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q86:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryPatientOrderResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertInventoryPatientOrderResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFnbPurchaseOrder">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFnbPurchaseOrderResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q87="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFnbPurchaseOrderResult" nillable="true" type="q87:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFnbDisplayPurchaseOrder">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFnbDisplayPurchaseOrderResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q88="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFnbDisplayPurchaseOrderResult" nillable="true" type="q88:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientReportNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetPatientReportNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q89="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetPatientReportNewResult" nillable="true" type="q89:ArrayOfInventoryRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemfromTranferCat">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemfromTranferCatResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q90="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodItemfromTranferCatResult" nillable="true" type="q90:ArrayOfFoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTRHistory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strTypeId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ItemId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTRHistoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q91="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetTRHistoryResult" nillable="true" type="q91:ArrayOfTRLimits" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="getIPDPatientVatReport">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fromDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="toDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="getIPDPatientVatReportResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="getIPDPatientVatReportResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="isEmployeeEligableforMeal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="empID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="isEmployeeEligableforMealResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="isEmployeeEligableforMealResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDischargeCancel">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q92="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisClr" nillable="true" type="q92:DischargeIntimation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDischargeCancelResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateDischargeCancelResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDischargeClearance">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q93="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisClr" nillable="true" type="q93:DischargeIntimation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDischargeClearanceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateDischargeClearanceResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDischarge">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Reg_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Head_id" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDischargeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q94="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetDischargeResult" nillable="true" type="q94:ArrayOfDischargeIntimation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDischargeClearances">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Reg_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Head_id" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDischargeClearancesResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q95="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetDischargeClearancesResult" nillable="true" type="q95:ArrayOfDischargeIntimation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDischargeClearance">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Reg_id" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Head_id" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDischargeClearanceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q96="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetDischargeClearanceResult" nillable="true" type="q96:ArrayOfDischargeIntimation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DischargeClearance">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q97="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisClr" nillable="true" type="q97:DischargeIntimation" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DischargeClearanceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DischargeClearanceResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetNurseStationDic">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetNurseStationDicResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q98="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetNurseStationDicResult" nillable="true" type="q98:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetConsUnitInvForEver">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where2" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetConsUnitInvForEverResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q99="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetConsUnitInvForEverResult" nillable="true" type="q99:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ConsumptionFoodItemsAll">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PCall" type="xs:int" />
+        <xs:element minOccurs="0" name="FromDate" type="xs:dateTime" />
+        <xs:element minOccurs="0" name="ToDate" type="xs:dateTime" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="ConsumptionFoodItemsAllResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q100="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="ConsumptionFoodItemsAllResult" nillable="true" type="q100:ArrayOfConsumptionsRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisStoreLedrRmNewForEver">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="pcall" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisStoreLedrRmNewForEverResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q101="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisStoreLedrRmNewForEverResult" nillable="true" type="q101:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockInformationNewForEver">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="check" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockInformationNewForEverResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q102="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetStockInformationNewForEverResult" nillable="true" type="q102:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDemandRequisitionApp_New">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="postStatus" type="xs:int" />
+        <xs:element minOccurs="0" name="pYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDemandRequisitionApp_NewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetDemandRequisitionApp_NewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveConsumptionNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q103="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Mrr" nillable="true" type="q103:FoodInventoryIssue" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveConsumptionNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveConsumptionNewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Item_Name_Details">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PitemId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Item_Name_DetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_Item_Name_DetailsResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Batch_Id_For_Consumption">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PitemId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="PsubstoreId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Batch_Id_For_ConsumptionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_Batch_Id_For_ConsumptionResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveIssueNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q104="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Mrr" nillable="true" type="q104:FoodInventoryIssue" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveIssueNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveIssueNewResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Demand_Indent">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PdemadID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Demand_IndentResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_Demand_IndentResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Batch_Id">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="PitemId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Get_Batch_IdResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Get_Batch_IdResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStoreLedgerRMNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStoreLedgerRMNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q105="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetStoreLedgerRMNewResult" nillable="true" type="q105:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayStoreLedgerRmNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="fwhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tWhere" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayStoreLedgerRmNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q106="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayStoreLedgerRmNewResult" nillable="true" type="q106:ArrayOfRawMaterialRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeletestoreLedger">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DeletestoreLedgerResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="DeletestoreLedgerResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="insertStoreLedgerNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strvoucherno" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strvdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stritemcode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="stritemName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblopnqty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblopnrate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblopnamnt" type="xs:double" />
+        <xs:element minOccurs="0" name="dblrptQty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblrptRate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblRptAmnt" type="xs:double" />
+        <xs:element minOccurs="0" name="dblissueqnty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblissuerate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblissueamnt" type="xs:double" />
+        <xs:element minOccurs="0" name="dblclsqnty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblclsrate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblclsamnt" type="xs:double" />
+        <xs:element minOccurs="0" name="dblAdqnty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblAdqnrate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblAdjAmnt" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="insertStoreLedgerNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="insertStoreLedgerNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMajorGrpFnbRpt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMajorGrpFnbRptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q107="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMajorGrpFnbRptResult" nillable="true" type="q107:ArrayOfMajorgroup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMajorGrpByStrtypeFnb">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strMajorGrp" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMajorGrpByStrtypeFnbResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q108="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetMajorGrpByStrtypeFnbResult" nillable="true" type="q108:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMajorGrpByStrtype">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strtype" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMajorGrpByStrtypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q109="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMajorGrpByStrtypeResult" nillable="true" type="q109:ArrayOfMajorgroup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWarehouseList">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWarehouseListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q110="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetWarehouseListResult" nillable="true" type="q110:ArrayOfWarehouseRm" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateRawmaterialRate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="dblBill" type="xs:double" />
+        <xs:element minOccurs="0" name="pvouhderno" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strItemCode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updateRawmaterialRateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="updateRawmaterialRateResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemCode">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemCodeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q111="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemCodeResult" nillable="true" type="q111:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRawMaterialDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="pwhere" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetRawMaterialDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q112="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetRawMaterialDetailsResult" nillable="true" type="q112:ArrayOfRawMaterial" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckPreviousMeal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckPreviousMealResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q113="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="CheckPreviousMealResult" nillable="true" type="q113:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updatePreviousMealNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strEmpid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strTran" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBill" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updatePreviousMealNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="updatePreviousMealNewResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updatePreviousMeal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strEmpid" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strTran" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblBill" type="xs:double" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="updatePreviousMealResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="updatePreviousMealResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckEmpIDMeal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="fDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="tDate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="mealID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="CheckEmpIDMealResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q114="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="CheckEmpIDMealResult" nillable="true" type="q114:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyInPatient">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="regNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="VerifyInPatientResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="VerifyInPatientResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetImage">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="empId" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetImageResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetImageResult" nillable="true" type="xs:base64Binary" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAdmittedAllPatList">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="type" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strhcn" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAdmittedAllPatListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q115="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" minOccurs="0" name="GetAdmittedAllPatListResult" nillable="true" type="q115:ArrayOfInPatient" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAdmittedPatient">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="RegistrationNo" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetAdmittedPatientResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q116="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" minOccurs="0" name="GetAdmittedPatientResult" nillable="true" type="q116:InPatient" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMaterialRefNo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMaterialRefNoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q117="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMaterialRefNoResult" nillable="true" type="q117:ArrayOfMaterial_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="number">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="numberResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="numberResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayDetailsAgainsrRef">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayDetailsAgainsrRefResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q118="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayDetailsAgainsrRefResult" nillable="true" type="q118:ArrayOfMaterial_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockGroup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetStockGroupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q119="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetStockGroupResult" nillable="true" type="q119:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveMrr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q120="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Mrr" nillable="true" type="q120:Material_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveMrrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveMrrResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveMrrTrans">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="mrrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ProductCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="unitCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="brandID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="modelId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblQty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblRate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmnount" type="xs:double" />
+        <xs:element xmlns:q121="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Mrr" nillable="true" type="q121:Material_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="SaveMrrTransResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="SaveMrrTransResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetpopulatedList">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetpopulatedListResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q122="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetpopulatedListResult" nillable="true" type="q122:ArrayOfMaterial_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="Displaymaterialreceipt">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaymaterialreceiptResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q123="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplaymaterialreceiptResult" nillable="true" type="q123:ArrayOfMaterial_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMrr">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q124="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Mrr" nillable="true" type="q124:Material_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMrrResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateMrrResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMrrTrans">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="mrrNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="ProductCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="unitCode" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="brandID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="modelId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblQty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblRate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblNetAmnount" type="xs:double" />
+        <xs:element xmlns:q125="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Mrr" nillable="true" type="q125:Material_Receipt" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMrrTransResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateMrrTransResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertDietcat">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q126="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="dietcat" nillable="true" type="q126:DietCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertDietcatResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertDietcatResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDietcat">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q127="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="dietcat" nillable="true" type="q127:DietCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateDietcatResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateDietcatResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadDietCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadDietCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q128="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadDietCategoryResult" nillable="true" type="q128:ArrayOfDietCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodcat">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q129="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="dietcat" nillable="true" type="q129:FoodCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodcatResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFoodcatResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodcat">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q130="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="dietcat" nillable="true" type="q130:FoodCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodcatResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFoodcatResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q131="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodCategoryResult" nillable="true" type="q131:ArrayOfFoodCategory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q132="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetFoodCategoryResult" nillable="true" type="q132:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDietCategory">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetDietCategoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q133="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetDietCategoryResult" nillable="true" type="q133:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q134="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Foodcat" nillable="true" type="q134:FoodItem" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFoodItemResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q135="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="foodcat" nillable="true" type="q135:FoodItem" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFoodItemResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItem">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q136="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodItemResult" nillable="true" type="q136:ArrayOfFoodItem" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q137="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Fm" nillable="true" type="q137:FoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFoodMasterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q138="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Fm" nillable="true" type="q138:FoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFoodMasterResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodMaster">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q139="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodMasterResult" nillable="true" type="q139:ArrayOfFoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodMenuSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q140="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FMS" nillable="true" type="q140:FoodMenuSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodMenuSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFoodMenuSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMenuFoodItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q141="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FMS" nillable="true" type="q141:FoodMenuSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMenuFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateMenuFoodItemResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodMenuSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodMenuSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q142="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodMenuSetupResult" nillable="true" type="q142:ArrayOfFoodMenuSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertServiceSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q143="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FS" nillable="true" type="q143:ServiceSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertServiceSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertServiceSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateServiceSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q144="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FS" nillable="true" type="q144:ServiceSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateServiceSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateServiceSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadServiceSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadServiceSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q145="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadServiceSetupResult" nillable="true" type="q145:ArrayOfServiceSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q146="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodItemResult" nillable="true" type="q146:ArrayOfFoodItemRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodTypeSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q147="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FMS" nillable="true" type="q147:FoodMenuType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodTypeSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFoodTypeSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodTypeSetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q148="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FMS" nillable="true" type="q148:FoodMenuType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodTypeSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFoodTypeSetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodMenuType">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodMenuTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q149="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodMenuTypeResult" nillable="true" type="q149:ArrayOfFoodMenuType" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodMenuItemSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodMenuItemSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q150="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetFoodMenuItemSetupResult" nillable="true" type="q150:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodTypeSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodTypeSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q151="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetFoodTypeSetupResult" nillable="true" type="q151:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodRateItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strFoodId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblRate" type="xs:double" />
+        <xs:element xmlns:q152="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FMS" nillable="true" type="q152:FoodMenuItemSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertFoodRateItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertFoodRateItemResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodRateItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strFoodId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblRate" type="xs:double" />
+        <xs:element xmlns:q153="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="FMS" nillable="true" type="q153:FoodMenuItemSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateFoodRateItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateFoodRateItemResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemrate">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemrateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q154="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodItemrateResult" nillable="true" type="q154:ArrayOfFoodMenuItemSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayFoodItemrate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplayFoodItemrateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q155="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplayFoodItemrateResult" nillable="true" type="q155:ArrayOfFoodMenuItemSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertMealsetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q156="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="ms" nillable="true" type="q156:MealSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertMealsetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertMealsetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMealsetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q157="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="ms" nillable="true" type="q157:MealSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMealsetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateMealsetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadmealSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadmealSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q158="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadmealSetupResult" nillable="true" type="q158:ArrayOfMealSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadWeeklyMealSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadWeeklyMealSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q159="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="LoadWeeklyMealSetupResult" nillable="true" type="q159:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertWeeklysetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q160="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="WS" nillable="true" type="q160:WeeklySetupMeal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertWeeklysetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertWeeklysetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateWeeklysetup">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q161="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="WS" nillable="true" type="q161:WeeklySetupMeal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateWeeklysetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateWeeklysetupResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklyMealSetup">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklyMealSetupResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q162="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetWeeklyMealSetupResult" nillable="true" type="q162:ArrayOfWeeklySetupMeal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklySetmenu">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklySetmenuResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q163="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetWeeklySetmenuResult" nillable="true" type="q163:ArrayOfWeeklyEmpMealRegister" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaySetmenuDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaySetmenuDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q164="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplaySetmenuDetailsResult" nillable="true" type="q164:ArrayOfWeeklyEmpMealRegister" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertMealRegistermaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q165="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="WS" nillable="true" type="q165:WeeklyEmpMealRegister" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertMealRegistermasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertMealRegistermasterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertMealRegister">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strRefNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="setMenu" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblMealRate" type="xs:double" />
+        <xs:element xmlns:q166="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="WS" nillable="true" type="q166:WeeklyEmpMealRegister" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertMealRegisterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertMealRegisterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklySetupregister">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklySetupregisterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q167="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetWeeklySetupregisterResult" nillable="true" type="q167:ArrayOfWeeklyEmpMealRegister" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMealRegister">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q168="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="WS" nillable="true" type="q168:WeeklyEmpMealRegister" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateMealRegisterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateMealRegisterResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LaodWeeklySetMenuType">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LaodWeeklySetMenuTypeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q169="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LaodWeeklySetMenuTypeResult" nillable="true" type="q169:ArrayOfWeeklySetupMeal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LaodWeeklyChart">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strSetMenuTypeID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LaodWeeklyChartResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q170="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LaodWeeklyChartResult" nillable="true" type="q170:ArrayOfWeeklyChart" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsMenuItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strSetMenuTypeID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsMenuItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q171="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetVisitorsMenuItemResult" nillable="true" type="q171:ArrayOfFoodMenuItemSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertVisitorsMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q172="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Vs" nillable="true" type="q172:Visitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertVisitorsMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertVisitorsMasterResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertVisitorsTran">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strInvNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strFoodID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="dblQnty" type="xs:double" />
+        <xs:element minOccurs="0" name="dblRate" type="xs:double" />
+        <xs:element minOccurs="0" name="dblDiscount" type="xs:double" />
+        <xs:element minOccurs="0" name="dblTotal" type="xs:double" />
+        <xs:element xmlns:q173="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Vs" nillable="true" type="q173:Visitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertVisitorsTranResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertVisitorsTranResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitors">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q174="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetVisitorsResult" nillable="true" type="q174:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaytVisitors">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="DisplaytVisitorsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q175="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="DisplaytVisitorsResult" nillable="true" type="q175:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateVisitorsMaster">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strInvoiceNo" nillable="true" type="xs:string" />
+        <xs:element xmlns:q176="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Vs" nillable="true" type="q176:Visitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateVisitorsMasterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateVisitorsMasterResult" type="xs:int" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemFromCat">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadFoodItemFromCatResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q177="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadFoodItemFromCatResult" nillable="true" type="q177:ArrayOfFoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemRate">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetItemRateResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q178="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetItemRateResult" nillable="true" type="q178:ArrayOfFoodMaster" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodMenuItemSetupFromMenuID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodMenuItemSetupFromMenuIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q179="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodMenuItemSetupFromMenuIDResult" nillable="true" type="q179:ArrayOfFoodMenuItemSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertVisitorsOrderTran">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q180="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="Vs" nillable="true" type="q180:Visitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertVisitorsOrderTranResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertVisitorsOrderTranResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsSlipRo">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="Pcall" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsSlipRoResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q181="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetVisitorsSlipRoResult" nillable="true" type="q181:ArrayOfVisitorsSlipRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionAmount">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="userID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="date" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetCollectionAmountResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q182="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetCollectionAmountResult" nillable="true" type="q182:AccountsPaymentFnb" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertUserCloseRegister">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q183="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="tktFee" nillable="true" type="q183:AccountsPaymentFnb" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertUserCloseRegisterResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertUserCloseRegisterResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealID">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q184="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetMealIDResult" nillable="true" type="q184:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklySetmenuDetiails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="MealId" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="MealName" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklySetmenuDetiailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q185="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="GetWeeklySetmenuDetiailsResult" nillable="true" type="q185:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealTime">
+    <xs:complexType>
+      <xs:sequence />
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMealTimeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q186="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMealTimeResult" nillable="true" type="q186:ArrayOfMealSetup" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadSetmenu">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadSetmenuResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q187="http://schemas.microsoft.com/2003/10/Serialization/Arrays" minOccurs="0" name="LoadSetmenuResult" nillable="true" type="q187:ArrayOfKeyValueOfstringstring" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBarcodeLevel">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strBarcode" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetBarcodeLevelResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetBarcodeLevelResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateIssue">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="strCardNo" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strMealID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="strDate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="UpdateIssueResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="UpdateIssueResult" type="xs:short" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadDailyCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadDailyCollectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q188="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadDailyCollectionResult" nillable="true" type="q188:ArrayOfDailyCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodItemCollectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q189="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodItemCollectionResult" nillable="true" type="q189:ArrayOfVisitorsSlipRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadStaffCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadStaffCollectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q190="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadStaffCollectionResult" nillable="true" type="q190:ArrayOfDailyCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetvisitorsHistory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetvisitorsHistoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q191="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetvisitorsHistoryResult" nillable="true" type="q191:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTotalAttendance">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetTotalAttendanceResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="GetTotalAttendanceResult" type="xs:long" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodID">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodIDResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q192="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetFoodIDResult" nillable="true" type="q192:ArrayOfFoodItem" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadStaffIssuesd">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadStaffIssuesdResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q193="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadStaffIssuesdResult" nillable="true" type="q193:ArrayOfDailyCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsCollectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q194="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetVisitorsCollectionResult" nillable="true" type="q194:ArrayOfVisitorsSlipRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadUserwiseCollection">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="LoadUserwiseCollectionResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q195="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="LoadUserwiseCollectionResult" nillable="true" type="q195:ArrayOfDailyCollectionRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsItemDetails">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="CallName" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Fdate" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="Tdate" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetVisitorsItemDetailsResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q196="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetVisitorsItemDetailsResult" nillable="true" type="q196:ArrayOfVisitorsSlipRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetvisitorsHistoryDateRange">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where2" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetvisitorsHistoryDateRangeResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q197="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetvisitorsHistoryDateRangeResult" nillable="true" type="q197:ArrayOfVisitors" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmpStaffItem">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where2" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetEmpStaffItemResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q198="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetEmpStaffItemResult" nillable="true" type="q198:ArrayOfVisitorsSlipRO" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodSubsidy">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="EmpID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodSubsidyResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q199="http://schemas.datacontract.org/2004/07/AH.ORGMS.MODEL" minOccurs="0" name="GetFoodSubsidyResult" nillable="true" type="q199:FoodSubsidy" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodSubsidyNew">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="EmpID" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="MealID" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetFoodSubsidyNewResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q200="http://schemas.datacontract.org/2004/07/AH.ORGMS.MODEL" minOccurs="0" name="GetFoodSubsidyNewResult" nillable="true" type="q200:FoodSubsidy" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklyDayMeal">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="where" nillable="true" type="xs:string" />
+        <xs:element minOccurs="0" name="where1" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetWeeklyDayMealResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q201="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetWeeklyDayMealResult" nillable="true" type="q201:ArrayOfWeeklySetupMeal" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventory">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q202="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="inv" nillable="true" type="q202:Inventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="InsertInventoryResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="InsertInventoryResult" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucher">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" name="intVtype" type="xs:int" />
+        <xs:element minOccurs="0" name="strYear" nillable="true" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="GetMonthVoucherResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element xmlns:q203="http://schemas.datacontract.org/2004/07/AH.FNB.MODEL" minOccurs="0" name="GetMonthVoucherResult" nillable="true" type="q203:ArrayOfInventory" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

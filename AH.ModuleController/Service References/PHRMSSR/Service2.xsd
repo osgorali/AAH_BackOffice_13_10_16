@@ -1,0 +1,2093 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:ser="http://schemas.microsoft.com/2003/10/Serialization/" xmlns:tns="http://schemas.datacontract.org/2004/07/AH.PHRMS.MODEL" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/AH.PHRMS.MODEL" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd6" namespace="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd7" namespace="http://schemas.datacontract.org/2004/07/AH.PRMS.MODEL" />
+  <xs:complexType name="ArrayOfPhWarehouseConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PhWarehouseConfig" nillable="true" type="tns:PhWarehouseConfig" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPhWarehouseConfig" nillable="true" type="tns:ArrayOfPhWarehouseConfig" />
+  <xs:complexType name="PhWarehouseConfig">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Active" type="ser:char" />
+      <xs:element minOccurs="0" name="BlockNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BuildID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Contactperson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostCategoryID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostCenterID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptGroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptGrp" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptTypeID" nillable="true" type="xs:string" />
+      <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q1:EntryParameter" />
+      <xs:element minOccurs="0" name="FloorNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsPharmacyTransferAllowed" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsSCMTransferAllowed" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NurseStationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Typeid" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WhName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WhNameBeng" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Whid" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="phoneNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PhWarehouseConfig" nillable="true" type="tns:PhWarehouseConfig" />
+  <xs:complexType name="ArrayOfDrugLifeCycle">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DrugLifeCycle" nillable="true" type="tns:DrugLifeCycle" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDrugLifeCycle" nillable="true" type="tns:ArrayOfDrugLifeCycle" />
+  <xs:complexType name="DrugLifeCycle">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DrugId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OpeningQty" type="xs:int" />
+      <xs:element minOccurs="0" name="PharmacyId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurchaseQty" type="xs:int" />
+      <xs:element minOccurs="0" name="PurchaseReturnQty" type="xs:int" />
+      <xs:element minOccurs="0" name="SaleQty" type="xs:int" />
+      <xs:element minOccurs="0" name="SaleReturnQty" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalQty" type="xs:int" />
+      <xs:element minOccurs="0" name="TransferQty" type="xs:int" />
+      <xs:element minOccurs="0" name="TransferReturnQty" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DrugLifeCycle" nillable="true" type="tns:DrugLifeCycle" />
+  <xs:complexType name="ArrayOfIPDAdmPat">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="IPDAdmPat" nillable="true" type="tns:IPDAdmPat" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfIPDAdmPat" nillable="true" type="tns:ArrayOfIPDAdmPat" />
+  <xs:complexType name="IPDAdmPat">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ADMT_DOC_NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ADM_DATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ADM_NO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DIS_DATE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NS_STN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PAT_NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Status" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="IPDAdmPat" nillable="true" type="tns:IPDAdmPat" />
+  <xs:complexType name="ArrayOfMaterialReceiveRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MaterialReceiveRO" nillable="true" type="tns:MaterialReceiveRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMaterialReceiveRO" nillable="true" type="tns:ArrayOfMaterialReceiveRO" />
+  <xs:complexType name="MaterialReceiveRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="ExpireDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRRDATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MRRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackageType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Quantity" type="xs:float" />
+      <xs:element minOccurs="0" name="Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MaterialReceiveRO" nillable="true" type="tns:MaterialReceiveRO" />
+  <xs:complexType name="TermsAndConditions">
+    <xs:sequence>
+      <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q2:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsAutoSelected" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsBold" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NameBeng" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TermsAndConditions" nillable="true" type="tns:TermsAndConditions" />
+  <xs:complexType name="ArrayOfTermsAndConditions">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TermsAndConditions" nillable="true" type="tns:TermsAndConditions" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTermsAndConditions" nillable="true" type="tns:ArrayOfTermsAndConditions" />
+  <xs:complexType name="ArrayOfPOTermsConditionRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="POTermsConditionRO" nillable="true" type="tns:POTermsConditionRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPOTermsConditionRO" nillable="true" type="tns:ArrayOfPOTermsConditionRO" />
+  <xs:complexType name="POTermsConditionRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="POID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TermsID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TermsName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="POTermsConditionRO" nillable="true" type="tns:POTermsConditionRO" />
+  <xs:complexType name="ArrayOfDrugIssue">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DrugIssue" nillable="true" type="tns:DrugIssue" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDrugIssue" nillable="true" type="tns:ArrayOfDrugIssue" />
+  <xs:complexType name="DrugIssue">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompareQty" type="xs:float" />
+      <xs:element minOccurs="0" name="ConsumptionHeadID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ConsumptionID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CorporateID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostCategoryTreeview" nillable="true" type="tns:AccmsCostCategoryTreeview" />
+      <xs:element minOccurs="0" name="Counter" type="xs:short" />
+      <xs:element minOccurs="0" name="DRID" nillable="true" type="xs:string" />
+      <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q3:Department" />
+      <xs:element xmlns:q4="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q4:DepartmentUnit" />
+      <xs:element minOccurs="0" name="DischargeMedicine" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Doctor" nillable="true" type="xs:string" />
+      <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q5:DrugMaster" />
+      <xs:element minOccurs="0" name="EmployeeMaster" nillable="true" type="tns:HrmEmployeeMaster" />
+      <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q6:EntryParameter" />
+      <xs:element minOccurs="0" name="ExpireDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="InstructionString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="IssueQty" type="xs:float" />
+      <xs:element minOccurs="0" name="IssueString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NetPayment" type="xs:float" />
+      <xs:element minOccurs="0" name="NurseDemandRequisition" nillable="true" type="tns:NurseDemandRequisition" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="PharmacyPayment" nillable="true" type="q7:OPDPayment" />
+      <xs:element minOccurs="0" name="PurchaseOrder" nillable="true" type="tns:PurchaseOrder" />
+      <xs:element minOccurs="0" name="ReceivedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RegID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Staff" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TokenNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DrugIssue" nillable="true" type="tns:DrugIssue" />
+  <xs:complexType name="AccmsCostCategoryTreeview">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CategoryID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CategoryName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostCenterCategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostCenterID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostcenterName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AccmsCostCategoryTreeview" nillable="true" type="tns:AccmsCostCategoryTreeview" />
+  <xs:complexType name="HrmEmployeeMaster">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:HrmStaff">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Age" type="xs:double" />
+          <xs:element minOccurs="0" name="AttnCardNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankAccNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BankID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CompanyId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConfirmFlag" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConsolidateScaleFlag" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ConsolidatedAmount" type="xs:double" />
+          <xs:element minOccurs="0" name="CurrentJobStatus" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DOC" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DOJ" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DOR" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DeptId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DeptTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmpClass" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmpId" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmpNameBeng" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmployeeType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FirstName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FormatDept" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="FringeBenefitGrp" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="GratuityMember" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="HrEmployeeJobInformation" nillable="true" type="tns:HrmEmployeeJobInformation" />
+          <xs:element minOccurs="0" name="InsuranceNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IntercomNumber" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IsSentToDropList" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="JobType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="LastName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="MiddleName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Nationality" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="NickName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Passport" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PersonalEmail" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PfAccNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PfMember" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PhotoPath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RecruitmentType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Reff1" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Reff2" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RosterString" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SalFlag" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SalFlagChangeDt" nillable="true" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="SalGradeID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SalScaleID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="SignaturePath" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="TIN" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="HrmEmployeeMaster" nillable="true" type="tns:HrmEmployeeMaster" />
+  <xs:complexType name="HrmStaff">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q8="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" base="q8:Person">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Department" nillable="true" type="q8:Department" />
+          <xs:element minOccurs="0" name="DepartmentUnit" nillable="true" type="q8:DepartmentUnit" />
+          <xs:element minOccurs="0" name="Designation" nillable="true" type="q8:Designation" />
+          <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="HrmStaff" nillable="true" type="tns:HrmStaff" />
+  <xs:complexType name="HrmEmployeeJobInformation">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BenefitString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Class" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ConsolidateScaleFlag" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ConsolidatedAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="DOJAsHead" nillable="true" type="xs:string" />
+      <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q9:Department" />
+      <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentGroup" nillable="true" type="q10:DepartmentGroup" />
+      <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q11:DepartmentUnit" />
+      <xs:element minOccurs="0" name="DeptHead" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptHeadName" nillable="true" type="xs:string" />
+      <xs:element xmlns:q12="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DeptUnitAss" nillable="true" type="q12:DeptUnitAss" />
+      <xs:element xmlns:q13="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Designation" nillable="true" type="q13:Designation" />
+      <xs:element xmlns:q14="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DesignationGroup" nillable="true" type="q14:DesignationGroup" />
+      <xs:element minOccurs="0" name="EmployeeMaster" nillable="true" type="tns:HrmEmployeeMaster" />
+      <xs:element minOccurs="0" name="EndDate" nillable="true" type="xs:dateTime" />
+      <xs:element xmlns:q15="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Entryparameter" nillable="true" type="q15:EntryParameter" />
+      <xs:element minOccurs="0" name="FoodSubsidy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HeadString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="JobDesc" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="JobType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="JobUpdateCauseType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OfficeOrderNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RecruitmentType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReportingPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReportingPersonName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Responsibilities" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RetireDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="SalGradeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SalScaleID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SerialNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ServiceBookReffNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StartDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="TransferDate" nillable="true" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="HrmEmployeeJobInformation" nillable="true" type="tns:HrmEmployeeJobInformation" />
+  <xs:complexType name="NurseDemandRequisition">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Department" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Doctor" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrID" nillable="true" type="xs:string" />
+      <xs:element xmlns:q16="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q16:DrugMaster" />
+      <xs:element xmlns:q17="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q17:EntryParameter" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element xmlns:q18="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" minOccurs="0" name="InPatient" nillable="true" type="q18:InPatient" />
+      <xs:element minOccurs="0" name="NurseDemandQty" type="xs:float" />
+      <xs:element minOccurs="0" name="NurseStationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NurseStationTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrescriptionNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RemainingQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="RequisitionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StockHelper" nillable="true" type="tns:StockHelper" />
+      <xs:element minOccurs="0" name="Unit" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="NurseDemandRequisition" nillable="true" type="tns:NurseDemandRequisition" />
+  <xs:complexType name="StockHelper">
+    <xs:sequence>
+      <xs:element xmlns:q19="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q19:DrugMaster" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element minOccurs="0" name="StockQty" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StockHelper" nillable="true" type="tns:StockHelper" />
+  <xs:complexType name="Pharmacy">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Block" nillable="true" type="xs:string" />
+      <xs:element xmlns:q20="http://schemas.datacontract.org/2004/07/AH.PRMS.MODEL" minOccurs="0" name="Building" nillable="true" type="q20:Building" />
+      <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+      <xs:element xmlns:q21="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q21:EntryParameter" />
+      <xs:element minOccurs="0" name="PharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+  <xs:complexType name="PurchaseOrder">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Deliverydate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Deliverynote" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Details" nillable="true" type="xs:string" />
+      <xs:element xmlns:q22="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q22:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemsOrder" nillable="true" type="tns:ItemsOrder" />
+      <xs:element minOccurs="0" name="PODate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="POString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurchaseRequisition" nillable="true" type="tns:PurchaseRequisition" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="tns:Supplier" />
+      <xs:element minOccurs="0" name="TermsDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PurchaseOrder" nillable="true" type="tns:PurchaseOrder" />
+  <xs:complexType name="ItemsOrder">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Brand" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element xmlns:q23="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q23:DrugMaster" />
+      <xs:element minOccurs="0" name="Model" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="POQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PRQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PendQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RackRate" type="xs:float" />
+      <xs:element minOccurs="0" name="RemQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SlRate" type="xs:float" />
+      <xs:element minOccurs="0" name="URate" type="xs:float" />
+      <xs:element minOccurs="0" name="UsdQty" type="xs:float" />
+      <xs:element minOccurs="0" name="VAT" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ItemsOrder" nillable="true" type="tns:ItemsOrder" />
+  <xs:complexType name="PurchaseRequisition">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CostCategoryTreeview" nillable="true" type="tns:AccmsCostCategoryTreeview" />
+      <xs:element minOccurs="0" name="DeliveryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DemandRequisition" nillable="true" type="xs:string" />
+      <xs:element xmlns:q24="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q24:Department" />
+      <xs:element xmlns:q25="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q25:DepartmentUnit" />
+      <xs:element xmlns:q26="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q26:DrugMaster" />
+      <xs:element xmlns:q27="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q27:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RemainingQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="RequisitionQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="tns:Supplier" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PurchaseRequisition" nillable="true" type="tns:PurchaseRequisition" />
+  <xs:complexType name="Supplier">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Acc_code" nillable="true" type="tns:AccmsLedgers" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+      <xs:element xmlns:q28="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q28:EntryParameter" />
+      <xs:element minOccurs="0" name="Fax" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NameBeng" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ParentAccCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Web" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Supplier" nillable="true" type="tns:Supplier" />
+  <xs:complexType name="AccmsLedgers">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CodeAllocation" nillable="true" type="xs:string" />
+      <xs:element xmlns:q29="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q29:EntryParameter" />
+      <xs:element minOccurs="0" name="dblCreditamount" type="xs:double" />
+      <xs:element minOccurs="0" name="dblopeningBalance" type="xs:double" />
+      <xs:element minOccurs="0" name="intCostCenter" type="xs:int" />
+      <xs:element minOccurs="0" name="lngDefaultLedger" type="xs:long" />
+      <xs:element minOccurs="0" name="lngLedgerPrimaryType" type="xs:long" />
+      <xs:element minOccurs="0" name="lngLegerGroup" type="xs:long" />
+      <xs:element minOccurs="0" name="lngSlNo" type="xs:long" />
+      <xs:element minOccurs="0" name="strAddress1" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strCity" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strComments" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strCurrencsysymbol" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strDRCR" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strEmail" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strFax" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strGrUnder" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strJVRefNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strLedgerCode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strLedgerName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strPhone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strPostal" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="strStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="straddress2" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AccmsLedgers" nillable="true" type="tns:AccmsLedgers" />
+  <xs:complexType name="PhWarehouse">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Active" type="ser:char" />
+      <xs:element xmlns:q30="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q30:EntryParameter" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToTypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeNameBangla" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PhWarehouse" nillable="true" type="tns:PhWarehouse" />
+  <xs:complexType name="ArrayOfMrrReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MrrReportRO" nillable="true" type="tns:MrrReportRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMrrReportRO" nillable="true" type="tns:ArrayOfMrrReportRO" />
+  <xs:complexType name="MrrReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ChallanDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ChallanNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DSIG_TITLE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Day" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Entry_By_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRRDATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MRRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PODATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="POID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="POQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PRDATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PRNO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrintFlag" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Quantity" type="xs:float" />
+      <xs:element minOccurs="0" name="Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SupplierID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+      <xs:element minOccurs="0" name="VoucherNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MrrReportRO" nillable="true" type="tns:MrrReportRO" />
+  <xs:complexType name="ArrayOfMaterialReceive">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="MaterialReceive" nillable="true" type="tns:MaterialReceive" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfMaterialReceive" nillable="true" type="tns:ArrayOfMaterialReceive" />
+  <xs:complexType name="MaterialReceive">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ChallanDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ChallanNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompareQty" type="xs:float" />
+      <xs:element minOccurs="0" name="CostCategoryTreeview" nillable="true" type="tns:AccmsCostCategoryTreeview" />
+      <xs:element xmlns:q31="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q31:EntryParameter" />
+      <xs:element minOccurs="0" name="ExpireDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ItemsOrder" nillable="true" type="tns:ItemsOrder" />
+      <xs:element minOccurs="0" name="MRRDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MRRDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRRQuantity" type="xs:float" />
+      <xs:element minOccurs="0" name="MRRType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OpeningFlag" type="xs:int" />
+      <xs:element minOccurs="0" name="PRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element minOccurs="0" name="PurchaseOrder" nillable="true" type="tns:PurchaseOrder" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="StockQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="tns:Supplier" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VoucherNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="MaterialReceive" nillable="true" type="tns:MaterialReceive" />
+  <xs:complexType name="ArrayOfPRReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PRReportRO" nillable="true" type="tns:PRReportRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPRReportRO" nillable="true" type="tns:ArrayOfPRReportRO" />
+  <xs:complexType name="PRReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="COMPANYID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="COMPANYNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CURRENTSTOCK" type="xs:float" />
+      <xs:element minOccurs="0" name="CheckedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRUGID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRUGNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DSIG_TITLE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryById" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GROUPID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GROUPNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LPDATE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LPRATE" type="xs:float" />
+      <xs:element minOccurs="0" name="PACKTYPEID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PHARMACYID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PHARMACYNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PRDATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty" type="xs:float" />
+      <xs:element minOccurs="0" name="REMARKS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TYPENAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UNITID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UNITNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VerByCEO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VerByGM" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VerByHOD" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PRReportRO" nillable="true" type="tns:PRReportRO" />
+  <xs:complexType name="ArrayOfPurchaseRequisition">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PurchaseRequisition" nillable="true" type="tns:PurchaseRequisition" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPurchaseRequisition" nillable="true" type="tns:ArrayOfPurchaseRequisition" />
+  <xs:complexType name="ArrayOfPurchaseOrder">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PurchaseOrder" nillable="true" type="tns:PurchaseOrder" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPurchaseOrder" nillable="true" type="tns:ArrayOfPurchaseOrder" />
+  <xs:complexType name="DemandRequisition">
+    <xs:sequence>
+      <xs:element xmlns:q32="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q32:Department" />
+      <xs:element xmlns:q33="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentGroup" nillable="true" type="q33:DepartmentGroup" />
+      <xs:element xmlns:q34="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q34:DepartmentUnit" />
+      <xs:element minOccurs="0" name="DrDetails" nillable="true" type="xs:string" />
+      <xs:element xmlns:q35="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q35:DrugMaster" />
+      <xs:element xmlns:q36="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q36:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element minOccurs="0" name="RemainingQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="RequisitionQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="tns:Supplier" />
+      <xs:element minOccurs="0" name="TransactionType" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DemandRequisition" nillable="true" type="tns:DemandRequisition" />
+  <xs:complexType name="TransferRequisition">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CompanyId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Date" type="xs:dateTime" />
+      <xs:element xmlns:q37="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q37:Department" />
+      <xs:element xmlns:q38="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentGroup" nillable="true" type="q38:DepartmentGroup" />
+      <xs:element xmlns:q39="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q39:DepartmentUnit" />
+      <xs:element xmlns:q40="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q40:DrugMaster" />
+      <xs:element xmlns:q41="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q41:EntryParameter" />
+      <xs:element minOccurs="0" name="GroupId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProdId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProdTypeId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="RetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="StockQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TrDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TrQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TransTrrQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TrrQty" type="xs:float" />
+      <xs:element minOccurs="0" name="UnitId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+      <xs:element minOccurs="0" name="WarehouseId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WarehouseName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransferRequisition" nillable="true" type="tns:TransferRequisition" />
+  <xs:complexType name="ArrayOfPharmacyUser">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PharmacyUser" nillable="true" type="tns:PharmacyUser" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPharmacyUser" nillable="true" type="tns:ArrayOfPharmacyUser" />
+  <xs:complexType name="PharmacyUser">
+    <xs:sequence>
+      <xs:element xmlns:q42="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q42:EntryParameter" />
+      <xs:element minOccurs="0" name="UserID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PharmacyUser" nillable="true" type="tns:PharmacyUser" />
+  <xs:complexType name="ArrayOfTransferRequisition">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransferRequisition" nillable="true" type="tns:TransferRequisition" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransferRequisition" nillable="true" type="tns:ArrayOfTransferRequisition" />
+  <xs:complexType name="TransferReceive">
+    <xs:sequence>
+      <xs:element xmlns:q43="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q43:Department" />
+      <xs:element xmlns:q44="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentGroup" nillable="true" type="q44:DepartmentGroup" />
+      <xs:element xmlns:q45="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q45:DepartmentUnit" />
+      <xs:element xmlns:q46="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q46:DrugMaster" />
+      <xs:element xmlns:q47="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q47:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MaterialReceive" nillable="true" type="tns:MaterialReceive" />
+      <xs:element minOccurs="0" name="ReceiveBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransferRequisition" nillable="true" type="tns:TransferRequisition" />
+      <xs:element minOccurs="0" name="TrrDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="TrrDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TrrType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransferReceive" nillable="true" type="tns:TransferReceive" />
+  <xs:complexType name="ArrayOfSalesRetReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SalesRetReportRO" nillable="true" type="tns:SalesRetReportRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSalesRetReportRO" nillable="true" type="tns:ArrayOfSalesRetReportRO" />
+  <xs:complexType name="SalesRetReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="APPROVED_BY" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="APPROVED_DATE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="APPROVED_REMARKS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="APP_BY_NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Entry_By_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Hcn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Issue_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phr_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="REQUEST_BY" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="REQUEST_DATE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="REQUEST_REMARKS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="REQ_BY_NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RegID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RetID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RetType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SalesRetReportRO" nillable="true" type="tns:SalesRetReportRO" />
+  <xs:complexType name="ArrayOfSalesReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SalesReportRO" nillable="true" type="tns:SalesReportRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSalesReportRO" nillable="true" type="tns:ArrayOfSalesReportRO" />
+  <xs:complexType name="SalesReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CostPrice" type="xs:float" />
+      <xs:element minOccurs="0" name="DUERECEIVABLE" type="xs:float" />
+      <xs:element minOccurs="0" name="DisIssueAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="DisIssueQty" type="xs:double" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DischargeType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DueAmount" type="xs:float" />
+      <xs:element minOccurs="0" name="DueFlag" type="xs:float" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Entry_By_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Hcn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Issue_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OtherMedicineAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="PatientAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phr_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty_Over_Pres" type="xs:float" />
+      <xs:element minOccurs="0" name="Quantity" type="xs:float" />
+      <xs:element minOccurs="0" name="RegID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Ret_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnPrice" type="xs:float" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TokenNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SalesReportRO" nillable="true" type="tns:SalesReportRO" />
+  <xs:complexType name="ArrayOfTotalCollDatewiseRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TotalCollDatewiseRO" nillable="true" type="tns:TotalCollDatewiseRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTotalCollDatewiseRO" nillable="true" type="tns:ArrayOfTotalCollDatewiseRO" />
+  <xs:complexType name="TotalCollDatewiseRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="IssueID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NetPaid" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TotalCollDatewiseRO" nillable="true" type="tns:TotalCollDatewiseRO" />
+  <xs:complexType name="ArrayOfStockTransferRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="StockTransferRO" nillable="true" type="tns:StockTransferRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfStockTransferRO" nillable="true" type="tns:ArrayOfStockTransferRO" />
+  <xs:complexType name="StockTransferRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharmacy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharmacyStock" type="xs:float" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="POID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TRRDATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="TRRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmacy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmacyStock" type="xs:float" />
+      <xs:element minOccurs="0" name="TrrQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StockTransferRO" nillable="true" type="tns:StockTransferRO" />
+  <xs:complexType name="ArrayOfStockListRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="StockListRO" nillable="true" type="tns:StockListRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfStockListRO" nillable="true" type="tns:ArrayOfStockListRO" />
+  <xs:complexType name="StockListRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Batch" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ExpireDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phr_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" type="xs:int" />
+      <xs:element minOccurs="0" name="Rack_rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Reorder_Qty" type="xs:float" />
+      <xs:element minOccurs="0" name="Serial_Priority" type="xs:int" />
+      <xs:element minOccurs="0" name="Sl_rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Stock_Qty" type="xs:float" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StockListRO" nillable="true" type="tns:StockListRO" />
+  <xs:complexType name="ArrayOfStoreLedgerRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="StoreLedgerRO" nillable="true" type="tns:StoreLedgerRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfStoreLedgerRO" nillable="true" type="tns:ArrayOfStoreLedgerRO" />
+  <xs:complexType name="StoreLedgerRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ClosingQty" type="xs:float" />
+      <xs:element minOccurs="0" name="ClosingRate" type="xs:float" />
+      <xs:element minOccurs="0" name="DT" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NegAdjAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="NegAdjQty" type="xs:double" />
+      <xs:element minOccurs="0" name="OpenQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OpenRate" type="xs:float" />
+      <xs:element minOccurs="0" name="POMRef" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PosAdjAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="PosAdjQty" type="xs:double" />
+      <xs:element minOccurs="0" name="Product" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurchaseQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseRate" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseRetAmnt" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SaleRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SaleRetRate" type="xs:float" />
+      <xs:element minOccurs="0" name="SalesQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SalesRate" type="xs:float" />
+      <xs:element minOccurs="0" name="StoreID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreTypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Transac" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransferQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TransferRate" type="xs:float" />
+      <xs:element minOccurs="0" name="TransferRetAmnt" type="xs:float" />
+      <xs:element minOccurs="0" name="TransferRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StoreLedgerRO" nillable="true" type="tns:StoreLedgerRO" />
+  <xs:complexType name="ArrayOfSalesReportIPDRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SalesReportIPDRO" nillable="true" type="tns:SalesReportIPDRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSalesReportIPDRO" nillable="true" type="tns:ArrayOfSalesReportIPDRO" />
+  <xs:complexType name="SalesReportIPDRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DischargeType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Entry_By_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Hcn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IPDType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsHighRisk" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Issue_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PatientAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phr_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty_Over_Pres" type="xs:float" />
+      <xs:element minOccurs="0" name="Quantity" type="xs:float" />
+      <xs:element minOccurs="0" name="ReceivedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReceivedByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RegID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnPrice" type="xs:float" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SalesReportIPDRO" nillable="true" type="tns:SalesReportIPDRO" />
+  <xs:complexType name="TransferReturn">
+    <xs:sequence>
+      <xs:element xmlns:q48="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q48:Department" />
+      <xs:element xmlns:q49="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentGroup" nillable="true" type="q49:DepartmentGroup" />
+      <xs:element xmlns:q50="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="DepartmentUnit" nillable="true" type="q50:DepartmentUnit" />
+      <xs:element xmlns:q51="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q51:DrugMaster" />
+      <xs:element xmlns:q52="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q52:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MaterialReceive" nillable="true" type="tns:MaterialReceive" />
+      <xs:element minOccurs="0" name="NetAmount" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnCause" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ReturnDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnFrom" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransferReceive" nillable="true" type="tns:TransferReceive" />
+      <xs:element minOccurs="0" name="TransferRequisition" nillable="true" type="tns:TransferRequisition" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransferReturn" nillable="true" type="tns:TransferReturn" />
+  <xs:complexType name="ArrayOfTransferReceive">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransferReceive" nillable="true" type="tns:TransferReceive" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransferReceive" nillable="true" type="tns:ArrayOfTransferReceive" />
+  <xs:complexType name="ArrayOfStockMonthlyConsRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="StockMonthlyConsRO" nillable="true" type="tns:StockMonthlyConsRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfStockMonthlyConsRO" nillable="true" type="tns:ArrayOfStockMonthlyConsRO" />
+  <xs:complexType name="StockMonthlyConsRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BrandID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BrandName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyIName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GenericID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GenericName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IPDConsQty" type="xs:float" />
+      <xs:element minOccurs="0" name="IPDRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="IPDStock" type="xs:float" />
+      <xs:element minOccurs="0" name="OPDConsQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OPDRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OPDStock" type="xs:float" />
+      <xs:element minOccurs="0" name="OtherConsQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OtherRet" type="xs:float" />
+      <xs:element minOccurs="0" name="OtherStock" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="StockMonthlyConsRO" nillable="true" type="tns:StockMonthlyConsRO" />
+  <xs:complexType name="ArrayOfTransferIssueRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransferIssueRO" nillable="true" type="tns:TransferIssueRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransferIssueRO" nillable="true" type="tns:ArrayOfTransferIssueRO" />
+  <xs:complexType name="TransferIssueRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="ENTRY_BY_NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="FromPharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemBrand" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemModel" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty_Over_Pres" type="xs:float" />
+      <xs:element minOccurs="0" name="ReceivedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReceivedByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequestedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequestedByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SalesRate" type="xs:float" />
+      <xs:element minOccurs="0" name="TRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TRRQty" type="xs:float" />
+      <xs:element minOccurs="0" name="ToPharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmcyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TrrId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransferIssueRO" nillable="true" type="tns:TransferIssueRO" />
+  <xs:complexType name="ArrayOfPurchaseRetRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PurchaseRetRO" nillable="true" type="tns:PurchaseRetRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPurchaseRetRO" nillable="true" type="tns:ArrayOfPurchaseRetRO" />
+  <xs:complexType name="PurchaseRetRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DISC" type="xs:float" />
+      <xs:element minOccurs="0" name="DRUGCOMPANY" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRUGID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRUGNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ENTRYBY" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ENTRYDATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ENTRY_BY_NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GROUPNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRR_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PACKTYPE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PHARMACYID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PHARMACYNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RETID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RETQTY" type="xs:float" />
+      <xs:element minOccurs="0" name="SUPPLIERNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supp_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TotalAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="UNITNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="URATE" type="xs:float" />
+      <xs:element minOccurs="0" name="VAT" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PurchaseRetRO" nillable="true" type="tns:PurchaseRetRO" />
+  <xs:complexType name="ArrayOfSubstoreDrugs">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="SubstoreDrugs" nillable="true" type="tns:SubstoreDrugs" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSubstoreDrugs" nillable="true" type="tns:ArrayOfSubstoreDrugs" />
+  <xs:complexType name="SubstoreDrugs">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchID" nillable="true" type="xs:string" />
+      <xs:element xmlns:q53="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q53:DrugMaster" />
+      <xs:element xmlns:q54="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q54:EntryParameter" />
+      <xs:element minOccurs="0" name="ExpireDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MrrID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TrrID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="SubstoreDrugs" nillable="true" type="tns:SubstoreDrugs" />
+  <xs:complexType name="ArrayOfOpdStoreLedgerRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="OpdStoreLedgerRO" nillable="true" type="tns:OpdStoreLedgerRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfOpdStoreLedgerRO" nillable="true" type="tns:ArrayOfOpdStoreLedgerRO" />
+  <xs:complexType name="OpdStoreLedgerRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ClosingQty" type="xs:float" />
+      <xs:element minOccurs="0" name="ClosingRate" type="xs:float" />
+      <xs:element minOccurs="0" name="DT" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NegativeAdjAmnt" type="xs:float" />
+      <xs:element minOccurs="0" name="NegativeAdjQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OpenQty" type="xs:float" />
+      <xs:element minOccurs="0" name="OpenRate" type="xs:float" />
+      <xs:element minOccurs="0" name="POMRef" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PositiveAdjAmnt" type="xs:float" />
+      <xs:element minOccurs="0" name="PositiveAdjQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Product" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurchaseQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseRate" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseRetAmnt" type="xs:float" />
+      <xs:element minOccurs="0" name="PurchaseRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SaleRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SaleRetRate" type="xs:float" />
+      <xs:element minOccurs="0" name="SalesQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SalesRate" type="xs:float" />
+      <xs:element minOccurs="0" name="StoreID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreTypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Transac" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransferQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TransferRate" type="xs:float" />
+      <xs:element minOccurs="0" name="TransferRetAmnt" type="xs:float" />
+      <xs:element minOccurs="0" name="TransferRetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="OpdStoreLedgerRO" nillable="true" type="tns:OpdStoreLedgerRO" />
+  <xs:complexType name="ArrayOfTransReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransReportRO" nillable="true" type="tns:TransReportRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransReportRO" nillable="true" type="tns:ArrayOfTransReportRO" />
+  <xs:complexType name="TransReportRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DEPARTMENTNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DEPTUNITID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DEPTUNITNAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepartmentID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugCompID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugCompName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugPackTypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugPackTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RemQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="STOCK" type="xs:float" />
+      <xs:element minOccurs="0" name="TRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransReportRO" nillable="true" type="tns:TransReportRO" />
+  <xs:complexType name="ArrayOfTransferReturnRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransferReturnRO" nillable="true" type="tns:TransferReturnRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransferReturnRO" nillable="true" type="tns:ArrayOfTransferReturnRO" />
+  <xs:complexType name="TransferReturnRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromPharmacySTOCK" type="xs:float" />
+      <xs:element minOccurs="0" name="GenericID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GenericName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RETID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="SaleRate" type="xs:float" />
+      <xs:element minOccurs="0" name="TRRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToPharmacySTOCK" type="xs:float" />
+      <xs:element minOccurs="0" name="TrrQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransferReturnRO" nillable="true" type="tns:TransferReturnRO" />
+  <xs:complexType name="ArrayOfDoseLabelInstruction">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DoseLabelInstruction" nillable="true" type="tns:DoseLabelInstruction" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDoseLabelInstruction" nillable="true" type="tns:ArrayOfDoseLabelInstruction" />
+  <xs:complexType name="DoseLabelInstruction">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DoctorID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DoctorName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GenericName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Instruction" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="InstructionBeng" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrescriptionNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrescriptionType" type="xs:short" />
+      <xs:element minOccurs="0" name="TokenNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VisitDate" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DoseLabelInstruction" nillable="true" type="tns:DoseLabelInstruction" />
+  <xs:complexType name="ArrayOfIssueReturn">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="IssueReturn" nillable="true" type="tns:IssueReturn" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfIssueReturn" nillable="true" type="tns:ArrayOfIssueReturn" />
+  <xs:complexType name="IssueReturn">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DischargeMedicine" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DoctorName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugIssue" nillable="true" type="tns:DrugIssue" />
+      <xs:element xmlns:q55="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q55:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NetAmount" type="xs:float" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element minOccurs="0" name="PostDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="PostedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnCause" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ReturnDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnFrom" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="IssueReturn" nillable="true" type="tns:IssueReturn" />
+  <xs:complexType name="ArrayOfDisDrugReceiveRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DisDrugReceiveRO" nillable="true" type="tns:DisDrugReceiveRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDisDrugReceiveRO" nillable="true" type="tns:ArrayOfDisDrugReceiveRO" />
+  <xs:complexType name="DisDrugReceiveRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Entry_By_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Hcn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Issue_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phr_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PostedByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RetID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RetType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="StockQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DisDrugReceiveRO" nillable="true" type="tns:DisDrugReceiveRO" />
+  <xs:complexType name="ArrayOfPharmacyDueDet">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PharmacyDueDet" nillable="true" type="tns:PharmacyDueDet" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPharmacyDueDet" nillable="true" type="tns:ArrayOfPharmacyDueDet" />
+  <xs:complexType name="PharmacyDueDet">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Admitted" type="xs:int" />
+      <xs:element minOccurs="0" name="Age" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Appointment" type="xs:int" />
+      <xs:element minOccurs="0" name="AppointmentDateTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AppointmentID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Case_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CashAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="ChequeAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="Consult_fee" type="xs:double" />
+      <xs:element minOccurs="0" name="Copy_Printed" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CreditCardAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="DOB" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DebitCardAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="DepertmentName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Dept_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Dept_fee" type="xs:double" />
+      <xs:element minOccurs="0" name="Discharged" type="xs:int" />
+      <xs:element minOccurs="0" name="Discount" type="xs:double" />
+      <xs:element minOccurs="0" name="DoctorID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DoctorName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DoctorStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Due_Amount" type="xs:double" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryByID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EveningVisit" type="xs:int" />
+      <xs:element minOccurs="0" name="FirstVisit" type="xs:int" />
+      <xs:element minOccurs="0" name="Floor" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HomePhone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MdcnNtBt" type="xs:int" />
+      <xs:element minOccurs="0" name="MobileNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MorningVisit" type="xs:int" />
+      <xs:element minOccurs="0" name="NotVisited" type="xs:int" />
+      <xs:element minOccurs="0" name="PatSerial" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PreviousTicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Refd_fee" type="xs:double" />
+      <xs:element minOccurs="0" name="ReportVisit" type="xs:int" />
+      <xs:element minOccurs="0" name="Revisit" type="xs:int" />
+      <xs:element minOccurs="0" name="Room" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Sex" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Staff_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TKT_Valid" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketFee" type="xs:double" />
+      <xs:element minOccurs="0" name="TicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Tkt_Cat" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Tkt_Status" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Tkt_Type_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TotalAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="TotalHittedPrsOnPhrms" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalIssuedDrug" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalPrescribedDrug" type="xs:int" />
+      <xs:element minOccurs="0" name="TotalVisit" type="xs:int" />
+      <xs:element minOccurs="0" name="TransactionNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Unit_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VAT" type="xs:double" />
+      <xs:element minOccurs="0" name="VoucherNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PharmacyDueDet" nillable="true" type="tns:PharmacyDueDet" />
+  <xs:complexType name="PharmacyDueColl">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DiscountAuthority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscountReff" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscountType" nillable="true" type="xs:string" />
+      <xs:element xmlns:q56="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q56:EntryParameter" />
+      <xs:element minOccurs="0" name="FeeCashAmount" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeCollection" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeCreditCardAmount" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeDebitCardAmount" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeRefund" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeTotal" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueNo" nillable="true" type="xs:string" />
+      <xs:element xmlns:q57="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Patient" nillable="true" type="q57:Patient" />
+      <xs:element xmlns:q58="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="PatientPayment" nillable="true" type="q58:OPDPayment" />
+      <xs:element minOccurs="0" name="PurposeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element xmlns:q59="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="TicketDepartment" nillable="true" type="q59:Department" />
+      <xs:element minOccurs="0" name="TicketNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PharmacyDueColl" nillable="true" type="tns:PharmacyDueColl" />
+  <xs:complexType name="ArrayOfDueListRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DueListRO" nillable="true" type="tns:DueListRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDueListRO" nillable="true" type="tns:ArrayOfDueListRO" />
+  <xs:complexType name="DueListRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AmountReceivable" type="xs:decimal" />
+      <xs:element minOccurs="0" name="CorporateID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CorporateTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DueAmount" type="xs:decimal" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrescriptionNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransacNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TransactionNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DueListRO" nillable="true" type="tns:DueListRO" />
+  <xs:complexType name="ArrayOfCompanywiseExpire">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CompanywiseExpire" nillable="true" type="tns:CompanywiseExpire" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfCompanywiseExpire" nillable="true" type="tns:ArrayOfCompanywiseExpire" />
+  <xs:complexType name="CompanywiseExpire">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element xmlns:q60="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q60:EntryParameter" />
+      <xs:element minOccurs="0" name="ExpireDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MrrID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StockQty" type="xs:float" />
+      <xs:element minOccurs="0" name="TrrID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="CompanywiseExpire" nillable="true" type="tns:CompanywiseExpire" />
+  <xs:complexType name="ArrayOfNurseDemandRequisition">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="NurseDemandRequisition" nillable="true" type="tns:NurseDemandRequisition" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfNurseDemandRequisition" nillable="true" type="tns:ArrayOfNurseDemandRequisition" />
+  <xs:complexType name="ArrayOfNSRequisitionRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="NSRequisitionRO" nillable="true" type="tns:NSRequisitionRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfNSRequisitionRO" nillable="true" type="tns:ArrayOfNSRequisitionRO" />
+  <xs:complexType name="NSRequisitionRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DischargeType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Entry_By_Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Hcn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Issue_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NetQty" type="xs:float" />
+      <xs:element minOccurs="0" name="PatientAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phr_id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty_Over_Pres" type="xs:float" />
+      <xs:element minOccurs="0" name="Quantity" type="xs:float" />
+      <xs:element minOccurs="0" name="ReceivedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReceivedByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RegID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReqQty" type="xs:float" />
+      <xs:element minOccurs="0" name="RequisitionBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnPrice" type="xs:float" />
+      <xs:element minOccurs="0" name="ReturnQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="NSRequisitionRO" nillable="true" type="tns:NSRequisitionRO" />
+  <xs:complexType name="ArrayOfOPDPrescriptionReportNewRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="OPDPrescriptionReportNewRO" nillable="true" type="tns:OPDPrescriptionReportNewRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfOPDPrescriptionReportNewRO" nillable="true" type="tns:ArrayOfOPDPrescriptionReportNewRO" />
+  <xs:complexType name="OPDPrescriptionReportNewRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Advice" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Age" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BP" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BloodGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CFcategory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ClinicalFindings" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ClinicalFindingsGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ClinicalHistory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ComorbidIllness" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ComplaintsTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DLA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DLC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DLS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DLVA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DRVA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DegreeLn1" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DegreeLn2" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DegreeLn3" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DegreeLn4" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Dept" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeptUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Diagnosis" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DietPLan" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DoctorName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DoctorsDegree" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EyeDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FamilyHis" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GenericName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GynHistory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GynObsHistory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Height" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HistoryEnDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HistoryTogether" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HistoryWByID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HistoryWByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IPAdmissionDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IPAdmissionNote" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Instructions" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Medicine" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MedicineDose" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NLA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NLC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NLS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NLVA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NRA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NRC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NRS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NRVA" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NextVisitDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OFC" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ObsHistory" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OtherComplaintsTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OtherDiagnosis" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OtherInvestigations" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OtherMedicine" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OutTestName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PULSE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PaediatricHisTogether" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PastMedHis" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PastSurgHis" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatRemarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatientName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RefDept" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RefDoc" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RefUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SPOTWO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Sex" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Temparature" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TestDetailsName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TestGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TestGroupString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TestMain" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Unit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="VisitDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Weight" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="is_invs_prms_oK" type="xs:int" />
+      <xs:element minOccurs="0" name="is_med_prms_oK" type="xs:int" />
+      <xs:element minOccurs="0" name="opdPkg" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="patHistoryDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="patHistoryID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="patHistoryTitle" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="OPDPrescriptionReportNewRO" nillable="true" type="tns:OPDPrescriptionReportNewRO" />
+  <xs:complexType name="TransferRequisitionDrugUpdate">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ComId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugComName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroupId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugNameBang" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DtugPackType" nillable="true" type="xs:string" />
+      <xs:element xmlns:q61="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q61:EntryParameter" />
+      <xs:element minOccurs="0" name="GenericName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MacId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MyProperty" type="xs:int" />
+      <xs:element minOccurs="0" name="OPDIssue" type="xs:int" />
+      <xs:element minOccurs="0" name="OPDStock" type="xs:int" />
+      <xs:element minOccurs="0" name="PackName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RemainingQty" type="xs:int" />
+      <xs:element minOccurs="0" name="ReqId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequisitionQty" type="xs:int" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Version" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TransferRequisitionDrugUpdate" nillable="true" type="tns:TransferRequisitionDrugUpdate" />
+  <xs:complexType name="ArrayOfTransferRequisitionDrugUpdate">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TransferRequisitionDrugUpdate" nillable="true" type="tns:TransferRequisitionDrugUpdate" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTransferRequisitionDrugUpdate" nillable="true" type="tns:ArrayOfTransferRequisitionDrugUpdate" />
+  <xs:complexType name="ArrayOfPharmacy">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPharmacy" nillable="true" type="tns:ArrayOfPharmacy" />
+  <xs:complexType name="ArrayOfSupplier">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Supplier" nillable="true" type="tns:Supplier" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfSupplier" nillable="true" type="tns:ArrayOfSupplier" />
+  <xs:complexType name="ConsumerPurpose">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Acc_code" nillable="true" type="xs:string" />
+      <xs:element xmlns:q62="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q62:EntryParameter" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurposeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurposeTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ConsumerPurpose" nillable="true" type="tns:ConsumerPurpose" />
+  <xs:complexType name="ArrayOfConsumerPurpose">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ConsumerPurpose" nillable="true" type="tns:ConsumerPurpose" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfConsumerPurpose" nillable="true" type="tns:ArrayOfConsumerPurpose" />
+  <xs:complexType name="ArrayOfPHOPDDrugs">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PHOPDDrugs" nillable="true" type="tns:PHOPDDrugs" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPHOPDDrugs" nillable="true" type="tns:ArrayOfPHOPDDrugs" />
+  <xs:complexType name="PHOPDDrugs">
+    <xs:sequence>
+      <xs:element xmlns:q63="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugDose" nillable="true" type="q63:DrugDose" />
+      <xs:element minOccurs="0" name="Instruction" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prescription" nillable="true" type="tns:OPDPrescription" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PHOPDDrugs" nillable="true" type="tns:PHOPDDrugs" />
+  <xs:complexType name="OPDPrescription">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:OPDTicket">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Advice" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Bp" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ClinicalDiagnosis" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ClinicalFindings" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CollTests" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Complaints" nillable="true" type="xs:string" />
+          <xs:element xmlns:q64="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugsList" nillable="true" type="q64:ArrayOfDrugDose" />
+          <xs:element minOccurs="0" name="GynHis" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Height" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Medicine" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OtherComplaints" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PackageName" nillable="true" type="xs:string" />
+          <xs:element xmlns:q65="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="RefDeptID" nillable="true" type="q65:Department" />
+          <xs:element xmlns:q66="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="RefUnitID" nillable="true" type="q66:DepartmentUnit" />
+          <xs:element minOccurs="0" name="Refered" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Temparature" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Weight" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="comorbidIllness" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="paediatricHis" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="OPDPrescription" nillable="true" type="tns:OPDPrescription" />
+  <xs:complexType name="OPDTicket">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AmountSendToAccountDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AppointmentID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="AppointmentTime" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CntAppointed" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CntTotalPat" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CntVisited" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CntVisiting" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CopyPrinted" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CopyPrintedBY" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CorporateID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscountAuthority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscountReff" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscountType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Doctor" nillable="true" type="tns:OPDDoctor" />
+      <xs:element xmlns:q67="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q67:EntryParameter" />
+      <xs:element minOccurs="0" name="FeeCashAmount" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeCollection" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeCreditCardAmount" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeDebitCardAmount" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeRefund" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FeeTotal" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="HrAge" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NextVisitAfterDay" type="xs:int" />
+      <xs:element minOccurs="0" name="NextVisitAfterMonth" type="xs:int" />
+      <xs:element minOccurs="0" name="NextVisitAfterYear" type="xs:int" />
+      <xs:element minOccurs="0" name="NextVisitDate" nillable="true" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="NurseStationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PatSerial" nillable="true" type="xs:string" />
+      <xs:element xmlns:q68="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Patient" nillable="true" type="q68:Patient" />
+      <xs:element xmlns:q69="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="PatientPayment" nillable="true" type="q69:OPDPayment" />
+      <xs:element minOccurs="0" name="PreviousTicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PurposeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RefundedTicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketCategory" nillable="true" type="xs:string" />
+      <xs:element xmlns:q70="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="TicketDepartment" nillable="true" type="q70:Department" />
+      <xs:element minOccurs="0" name="TicketFee" type="xs:double" />
+      <xs:element minOccurs="0" name="TicketNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TicketValidity" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="VisitDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="VisitType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="acc_close_flag" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="OPDTicket" nillable="true" type="tns:OPDTicket" />
+  <xs:complexType name="OPDDoctor">
+    <xs:complexContent mixed="false">
+      <xs:extension base="tns:HrmStaff">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="AvailableDays" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AvailableDaysBeng" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Degree1" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Degree2" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Degree3" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Degree4" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Doctype" nillable="true" type="xs:string" />
+          <xs:element xmlns:q71="http://schemas.datacontract.org/2004/07/AH.PRMS.MODEL" minOccurs="0" name="Room" nillable="true" type="q71:Room" />
+          <xs:element minOccurs="0" name="Signature" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="OPDDoctor" nillable="true" type="tns:OPDDoctor" />
+  <xs:complexType name="ItemRates">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element xmlns:q72="http://schemas.datacontract.org/2004/07/AH.DRUGS.MODEL" minOccurs="0" name="DrugMaster" nillable="true" type="q72:DrugMaster" />
+      <xs:element xmlns:q73="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q73:EntryParameter" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element minOccurs="0" name="Rackrate" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Slrate" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="VAT" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ItemRates" nillable="true" type="tns:ItemRates" />
+  <xs:complexType name="ArrayOfItemRates">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemRates" nillable="true" type="tns:ItemRates" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemRates" nillable="true" type="tns:ArrayOfItemRates" />
+  <xs:complexType name="ArrayOfProductListRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ProductListRO" nillable="true" type="tns:ProductListRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfProductListRO" nillable="true" type="tns:ArrayOfProductListRO" />
+  <xs:complexType name="ProductListRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BATCHID" type="xs:int" />
+      <xs:element minOccurs="0" name="CompanyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRR_QTY" type="xs:double" />
+      <xs:element minOccurs="0" name="NAME" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PHR_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PROD_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PURCHASE_DATE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PackNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" type="xs:int" />
+      <xs:element minOccurs="0" name="Rack_Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Reorder_Qty" type="xs:int" />
+      <xs:element minOccurs="0" name="Serial_Priority" type="xs:int" />
+      <xs:element minOccurs="0" name="Sl_Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Stock_Qty" type="xs:float" />
+      <xs:element minOccurs="0" name="TOTAL_AGE" type="xs:double" />
+      <xs:element minOccurs="0" name="TOTAL_COST" type="xs:double" />
+      <xs:element minOccurs="0" name="TypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="URATE_NEW" type="xs:double" />
+      <xs:element minOccurs="0" name="UnitID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitNameBangla" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="VAT" type="xs:float" />
+      <xs:element minOccurs="0" name="WH_NAME" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ProductListRO" nillable="true" type="tns:ProductListRO" />
+  <xs:complexType name="ArrayOfPODetailsRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PODetailsRO" nillable="true" type="tns:PODetailsRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPODetailsRO" nillable="true" type="tns:ArrayOfPODetailsRO" />
+  <xs:complexType name="PODetailsRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="CompanyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CompleteFlag" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DSIG_TITLE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeliveryDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DeliveryNote" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnit" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryByName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GroupName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PODATE" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="POID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="POQty" type="xs:float" />
+      <xs:element minOccurs="0" name="POTYPE" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PRID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="RemainingQty" type="xs:float" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SalesRate" type="xs:float" />
+      <xs:element minOccurs="0" name="SupplierAddress" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierFaxNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierPhone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PODetailsRO" nillable="true" type="tns:PODetailsRO" />
+  <xs:complexType name="POTypes">
+    <xs:sequence>
+      <xs:element xmlns:q74="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q74:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NameBeng" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="POTypes" nillable="true" type="tns:POTypes" />
+  <xs:complexType name="ArrayOfPOTypes">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="POTypes" nillable="true" type="tns:POTypes" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPOTypes" nillable="true" type="tns:ArrayOfPOTypes" />
+  <xs:complexType name="ArrayOfProductLedgerRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ProductLedgerRO" nillable="true" type="tns:ProductLedgerRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfProductLedgerRO" nillable="true" type="tns:ArrayOfProductLedgerRO" />
+  <xs:complexType name="ProductLedgerRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DT" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Discount" type="xs:float" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PharmacyName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Product" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty" type="xs:float" />
+      <xs:element minOccurs="0" name="Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Transac" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ProductLedgerRO" nillable="true" type="tns:ProductLedgerRO" />
+  <xs:complexType name="DayEnd">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Date" type="xs:dateTime" />
+      <xs:element xmlns:q75="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q75:EntryParameter" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DayEnd" nillable="true" type="tns:DayEnd" />
+  <xs:complexType name="ArrayOfItemRatesRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemRatesRO" nillable="true" type="tns:ItemRatesRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemRatesRO" nillable="true" type="tns:ArrayOfItemRatesRO" />
+  <xs:complexType name="ItemRatesRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Brnd_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Comp_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Grp_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Model_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Type_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Unit_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Sl_Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+      <xs:element minOccurs="0" name="rack_rate" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ItemRatesRO" nillable="true" type="tns:ItemRatesRO" />
+  <xs:complexType name="ArrayOfItemRatesHistRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ItemRatesHistRO" nillable="true" type="tns:ItemRatesHistRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfItemRatesHistRO" nillable="true" type="tns:ArrayOfItemRatesHistRO" />
+  <xs:complexType name="ItemRatesHistRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Date" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Disc" type="xs:float" />
+      <xs:element minOccurs="0" name="DrugCompany" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugTypeName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DrugUnitName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EntryBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Brnd_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Comp_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Grp_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Model_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Type_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Prod_Unit_Id" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Sl_Rate" type="xs:float" />
+      <xs:element minOccurs="0" name="Urate" type="xs:float" />
+      <xs:element minOccurs="0" name="Vat" type="xs:float" />
+      <xs:element minOccurs="0" name="rack_rate" type="xs:float" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ItemRatesHistRO" nillable="true" type="tns:ItemRatesHistRO" />
+  <xs:complexType name="PurchaseReturn">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BatchNo" nillable="true" type="xs:string" />
+      <xs:element xmlns:q76="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q76:EntryParameter" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MaterialReceive" nillable="true" type="tns:MaterialReceive" />
+      <xs:element minOccurs="0" name="Pharmacy" nillable="true" type="tns:Pharmacy" />
+      <xs:element minOccurs="0" name="PurchaseOrder" nillable="true" type="tns:PurchaseOrder" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnCause" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ReturnDetails" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ReturnType" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Supplier" nillable="true" type="tns:Supplier" />
+      <xs:element minOccurs="0" name="Warehouse" nillable="true" type="tns:PhWarehouse" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PurchaseReturn" nillable="true" type="tns:PurchaseReturn" />
+  <xs:complexType name="ArrayOfAccmsCostCategoryTreeview">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="AccmsCostCategoryTreeview" nillable="true" type="tns:AccmsCostCategoryTreeview" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAccmsCostCategoryTreeview" nillable="true" type="tns:ArrayOfAccmsCostCategoryTreeview" />
+  <xs:complexType name="WriteOff">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="ApprovedRemarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ComID" nillable="true" type="xs:string" />
+      <xs:element xmlns:q77="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q77:EntryParameter" />
+      <xs:element minOccurs="0" name="From" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="FromDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="Hcn" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LocID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MRNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="McID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RequestBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Tkt_Type" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ToDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="TransNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WriteOffString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WriteoffAmount" type="xs:double" />
+      <xs:element minOccurs="0" name="WriteoffApprovedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WriteoffID" type="xs:double" />
+      <xs:element minOccurs="0" name="WriteoffReason" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WriteoffType" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="WriteOff" nillable="true" type="tns:WriteOff" />
+  <xs:complexType name="ArrayOfDispendingTimeRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DispendingTimeRO" nillable="true" type="tns:DispendingTimeRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDispendingTimeRO" nillable="true" type="tns:ArrayOfDispendingTimeRO" />
+  <xs:complexType name="DispendingTimeRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BillDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DeleveryDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DelevryToBillDate" nillable="true" type="xs:string" />
+      <xs:element xmlns:q78="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q78:EntryParameter" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IssueId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ORS" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrepareDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PrepareToBillDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PriscriptNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DispendingTimeRO" nillable="true" type="tns:DispendingTimeRO" />
+  <xs:complexType name="ArrayOfDischargeIntimation">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DischargeIntimation" nillable="true" type="tns:DischargeIntimation" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDischargeIntimation" nillable="true" type="tns:ArrayOfDischargeIntimation" />
+  <xs:complexType name="DischargeIntimation">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DisClearanceID" type="xs:int" />
+      <xs:element minOccurs="0" name="EntryBys" nillable="true" type="xs:string" />
+      <xs:element xmlns:q79="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q79:EntryParameter" />
+      <xs:element minOccurs="0" name="HCN" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IntimationCancelFlag" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IntimationCancelNote" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IntimationNote" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IntimationSL" type="xs:int" />
+      <xs:element minOccurs="0" name="RegistrationNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DischargeIntimation" nillable="true" type="tns:DischargeIntimation" />
+</xs:schema>

@@ -1,0 +1,954 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:tns="http://tempuri.org/" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:xsd="http://www.w3.org/2001/XMLSchema" name="ATMSWS" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/AH.ATMS.MODEL" />
+      <xsd:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+      <xsd:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/AH.INVMS.MODEL" />
+      <xsd:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd5" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="IATMSWS_SaveServiceProviderInfor_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveServiceProviderInfor" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveServiceProviderInfor_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveServiceProviderInforResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateServiceProviderInfor_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateServiceProviderInfor" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateServiceProviderInfor_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateServiceProviderInforResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetDetailsInformation_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailsInformation" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetDetailsInformation_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDetailsInformationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetPhysicalStoreLoc_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetPhysicalStoreLoc" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetPhysicalStoreLoc_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetPhysicalStoreLocResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetStoreType_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreType" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetStoreType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStoreTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetBuildingDict_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetBuildingDict" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetBuildingDict_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetBuildingDictResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetNumbers_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetNumbers" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetNumbers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetNumbersResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SavePhysicalStore_InputMessage">
+    <wsdl:part name="parameters" element="tns:SavePhysicalStore" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SavePhysicalStore_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SavePhysicalStoreResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_ModifyPhysicalStoreLoc_InputMessage">
+    <wsdl:part name="parameters" element="tns:ModifyPhysicalStoreLoc" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_ModifyPhysicalStoreLoc_OutputMessage">
+    <wsdl:part name="parameters" element="tns:ModifyPhysicalStoreLocResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_LoadAssetStoreType_InputMessage">
+    <wsdl:part name="parameters" element="tns:LoadAssetStoreType" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_LoadAssetStoreType_OutputMessage">
+    <wsdl:part name="parameters" element="tns:LoadAssetStoreTypeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetMaterialReceive_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMaterialReceive" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetMaterialReceive_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMaterialReceiveResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetServiceCompany_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetServiceCompany" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetServiceCompany_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetServiceCompanyResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetDepartments_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetDepartments" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetDepartments_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetDepartmentsResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetEmpMaster_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEmpMaster" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetEmpMaster_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEmpMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveTagMaster_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveTagMaster" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveTagMaster_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveTagMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_VerifyTAGID_InputMessage">
+    <wsdl:part name="parameters" element="tns:VerifyTAGID" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_VerifyTAGID_OutputMessage">
+    <wsdl:part name="parameters" element="tns:VerifyTAGIDResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetTagSearch_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTagSearch" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetTagSearch_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTagSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveRegistration_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveRegistration" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveRegistration_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveRegistrationResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetRegSearch_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetRegSearch" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetRegSearch_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetRegSearchResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveDiscard_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveDiscard" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveDiscard_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveDiscardResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveGroupAssign_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveGroupAssign" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveGroupAssign_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveGroupAssignResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetMajorGroup_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetMajorGroup" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetMajorGroup_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetMajorGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAssignGroupToDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssignGroupToDept" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAssignGroupToDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssignGroupToDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateAssignGroup_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateAssignGroup" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateAssignGroup_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateAssignGroupResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAccmsCostcategoryTree_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcategoryTree" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAccmsCostcategoryTree_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcategoryTreeResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAccmsCostcenterTreeview_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcenterTreeview" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAccmsCostcenterTreeview_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAccmsCostcenterTreeviewResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetEquipmentListRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEquipmentListRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetEquipmentListRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEquipmentListRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateByCalcDepreciationReg_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateByCalcDepreciationReg" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateByCalcDepreciationReg_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateByCalcDepreciationRegResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAssetAdditionEquipmentListRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssetAdditionEquipmentListRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAssetAdditionEquipmentListRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssetAdditionEquipmentListRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetYearMnthWiseDeprRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetYearMnthWiseDeprRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetYearMnthWiseDeprRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetYearMnthWiseDeprRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetDepreciationRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetDepreciationRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetDepreciationRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetDepreciationRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetDepreciationSumryRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetDepreciationSumryRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetDepreciationSumryRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetDepreciationSumryRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetRevalDepreciationRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetRevalDepreciationRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetRevalDepreciationRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetRevalDepreciationRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetRevalDepreciationSumryRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetRevalDepreciationSumryRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETFixedAssetRevalDepreciationSumryRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETFixedAssetRevalDepreciationSumryRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetEquipmentLabelRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetEquipmentLabelRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetEquipmentLabelRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetEquipmentLabelRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETAcumulatedOpening_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETAcumulatedOpening" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETAcumulatedOpening_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETAcumulatedOpeningResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateRegRevalueDepr_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateRegRevalueDepr" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UpdateRegRevalueDepr_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateRegRevalueDeprResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetCustDeptName_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustDeptName" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetCustDeptName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustDeptNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetCustDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustDept" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetCustDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetCustDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETDiscardEqupmentRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETDiscardEqupmentRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETDiscardEqupmentRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETDiscardEqupmentRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETSalesEqupmentRpt_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETSalesEqupmentRpt" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETSalesEqupmentRpt_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETSalesEqupmentRptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveAssetDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveAssetDept" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveAssetDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveAssetDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAssetDept_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssetDept" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetAssetDept_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAssetDeptResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetGroupByMajorGrp_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetGroupByMajorGrp" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GetGroupByMajorGrp_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetGroupByMajorGrpResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETAssetTag_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETAssetTag" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETAssetTag_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETAssetTagResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UPDATETagMaster_InputMessage">
+    <wsdl:part name="parameters" element="tns:UPDATETagMaster" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UPDATETagMaster_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UPDATETagMasterResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveDeprRate_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveDeprRate" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_SaveDeprRate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveDeprRateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETDeprRate_InputMessage">
+    <wsdl:part name="parameters" element="tns:GETDeprRate" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_GETDeprRate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GETDeprRateResponse" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UPDATEDeprRate_InputMessage">
+    <wsdl:part name="parameters" element="tns:UPDATEDeprRate" />
+  </wsdl:message>
+  <wsdl:message name="IATMSWS_UPDATEDeprRate_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UPDATEDeprRateResponse" />
+  </wsdl:message>
+  <wsdl:portType name="IATMSWS">
+    <wsdl:operation name="SaveServiceProviderInfor">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveServiceProviderInfor" message="tns:IATMSWS_SaveServiceProviderInfor_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveServiceProviderInforResponse" message="tns:IATMSWS_SaveServiceProviderInfor_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateServiceProviderInfor">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/UpdateServiceProviderInfor" message="tns:IATMSWS_UpdateServiceProviderInfor_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/UpdateServiceProviderInforResponse" message="tns:IATMSWS_UpdateServiceProviderInfor_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailsInformation">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetDetailsInformation" message="tns:IATMSWS_GetDetailsInformation_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetDetailsInformationResponse" message="tns:IATMSWS_GetDetailsInformation_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetPhysicalStoreLoc">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetPhysicalStoreLoc" message="tns:IATMSWS_GetPhysicalStoreLoc_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetPhysicalStoreLocResponse" message="tns:IATMSWS_GetPhysicalStoreLoc_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetStoreType" message="tns:IATMSWS_GetStoreType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetStoreTypeResponse" message="tns:IATMSWS_GetStoreType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetBuildingDict">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetBuildingDict" message="tns:IATMSWS_GetBuildingDict_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetBuildingDictResponse" message="tns:IATMSWS_GetBuildingDict_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetNumbers">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetNumbers" message="tns:IATMSWS_GetNumbers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetNumbersResponse" message="tns:IATMSWS_GetNumbers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SavePhysicalStore">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SavePhysicalStore" message="tns:IATMSWS_SavePhysicalStore_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SavePhysicalStoreResponse" message="tns:IATMSWS_SavePhysicalStore_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="ModifyPhysicalStoreLoc">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/ModifyPhysicalStoreLoc" message="tns:IATMSWS_ModifyPhysicalStoreLoc_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/ModifyPhysicalStoreLocResponse" message="tns:IATMSWS_ModifyPhysicalStoreLoc_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="LoadAssetStoreType">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/LoadAssetStoreType" message="tns:IATMSWS_LoadAssetStoreType_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/LoadAssetStoreTypeResponse" message="tns:IATMSWS_LoadAssetStoreType_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMaterialReceive">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetMaterialReceive" message="tns:IATMSWS_GetMaterialReceive_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetMaterialReceiveResponse" message="tns:IATMSWS_GetMaterialReceive_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetServiceCompany">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetServiceCompany" message="tns:IATMSWS_GetServiceCompany_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetServiceCompanyResponse" message="tns:IATMSWS_GetServiceCompany_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetDepartments">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetDepartments" message="tns:IATMSWS_GetDepartments_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetDepartmentsResponse" message="tns:IATMSWS_GetDepartments_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEmpMaster">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetEmpMaster" message="tns:IATMSWS_GetEmpMaster_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetEmpMasterResponse" message="tns:IATMSWS_GetEmpMaster_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveTagMaster">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveTagMaster" message="tns:IATMSWS_SaveTagMaster_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveTagMasterResponse" message="tns:IATMSWS_SaveTagMaster_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="VerifyTAGID">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/VerifyTAGID" message="tns:IATMSWS_VerifyTAGID_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/VerifyTAGIDResponse" message="tns:IATMSWS_VerifyTAGID_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTagSearch">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetTagSearch" message="tns:IATMSWS_GetTagSearch_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetTagSearchResponse" message="tns:IATMSWS_GetTagSearch_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveRegistration">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveRegistration" message="tns:IATMSWS_SaveRegistration_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveRegistrationResponse" message="tns:IATMSWS_SaveRegistration_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetRegSearch">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetRegSearch" message="tns:IATMSWS_GetRegSearch_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetRegSearchResponse" message="tns:IATMSWS_GetRegSearch_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveDiscard">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveDiscard" message="tns:IATMSWS_SaveDiscard_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveDiscardResponse" message="tns:IATMSWS_SaveDiscard_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveGroupAssign">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveGroupAssign" message="tns:IATMSWS_SaveGroupAssign_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveGroupAssignResponse" message="tns:IATMSWS_SaveGroupAssign_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetMajorGroup">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetMajorGroup" message="tns:IATMSWS_GetMajorGroup_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetMajorGroupResponse" message="tns:IATMSWS_GetMajorGroup_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAssignGroupToDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetAssignGroupToDept" message="tns:IATMSWS_GetAssignGroupToDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetAssignGroupToDeptResponse" message="tns:IATMSWS_GetAssignGroupToDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateAssignGroup">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/UpdateAssignGroup" message="tns:IATMSWS_UpdateAssignGroup_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/UpdateAssignGroupResponse" message="tns:IATMSWS_UpdateAssignGroup_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcategoryTree">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetAccmsCostcategoryTree" message="tns:IATMSWS_GetAccmsCostcategoryTree_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetAccmsCostcategoryTreeResponse" message="tns:IATMSWS_GetAccmsCostcategoryTree_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcenterTreeview">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetAccmsCostcenterTreeview" message="tns:IATMSWS_GetAccmsCostcenterTreeview_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetAccmsCostcenterTreeviewResponse" message="tns:IATMSWS_GetAccmsCostcenterTreeview_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEquipmentListRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetEquipmentListRpt" message="tns:IATMSWS_GetEquipmentListRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetEquipmentListRptResponse" message="tns:IATMSWS_GetEquipmentListRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateByCalcDepreciationReg">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/UpdateByCalcDepreciationReg" message="tns:IATMSWS_UpdateByCalcDepreciationReg_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/UpdateByCalcDepreciationRegResponse" message="tns:IATMSWS_UpdateByCalcDepreciationReg_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAssetAdditionEquipmentListRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetAssetAdditionEquipmentListRpt" message="tns:IATMSWS_GetAssetAdditionEquipmentListRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetAssetAdditionEquipmentListRptResponse" message="tns:IATMSWS_GetAssetAdditionEquipmentListRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetYearMnthWiseDeprRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetYearMnthWiseDeprRpt" message="tns:IATMSWS_GetYearMnthWiseDeprRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetYearMnthWiseDeprRptResponse" message="tns:IATMSWS_GetYearMnthWiseDeprRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetDepreciationRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetDepreciationRpt" message="tns:IATMSWS_GETFixedAssetDepreciationRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetDepreciationRptResponse" message="tns:IATMSWS_GETFixedAssetDepreciationRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetDepreciationSumryRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetDepreciationSumryRpt" message="tns:IATMSWS_GETFixedAssetDepreciationSumryRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetDepreciationSumryRptResponse" message="tns:IATMSWS_GETFixedAssetDepreciationSumryRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetRevalDepreciationRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetRevalDepreciationRpt" message="tns:IATMSWS_GETFixedAssetRevalDepreciationRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetRevalDepreciationRptResponse" message="tns:IATMSWS_GETFixedAssetRevalDepreciationRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetRevalDepreciationSumryRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetRevalDepreciationSumryRpt" message="tns:IATMSWS_GETFixedAssetRevalDepreciationSumryRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETFixedAssetRevalDepreciationSumryRptResponse" message="tns:IATMSWS_GETFixedAssetRevalDepreciationSumryRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetEquipmentLabelRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetEquipmentLabelRpt" message="tns:IATMSWS_GetEquipmentLabelRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetEquipmentLabelRptResponse" message="tns:IATMSWS_GetEquipmentLabelRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETAcumulatedOpening">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETAcumulatedOpening" message="tns:IATMSWS_GETAcumulatedOpening_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETAcumulatedOpeningResponse" message="tns:IATMSWS_GETAcumulatedOpening_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRegRevalueDepr">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/UpdateRegRevalueDepr" message="tns:IATMSWS_UpdateRegRevalueDepr_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/UpdateRegRevalueDeprResponse" message="tns:IATMSWS_UpdateRegRevalueDepr_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustDeptName">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetCustDeptName" message="tns:IATMSWS_GetCustDeptName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetCustDeptNameResponse" message="tns:IATMSWS_GetCustDeptName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetCustDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetCustDept" message="tns:IATMSWS_GetCustDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetCustDeptResponse" message="tns:IATMSWS_GetCustDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETDiscardEqupmentRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETDiscardEqupmentRpt" message="tns:IATMSWS_GETDiscardEqupmentRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETDiscardEqupmentRptResponse" message="tns:IATMSWS_GETDiscardEqupmentRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETSalesEqupmentRpt">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETSalesEqupmentRpt" message="tns:IATMSWS_GETSalesEqupmentRpt_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETSalesEqupmentRptResponse" message="tns:IATMSWS_GETSalesEqupmentRpt_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveAssetDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveAssetDept" message="tns:IATMSWS_SaveAssetDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveAssetDeptResponse" message="tns:IATMSWS_SaveAssetDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAssetDept">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetAssetDept" message="tns:IATMSWS_GetAssetDept_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetAssetDeptResponse" message="tns:IATMSWS_GetAssetDept_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByMajorGrp">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GetGroupByMajorGrp" message="tns:IATMSWS_GetGroupByMajorGrp_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GetGroupByMajorGrpResponse" message="tns:IATMSWS_GetGroupByMajorGrp_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETAssetTag">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETAssetTag" message="tns:IATMSWS_GETAssetTag_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETAssetTagResponse" message="tns:IATMSWS_GETAssetTag_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UPDATETagMaster">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/UPDATETagMaster" message="tns:IATMSWS_UPDATETagMaster_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/UPDATETagMasterResponse" message="tns:IATMSWS_UPDATETagMaster_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="SaveDeprRate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/SaveDeprRate" message="tns:IATMSWS_SaveDeprRate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/SaveDeprRateResponse" message="tns:IATMSWS_SaveDeprRate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GETDeprRate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/GETDeprRate" message="tns:IATMSWS_GETDeprRate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/GETDeprRateResponse" message="tns:IATMSWS_GETDeprRate_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UPDATEDeprRate">
+      <wsdl:input wsaw:Action="http://tempuri.org/IATMSWS/UPDATEDeprRate" message="tns:IATMSWS_UPDATEDeprRate_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/IATMSWS/UPDATEDeprRateResponse" message="tns:IATMSWS_UPDATEDeprRate_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_IATMSWS" type="tns:IATMSWS">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="SaveServiceProviderInfor">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveServiceProviderInfor" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateServiceProviderInfor">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/UpdateServiceProviderInfor" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDetailsInformation">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetDetailsInformation" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetPhysicalStoreLoc">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetPhysicalStoreLoc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStoreType">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetStoreType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetBuildingDict">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetBuildingDict" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetNumbers">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetNumbers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SavePhysicalStore">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SavePhysicalStore" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ModifyPhysicalStoreLoc">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/ModifyPhysicalStoreLoc" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="LoadAssetStoreType">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/LoadAssetStoreType" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMaterialReceive">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetMaterialReceive" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetServiceCompany">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetServiceCompany" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetDepartments">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetDepartments" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEmpMaster">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetEmpMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveTagMaster">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveTagMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="VerifyTAGID">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/VerifyTAGID" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTagSearch">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetTagSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveRegistration">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveRegistration" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetRegSearch">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetRegSearch" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveDiscard">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveDiscard" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveGroupAssign">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveGroupAssign" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetMajorGroup">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetMajorGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAssignGroupToDept">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetAssignGroupToDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateAssignGroup">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/UpdateAssignGroup" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcategoryTree">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetAccmsCostcategoryTree" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAccmsCostcenterTreeview">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetAccmsCostcenterTreeview" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEquipmentListRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetEquipmentListRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateByCalcDepreciationReg">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/UpdateByCalcDepreciationReg" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAssetAdditionEquipmentListRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetAssetAdditionEquipmentListRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetYearMnthWiseDeprRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetYearMnthWiseDeprRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetDepreciationRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETFixedAssetDepreciationRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetDepreciationSumryRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETFixedAssetDepreciationSumryRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetRevalDepreciationRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETFixedAssetRevalDepreciationRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETFixedAssetRevalDepreciationSumryRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETFixedAssetRevalDepreciationSumryRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetEquipmentLabelRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetEquipmentLabelRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETAcumulatedOpening">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETAcumulatedOpening" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateRegRevalueDepr">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/UpdateRegRevalueDepr" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustDeptName">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetCustDeptName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetCustDept">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetCustDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETDiscardEqupmentRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETDiscardEqupmentRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETSalesEqupmentRpt">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETSalesEqupmentRpt" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveAssetDept">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveAssetDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAssetDept">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetAssetDept" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetGroupByMajorGrp">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GetGroupByMajorGrp" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETAssetTag">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETAssetTag" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UPDATETagMaster">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/UPDATETagMaster" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="SaveDeprRate">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/SaveDeprRate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GETDeprRate">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/GETDeprRate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UPDATEDeprRate">
+      <soap:operation soapAction="http://tempuri.org/IATMSWS/UPDATEDeprRate" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="ATMSWS">
+    <wsdl:port name="BasicHttpBinding_IATMSWS" binding="tns:BasicHttpBinding_IATMSWS">
+      <soap:address location="http://192.168.54.60:60/ATMSSR/Service.svc" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

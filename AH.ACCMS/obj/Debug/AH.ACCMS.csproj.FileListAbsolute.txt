@@ -1,0 +1,143 @@
+E:\AHERP\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+E:\AHERP\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+E:\AHERP\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+E:\AHERP\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+E:\AHERP\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+E:\AHERP\AH.ACCMS\bin\Debug\AH.Shared.dll
+E:\AHERP\AH.ACCMS\bin\Debug\DUtility.dll
+E:\AHERP\AH.ACCMS\bin\Debug\DUtility.pdb
+E:\AHERP\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP\AH.ACCMS\bin\Debug\AH.Shared.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\AH.Shared.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\DUtility.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\bin\Debug\DUtility.pdb
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+C:\Users\atiq.CITYGROUPBD.000\Desktop\AHERP 24.02.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.Shared.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\DUtility.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\DUtility.pdb
+E:\AHERP 27.02.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+E:\AHERP 27.02.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.HR.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.PRMS.dll
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.HR.pdb
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.PRMS.pdb
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+E:\AHERP 27.02.14 New\AH.ACCMS\bin\Debug\AH.Shared.pdb
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.ACMS.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.HR.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.Shared.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\DUtility.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.PRMS.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.ORGMS.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.HR.pdb
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.PRMS.pdb
+E:\AHERP 06.03.14 New\AH.ACCMS\bin\Debug\AH.ORGMS.pdb
+E:\AHERP 06.03.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+E:\AHERP 06.03.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+E:\AHERP 06.03.14 New\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AH.Shared.dll
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\DUtility.dll
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+G:\Hospital Accounts\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+G:\Hospital Accounts\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+G:\Hospital Accounts\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.Shared.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\DUtility.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+F:\OLDHospital Accounts\AH.ACCMS\bin\Debug\AH.Common.Model.pdb
+F:\OLDHospital Accounts\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+F:\OLDHospital Accounts\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+F:\OLDHospital Accounts\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.Shared.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\DUtility.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\bin\Debug\AH.Shared.pdb
+D:\AAH BackOffice_24_11_16\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+D:\AAH BackOffice_24_11_16\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+D:\AAH BackOffice_24_11_16\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AH.Shared.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\DUtility.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+D:\AAH BackOffice_18_05_17\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+D:\AAH BackOffice_18_05_17\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.Shared.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\DUtility.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\Oracle.DataAccess.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\Newtonsoft.Json.dll
+E:\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.Shared.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\DUtility.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\Newtonsoft.Json.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.csprojResolveAssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.ACCMS.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.Common.Model.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.OracleManager.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AH.Shared.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\DUtility.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\Newtonsoft.Json.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\bin\Debug\AtiqsControlLibrary.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.csproj.CoreCompileInputs.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.csproj.Up2Date
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.ACCMS\obj\Debug\AH.ACCMS.pdb

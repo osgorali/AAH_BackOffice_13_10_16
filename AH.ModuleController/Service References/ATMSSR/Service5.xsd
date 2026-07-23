@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:ser="http://schemas.microsoft.com/2003/10/Serialization/" xmlns:tns="http://schemas.datacontract.org/2004/07/AH.ATMS.MODEL" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/AH.ATMS.MODEL" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd4" namespace="http://schemas.datacontract.org/2004/07/AH.INVMS.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:60/ATMSSR/Service.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:complexType name="ServiceProvider">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Acccode" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Active" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Address" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Email" nillable="true" type="xs:string" />
+      <xs:element xmlns:q1="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q1:EntryParameter" />
+      <xs:element minOccurs="0" name="Fax" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SerialNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ServiceProviderName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Status" type="xs:int" />
+      <xs:element minOccurs="0" name="Web" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="expectedReturnDate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="itemId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="itemName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="returndate" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="servicedate" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ServiceProvider" nillable="true" type="tns:ServiceProvider" />
+  <xs:complexType name="ArrayOfServiceProvider">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="ServiceProvider" nillable="true" type="tns:ServiceProvider" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfServiceProvider" nillable="true" type="tns:ArrayOfServiceProvider" />
+  <xs:complexType name="ArrayOfPhysicalStoreLocation">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="PhysicalStoreLocation" nillable="true" type="tns:PhysicalStoreLocation" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfPhysicalStoreLocation" nillable="true" type="tns:ArrayOfPhysicalStoreLocation" />
+  <xs:complexType name="PhysicalStoreLocation">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="Block" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BuildingID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BuildingTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ContactPerson" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepartmentId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepartmentName" nillable="true" type="xs:string" />
+      <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q2:EntryParameter" />
+      <xs:element minOccurs="0" name="Floors" type="xs:float" />
+      <xs:element minOccurs="0" name="ID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Name" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Phone" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Priority" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element xmlns:q3="http://schemas.datacontract.org/2004/07/AH.INVMS.MODEL" minOccurs="0" name="StoreType" nillable="true" type="q3:StoreTypeSCM" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PhysicalStoreLocation" nillable="true" type="tns:PhysicalStoreLocation" />
+  <xs:complexType name="ArrayOfAssetItemList">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="AssetItemList" nillable="true" type="tns:AssetItemList" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAssetItemList" nillable="true" type="tns:ArrayOfAssetItemList" />
+  <xs:complexType name="AssetItemList">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q4="http://schemas.datacontract.org/2004/07/AH.INVMS.MODEL" base="q4:MaterialReceive">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="CustDept" nillable="true" type="xs:string" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="AssetItemList" nillable="true" type="tns:AssetItemList" />
+  <xs:complexType name="TagMaster">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AquisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="AssignNO" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CustDeptId" nillable="true" type="xs:string" />
+      <xs:element xmlns:q5="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="Department" nillable="true" type="q5:Department" />
+      <xs:element xmlns:q6="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q6:EntryParameter" />
+      <xs:element minOccurs="0" name="InstallationCharge" type="xs:double" />
+      <xs:element minOccurs="0" name="InstallationDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MaintainanceUnderID" nillable="true" type="xs:string" />
+      <xs:element xmlns:q7="http://schemas.datacontract.org/2004/07/AH.INVMS.MODEL" minOccurs="0" name="MaterialReceive" nillable="true" type="q7:MaterialReceive" />
+      <xs:element minOccurs="0" name="ModelNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PhysicalStoreLocation" nillable="true" type="tns:PhysicalStoreLocation" />
+      <xs:element minOccurs="0" name="ResponsiblePersonID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SerailNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ServiceProvider" nillable="true" type="tns:ServiceProvider" />
+      <xs:element minOccurs="0" name="TagID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Warranty" type="xs:dateTime" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TagMaster" nillable="true" type="tns:TagMaster" />
+  <xs:complexType name="ArrayOfTagMaster">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TagMaster" nillable="true" type="tns:TagMaster" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTagMaster" nillable="true" type="tns:ArrayOfTagMaster" />
+  <xs:complexType name="DepreciationReg">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AccumulateDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="AccumulateDeprTax" type="xs:double" />
+      <xs:element minOccurs="0" name="AcquisitionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="AcquisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="CostId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostTypeId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CurrentDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="CustodianDept" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepreciationDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DepreciationMonth" type="xs:int" />
+      <xs:element minOccurs="0" name="DepreciationYear" type="xs:int" />
+      <xs:element minOccurs="0" name="EncodedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EncodedDate" type="xs:dateTime" />
+      <xs:element xmlns:q8="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q8:EntryParameter" />
+      <xs:element minOccurs="0" name="IsDiscard" type="ser:char" />
+      <xs:element minOccurs="0" name="LastChangedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LastChangedDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MonthlyDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="MonthlyDeprTax" type="xs:double" />
+      <xs:element minOccurs="0" name="NetItemValue" type="xs:double" />
+      <xs:element minOccurs="0" name="RegId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RevalAccumulateDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAccumulateDeprTax" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAcquisitionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAcquisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="SalvageValue" type="xs:int" />
+      <xs:element minOccurs="0" name="TagMaster" nillable="true" type="tns:TagMaster" />
+      <xs:element minOccurs="0" name="UsefulLife" type="xs:int" />
+      <xs:element minOccurs="0" name="deptriciationMonthCount" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DepreciationReg" nillable="true" type="tns:DepreciationReg" />
+  <xs:complexType name="ArrayOfDepreciationReg">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DepreciationReg" nillable="true" type="tns:DepreciationReg" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDepreciationReg" nillable="true" type="tns:ArrayOfDepreciationReg" />
+  <xs:complexType name="Discard">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DepreciationReg" nillable="true" type="tns:DepreciationReg" />
+      <xs:element minOccurs="0" name="DiscardDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DiscardId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DiscardType" type="ser:char" />
+      <xs:element xmlns:q9="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q9:EntryParameter" />
+      <xs:element minOccurs="0" name="IsDiscard" type="ser:char" />
+      <xs:element minOccurs="0" name="SalesTo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SerialNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="Discard" nillable="true" type="tns:Discard" />
+  <xs:complexType name="ArrayOfTagMasterRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="TagMasterRO" nillable="true" type="tns:TagMasterRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfTagMasterRO" nillable="true" type="tns:ArrayOfTagMasterRO" />
+  <xs:complexType name="TagMasterRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AquisitionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="AquisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="BioMedDescrip" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Department" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GRNNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="InstallationDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="ItemName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MajorGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MinorGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ModelNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PODate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="POID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PhyLocName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="PreparedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Rate" type="xs:double" />
+      <xs:element minOccurs="0" name="SerailNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SupplierName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TagNo" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="TagMasterRO" nillable="true" type="tns:TagMasterRO" />
+  <xs:complexType name="ArrayOfDepreciationRegRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DepreciationRegRO" nillable="true" type="tns:DepreciationRegRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDepreciationRegRO" nillable="true" type="tns:ArrayOfDepreciationRegRO" />
+  <xs:complexType name="DepreciationRegRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AccumulateDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="AccumulateDeprTax" type="xs:double" />
+      <xs:element minOccurs="0" name="AcquisitionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="AcquisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="CostId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CostTypeId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="CurrentDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="CustodianDept" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="DepreciationDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="DepreciationMonthYear" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EncodedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="EncodedDate" type="xs:dateTime" />
+      <xs:element xmlns:q10="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q10:EntryParameter" />
+      <xs:element minOccurs="0" name="IsDiscard" type="ser:char" />
+      <xs:element minOccurs="0" name="LastChangedBy" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="LastChangedDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="MonthlyDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="MonthlyDeprTax" type="xs:double" />
+      <xs:element minOccurs="0" name="NetItemValue" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAccumulateDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAccumulateDeprTax" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAcquisitionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="RevalAcquisitionDate" type="xs:dateTime" />
+      <xs:element minOccurs="0" name="SalvageValue" type="xs:int" />
+      <xs:element minOccurs="0" name="UsefulLife" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DepreciationRegRO" nillable="true" type="tns:DepreciationRegRO" />
+  <xs:complexType name="ArrayOfAssetItemDepreciationRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="AssetItemDepreciationRO" nillable="true" type="tns:AssetItemDepreciationRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfAssetItemDepreciationRO" nillable="true" type="tns:ArrayOfAssetItemDepreciationRO" />
+  <xs:complexType name="AssetItemDepreciationRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AdditionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="ChargedDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="ClosingCost" type="xs:double" />
+      <xs:element minOccurs="0" name="ClosingDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="DiscardCost" type="xs:double" />
+      <xs:element minOccurs="0" name="DisposedDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="MajorGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="OpeningCost" type="xs:double" />
+      <xs:element minOccurs="0" name="OpeningDepr" type="xs:double" />
+      <xs:element minOccurs="0" name="ProductName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TagNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WrittenDownValue" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="AssetItemDepreciationRO" nillable="true" type="tns:AssetItemDepreciationRO" />
+  <xs:complexType name="ArrayOfDiscardRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DiscardRO" nillable="true" type="tns:DiscardRO" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDiscardRO" nillable="true" type="tns:ArrayOfDiscardRO" />
+  <xs:complexType name="DiscardRO">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="AcquisitionCost" type="xs:double" />
+      <xs:element minOccurs="0" name="Department" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="GRNNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="ItemName" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MajorGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="MinorGroup" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SerialNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="TagNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="WrittenDownValue" type="xs:double" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DiscardRO" nillable="true" type="tns:DiscardRO" />
+  <xs:complexType name="DerprRateSetup">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="DeprPrcnt" type="xs:double" />
+      <xs:element minOccurs="0" name="DeprPrcntID" type="xs:int" />
+      <xs:element minOccurs="0" name="DeprTaxPrcnt" type="xs:double" />
+      <xs:element xmlns:q11="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" minOccurs="0" name="EntryParameter" nillable="true" type="q11:EntryParameter" />
+      <xs:element minOccurs="0" name="SalvageValue" type="xs:double" />
+      <xs:element minOccurs="0" name="StorTypeId" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="StoreTypeTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="UsefulLife" type="xs:int" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="DerprRateSetup" nillable="true" type="tns:DerprRateSetup" />
+  <xs:complexType name="ArrayOfDerprRateSetup">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="DerprRateSetup" nillable="true" type="tns:DerprRateSetup" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfDerprRateSetup" nillable="true" type="tns:ArrayOfDerprRateSetup" />
+</xs:schema>

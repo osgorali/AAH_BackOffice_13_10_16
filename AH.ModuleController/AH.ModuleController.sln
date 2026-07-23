@@ -1,0 +1,147 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AH.ModuleController", "AH.ModuleController.csproj", "{BB80430A-0096-4CA9-B2F2-372479F13395}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AH.ACCMS", "..\AH.ACCMS\AH.ACCMS.csproj", "{9EA0B002-B6E1-481F-AC93-8991D07988EC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AH.PRMS", "..\AH.PRMS\AH.PRMS.csproj", "{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}"
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "ACCMSSR", "http://192.168.54.60:100/ACCMSSR", "{F27D4AA6-F563-44BA-9582-9C21A967BC74}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		ProjectReferences = "{9ea0b002-b6e1-481f-ac93-8991d07988ec}|AH.ACCMS.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/ACCMSSR"
+		Debug.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.ACCMS\ACCMS\ACCMSSR\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\ACCMSSR\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/ACCMSSR"
+		Release.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.ACCMS\ACCMS\ACCMSSR\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\ACCMSSR\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "C:\inetpub\WWW.ACCMS\ACCMS\ACCMSSR\"
+	EndProjectSection
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		ProjectReferences = "{9ea0b002-b6e1-481f-ac93-8991d07988ec}|AH.ACCMS.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/ACCMSSR"
+		Debug.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.ACCMS\ACCMS\ACCMSSR\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\ACCMSSR\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/ACCMSSR"
+		Release.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.ACCMS\ACCMS\ACCMSSR\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\ACCMSSR\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "C:\inetpub\WWW.ACCMS\ACCMS\ACCMSSR\"
+	EndProjectSection
+EndProject
+Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "UNISR", "http://192.168.54.60:188/UNISR", "{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}"
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		ProjectReferences = "{29ab6340-4fbb-4c32-aecc-ca1ed3694f7f}|AH.UNI.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/UNISR"
+		Debug.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.UNIS\UNIS\UNISR\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\UNISR\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/UNISR"
+		Release.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.UNIS\UNIS\UNISR\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\UNISR\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "C:\inetpub\WWW.UNIS\UNIS\UNISR\"
+	EndProjectSection
+	ProjectSection(WebsiteProperties) = preProject
+		UseIISExpress = "false"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		ProjectReferences = "{29ab6340-4fbb-4c32-aecc-ca1ed3694f7f}|AH.UNI.dll;"
+		Debug.AspNetCompiler.VirtualPath = "/UNISR"
+		Debug.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.UNIS\UNIS\UNISR\"
+		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\UNISR\"
+		Debug.AspNetCompiler.Updateable = "true"
+		Debug.AspNetCompiler.ForceOverwrite = "true"
+		Debug.AspNetCompiler.FixedNames = "false"
+		Debug.AspNetCompiler.Debug = "True"
+		Release.AspNetCompiler.VirtualPath = "/UNISR"
+		Release.AspNetCompiler.PhysicalPath = "C:\inetpub\WWW.UNIS\UNIS\UNISR\"
+		Release.AspNetCompiler.TargetPath = "PrecompiledWeb\UNISR\"
+		Release.AspNetCompiler.Updateable = "true"
+		Release.AspNetCompiler.ForceOverwrite = "true"
+		Release.AspNetCompiler.FixedNames = "false"
+		Release.AspNetCompiler.Debug = "False"
+		SlnRelativePath = "C:\inetpub\WWW.UNIS\UNIS\UNISR\"
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Debug|x86.ActiveCfg = Debug|x86
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Debug|x86.Build.0 = Debug|x86
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Release|x86.ActiveCfg = Release|x86
+		{BB80430A-0096-4CA9-B2F2-372479F13395}.Release|x86.Build.0 = Release|x86
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Debug|x86.ActiveCfg = Debug|x86
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Debug|x86.Build.0 = Debug|x86
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Release|x86.ActiveCfg = Release|x86
+		{9EA0B002-B6E1-481F-AC93-8991D07988EC}.Release|x86.Build.0 = Release|x86
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Debug|x86.ActiveCfg = Debug|x86
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Debug|x86.Build.0 = Debug|x86
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Release|x86.ActiveCfg = Release|x86
+		{DBC099CF-D6FB-4CA5-AEB3-AAD85D46833A}.Release|x86.Build.0 = Release|x86
+		{F27D4AA6-F563-44BA-9582-9C21A967BC74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F27D4AA6-F563-44BA-9582-9C21A967BC74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F27D4AA6-F563-44BA-9582-9C21A967BC74}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{F27D4AA6-F563-44BA-9582-9C21A967BC74}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{F27D4AA6-F563-44BA-9582-9C21A967BC74}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{F27D4AA6-F563-44BA-9582-9C21A967BC74}.Release|x86.ActiveCfg = Debug|Any CPU
+		{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}.Release|Any CPU.ActiveCfg = Debug|Any CPU
+		{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{E349BEDD-5C2E-44CE-AA01-2FF95FD4787F}.Release|x86.ActiveCfg = Debug|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8ADE094A-6F5C-47BF-A171-1F8D1837B722}
+	EndGlobalSection
+EndGlobal

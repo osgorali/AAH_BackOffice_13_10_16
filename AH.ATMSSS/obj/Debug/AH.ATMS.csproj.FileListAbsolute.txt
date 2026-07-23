@@ -1,0 +1,29 @@
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\AH.ATMS.dll
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\AH.ATMS.pdb
+E:\AHERP 06.03.14 New\AH.ATMS\obj\Debug\AH.ATMS.dll
+E:\AHERP 06.03.14 New\AH.ATMS\obj\Debug\AH.ATMS.pdb
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\AH.OracleManager.dll
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\DUtility.dll
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\Oracle.DataAccess.dll
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\AtiqsControlLibrary.dll
+E:\AHERP 06.03.14 New\AH.ATMS\bin\Debug\AH.Shared.dll
+G:\Hospital Accounts\AH.ATMS\bin\Debug\AH.ATMS.dll
+G:\Hospital Accounts\AH.ATMS\bin\Debug\AH.ATMS.pdb
+G:\Hospital Accounts\AH.ATMS\bin\Debug\AH.OracleManager.dll
+G:\Hospital Accounts\AH.ATMS\bin\Debug\AH.Shared.dll
+G:\Hospital Accounts\AH.ATMS\bin\Debug\oracle.dataaccess.dll
+G:\Hospital Accounts\AH.ATMS\bin\Debug\AtiqsControlLibrary.dll
+G:\Hospital Accounts\AH.ATMS\obj\Debug\AH.ATMS.dll
+G:\Hospital Accounts\AH.ATMS\obj\Debug\AH.ATMS.pdb
+G:\Hospital Accounts\AH.ATMS\obj\Debug\AH.ATMS.csprojResolveAssemblyReference.cache
+G:\Hospital Accounts\AH.ATMS\bin\Debug\DUtility.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\AH.ATMS.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\AH.ATMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\AH.OracleManager.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\AH.Shared.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\DUtility.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\oracle.dataaccess.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\obj\Debug\AH.ATMS.dll
+D:\AAH_BackOffice_13_10_16\AH.ATMS\obj\Debug\AH.ATMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.ATMS\bin\Debug\AH.OracleManager.pdb

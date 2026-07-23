@@ -1,0 +1,45 @@
+D:\OHospital Accounts\AH.UNI\obj\Debug\AH.UNI.csprojResolveAssemblyReference.cache
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.UNI.dll.config
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.UNI.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.UNI.pdb
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.INVMS.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.OracleManager.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.ORGMS.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.Shared.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\Oracle.DataAccess.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.IPDShared.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AtiqsControlLibrary.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\bin\Debug\AH.INVMS.pdb
+D:\SaifulIslam\AAHHIS\AH.UNI\obj\Debug\AH.UNI.dll
+D:\SaifulIslam\AAHHIS\AH.UNI\obj\Debug\AH.UNI.pdb
+D:\SaifulIslam\AAHHIS\AH.UNI\obj\Debug\AH.UNI.csprojResolveAssemblyReference.cache
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.UNI.dll.config
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.UNI.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.UNI.pdb
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.OracleManager.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.ORGMS.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\DUtility.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\Newtonsoft.Json.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\Oracle.DataAccess.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AtiqsControlLibrary.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.OracleManager.pdb
+D:\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.ORGMS.pdb
+D:\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.dll
+D:\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.pdb
+D:\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.csprojResolveAssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.UNI.dll.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.UNI.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.UNI.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.ORGMS.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\DUtility.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\Newtonsoft.Json.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\Oracle.DataAccess.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AtiqsControlLibrary.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.OracleManager.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.ORGMS.pdb
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\bin\Debug\AH.ORGMS.dll.config
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.csproj.CoreCompileInputs.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.csproj.Up2Date
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.dll
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\Debug\AH.UNI.pdb

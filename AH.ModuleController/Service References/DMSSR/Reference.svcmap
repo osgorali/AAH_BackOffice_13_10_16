@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="1a7d5561-5c9c-417d-8615-8836afb8dbda" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:73/DMSSR/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service10.xsd" MetadataType="Schema" ID="6c47ffec-be09-4204-8468-47a87f8f8778" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd7" />
+    <MetadataFile FileName="Service101.xsd" MetadataType="Schema" ID="675964f3-0ff4-4f7a-a1cf-5ab0210ae992" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd3" />
+    <MetadataFile FileName="Service102.xsd" MetadataType="Schema" ID="690facd1-072a-44ff-a26c-93818b8b514c" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd8" />
+    <MetadataFile FileName="Service103.xsd" MetadataType="Schema" ID="844d1b0d-521d-44ae-9eeb-b5124f6f1054" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="Service104.xsd" MetadataType="Schema" ID="1753e281-5e54-4527-9e30-e82269275bb8" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="0505c804-196b-4a94-9bca-24afa7e8ebb4" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?disco" />
+    <MetadataFile FileName="Service105.xsd" MetadataType="Schema" ID="26994694-075b-4311-8cc1-22f9b7cef8ca" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd9" />
+    <MetadataFile FileName="Service106.xsd" MetadataType="Schema" ID="31ac4fa4-acef-448c-88f3-c9e8b9117f6b" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="Service107.xsd" MetadataType="Schema" ID="1564d24b-4503-4dc1-84eb-4f66e84803d2" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="DMSWS.wsdl" MetadataType="Wsdl" ID="58421015-df62-441a-8aec-ca3e82a734d3" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?wsdl" />
+    <MetadataFile FileName="Service108.xsd" MetadataType="Schema" ID="2c418f87-0223-4fdf-94f0-624c239e6922" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd6" />
+    <MetadataFile FileName="Service109.xsd" MetadataType="Schema" ID="63551301-68dd-44d0-bcb0-c81f4fa64fae" SourceId="1" SourceUrl="http://192.168.54.60:73/DMSSR/Service.svc?xsd=xsd2" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

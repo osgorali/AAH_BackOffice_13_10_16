@@ -1,0 +1,2 @@
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\x86\Debug\AH.UNI.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.UNI\obj\x86\Debug\AH.UNI.csproj.CoreCompileInputs.cache

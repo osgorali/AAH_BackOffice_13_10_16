@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="0cd17e2b-4235-4c42-916d-a44ae98bdef4" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:68/IPDSR/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service7.xsd" MetadataType="Schema" ID="2f74c7a7-e082-47a3-9195-7b9d1474e222" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="Service71.xsd" MetadataType="Schema" ID="0e277964-601c-49dc-add1-5d3ea50c5efc" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd3" />
+    <MetadataFile FileName="Service72.xsd" MetadataType="Schema" ID="137c4a5c-1afc-42d1-846b-0fa863d508d8" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Service73.xsd" MetadataType="Schema" ID="7a8fab97-7af2-4cbd-bcf5-ae1e2f3de5c4" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Service74.xsd" MetadataType="Schema" ID="1aa93cb0-d2cf-463f-8f28-0767ddcefa90" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service75.xsd" MetadataType="Schema" ID="de1d8ed1-22b4-4e61-b2f8-3ce9cf406b2d" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd6" />
+    <MetadataFile FileName="Service76.xsd" MetadataType="Schema" ID="940d5ffa-90bd-49ea-a535-95e3a59800b3" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="IPDWS.wsdl" MetadataType="Wsdl" ID="32fefd4e-c1c1-474b-817e-ba4966afed01" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?wsdl" />
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="dd3ef2e5-493a-46c7-b5d1-7ca28fb93ea7" SourceId="1" SourceUrl="http://192.168.54.60:68/IPDSR/Service.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

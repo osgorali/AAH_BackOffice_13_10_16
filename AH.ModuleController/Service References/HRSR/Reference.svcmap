@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="0f495c7d-7c50-4318-aa4f-164ab24a2bfa" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:86/HRMS/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service7.xsd" MetadataType="Schema" ID="54aa596c-3c83-4eb7-8c8b-36701e3fec72" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="Service71.xsd" MetadataType="Schema" ID="00117b5c-73e0-4cb6-b7b0-0f2a6a922621" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd4" />
+    <MetadataFile FileName="HRWS.wsdl" MetadataType="Wsdl" ID="1e8cb1e4-c394-49a2-bd57-fb283b75d66f" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?wsdl" />
+    <MetadataFile FileName="Service72.xsd" MetadataType="Schema" ID="858366b8-ba1c-49ea-9cda-c26c13cb4f4b" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd6" />
+    <MetadataFile FileName="Service73.xsd" MetadataType="Schema" ID="a20fd820-143b-46d8-a8a5-f118808f60c6" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Service74.xsd" MetadataType="Schema" ID="ef0f7847-5335-4136-b2ae-e379450e6de4" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service75.xsd" MetadataType="Schema" ID="22e817b8-eaea-418d-9ef3-4e91d9ffe714" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd3" />
+    <MetadataFile FileName="Service76.xsd" MetadataType="Schema" ID="54c191f4-58bc-4074-8372-42801343a307" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="894f45a4-3ba4-428a-8257-01d317e34d10" SourceId="1" SourceUrl="http://192.168.54.60:86/HRMS/Service.svc?disco" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

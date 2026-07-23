@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="bf42fedc-4850-47b3-ae6d-aa19bd5d96c7" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>false</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://192.168.54.60:96/FNBSR/Service.svc" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="Service8.xsd" MetadataType="Schema" ID="2fcd963e-7af9-4a74-81d5-f41147410af7" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd3" />
+    <MetadataFile FileName="Service81.xsd" MetadataType="Schema" ID="7750a81e-cfdf-42d7-a460-855ad995aff7" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd2" />
+    <MetadataFile FileName="Service82.xsd" MetadataType="Schema" ID="e1c9d9f2-3f6a-4ef2-85c2-3f4791b6c475" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd1" />
+    <MetadataFile FileName="Service83.xsd" MetadataType="Schema" ID="25b740dd-ccf0-4602-a1c8-36c380f7fa51" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd0" />
+    <MetadataFile FileName="Service84.xsd" MetadataType="Schema" ID="b4ce903f-c9b6-4ceb-b8b0-0d103ad8ac8d" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd7" />
+    <MetadataFile FileName="Service1.disco" MetadataType="Disco" ID="ab8b6574-11cf-4f08-b71b-202a4f8fd2e9" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?disco" />
+    <MetadataFile FileName="Service85.xsd" MetadataType="Schema" ID="0498811b-6159-4801-814c-95ae2a900002" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd5" />
+    <MetadataFile FileName="FNBWS.wsdl" MetadataType="Wsdl" ID="9f55632f-733e-4af4-8585-42822769ce21" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?wsdl" />
+    <MetadataFile FileName="Service86.xsd" MetadataType="Schema" ID="31eaf629-e890-4c30-9539-4b4248d8f0fb" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd6" />
+    <MetadataFile FileName="Service87.xsd" MetadataType="Schema" ID="a5094098-84c9-4aa0-87e5-333ba41da4de" SourceId="1" SourceUrl="http://192.168.54.60:96/FNBSR/Service.svc?xsd=xsd4" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

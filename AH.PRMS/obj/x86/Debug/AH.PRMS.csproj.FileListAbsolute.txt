@@ -1,0 +1,2 @@
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\x86\Debug\AH.PRMS.csproj.AssemblyReference.cache
+D:\New folder\AAH_BackOffice_13_10_16\AH.PRMS\obj\x86\Debug\AH.PRMS.csproj.CoreCompileInputs.cache

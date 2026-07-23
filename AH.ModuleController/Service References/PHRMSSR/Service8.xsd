@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:ser="http://schemas.microsoft.com/2003/10/Serialization/" xmlns:tns="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" elementFormDefault="qualified" targetNamespace="http://schemas.datacontract.org/2004/07/AH.IPDShared.MODEL" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd3" namespace="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" />
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd5" namespace="http://schemas.datacontract.org/2004/07/AH.DUtility" />
+  <xs:import schemaLocation="http://192.168.54.60:5034/PHRMS/Service.svc?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+  <xs:complexType name="InPatient">
+    <xs:complexContent mixed="false">
+      <xs:extension xmlns:q1="http://schemas.datacontract.org/2004/07/AH.Shared.MODEL" base="q1:Patient">
+        <xs:sequence>
+          <xs:element minOccurs="0" name="Adjustment" type="xs:int" />
+          <xs:element minOccurs="0" name="AdmissionDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="AdmissionReason" nillable="true" type="q1:AdmissionReason" />
+          <xs:element minOccurs="0" name="AdmissionType" nillable="true" type="xs:string" />
+          <xs:element xmlns:q2="http://schemas.datacontract.org/2004/07/AH.DUtility" minOccurs="0" name="Age" nillable="true" type="q2:Age" />
+          <xs:element minOccurs="0" name="AuthorizeAddress" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AuthorizeCellPhone" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="AuthorizePersonName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="BedTransferDateTime" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="CancellationReason" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="CurrentDietTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DepositID" type="xs:int" />
+          <xs:element minOccurs="0" name="DischargeDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="DischargeType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DoctorID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="DoctorName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="EmergencyAmount" type="xs:decimal" />
+          <xs:element minOccurs="0" name="ExpDischargeDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="ExpectedOperationDate" type="xs:dateTime" />
+          <xs:element minOccurs="0" name="Fee" type="xs:double" />
+          <xs:element minOccurs="0" name="HourDifference" type="xs:int" />
+          <xs:element minOccurs="0" name="InIPDCorporateTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IsOperationAdvised" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="IsPrint" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OperationID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="OperationTitle" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PackageID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="PackageQty" type="xs:double" />
+          <xs:element minOccurs="0" name="Payment" nillable="true" type="q1:OPDPayment" />
+          <xs:element minOccurs="0" name="PurposeID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Quantity" type="xs:double" />
+          <xs:element minOccurs="0" name="ReferedDoctorID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReferenceNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReferenceType" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RegistrationNo" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="RelationWithPatient" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="ReturnQty" type="xs:double" />
+          <xs:element minOccurs="0" name="RevenueHead" nillable="true" type="q1:RevenueHead" />
+          <xs:element minOccurs="0" name="StayingDays" type="xs:decimal" />
+          <xs:element minOccurs="0" name="Total" type="xs:double" />
+          <xs:element minOccurs="0" name="WareHouseID" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="WareHouseName" nillable="true" type="xs:string" />
+          <xs:element minOccurs="0" name="dischargeFlag" type="ser:char" />
+          <xs:element minOccurs="0" name="prms" nillable="true" type="tns:PropertyModel" />
+        </xs:sequence>
+      </xs:extension>
+    </xs:complexContent>
+  </xs:complexType>
+  <xs:element name="InPatient" nillable="true" type="tns:InPatient" />
+  <xs:complexType name="PropertyModel">
+    <xs:sequence>
+      <xs:element minOccurs="0" name="BedCatID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedCatTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedChargesString" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedFacilityID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedFacilityTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedStatus" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedTitleBeng" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedTypeID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BedTypeTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BuildingID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="BuildingTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Floor" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="IsSendToBill" type="ser:char" />
+      <xs:element minOccurs="0" name="NoOfDays" type="xs:decimal" />
+      <xs:element minOccurs="0" name="NurseStationID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="NurseStationTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Qty" type="xs:long" />
+      <xs:element minOccurs="0" name="RegistrationNo" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="Remarks" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomID" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="RoomTitle" nillable="true" type="xs:string" />
+      <xs:element minOccurs="0" name="SerialNo" type="xs:short" />
+      <xs:element minOccurs="0" name="WardID" nillable="true" type="xs:string" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="PropertyModel" nillable="true" type="tns:PropertyModel" />
+  <xs:complexType name="ArrayOfInPatient">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="InPatient" nillable="true" type="tns:InPatient" />
+    </xs:sequence>
+  </xs:complexType>
+  <xs:element name="ArrayOfInPatient" nillable="true" type="tns:ArrayOfInPatient" />
+</xs:schema>
